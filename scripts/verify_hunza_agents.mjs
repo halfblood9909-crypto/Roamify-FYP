@@ -1,0 +1,47 @@
+import {chromium} from '../Tools/node_modules/playwright/index.mjs';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import assert from 'node:assert/strict';
+const fixtures=JSON.parse(readFileSync('.local/admin-browser-fixture.json','utf8'));
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
+const destination=process.argv[2]||'Hunza';
+assert(['Hunza','Skardu','Murree','Swat','Lahore'].includes(destination));
+const folder=destination==='Hunza'?'Docs/design/hunza-agents':'Docs/design/travel-agents/'+destination.toLowerCase();
+const base='http://localhost:3001',evidence={destination,realFirebase:true,realGemini:true,realOpenMeteo:true,headless:true,windowsCaptureUsed:false};
+mkdirSync(folder,{recursive:true});
+async function login(role){const context=await browser.newContext(),page=await context.newPage(),f=fixtures.find(f=>f.role===role);let token;
+ page.on('response',async r=>{try{if(r.url().includes('identitytoolkit.googleapis.com')&&r.ok()){const d=await r.json();if(d.idToken)token=d.idToken;}}catch{}});
+ await page.goto(base+'/login');await page.locator('#account-email').fill(f.email);await page.locator('#account-password').fill(f.password);await page.getByRole('button',{name:'Sign in to my account',exact:true}).click();await page.getByRole('heading',{name:'You’re signed in.'}).waitFor({timeout:30000});return {context,page,get token(){return token;}};
+}
+const date=n=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()+n*86400000));
+try{
+ const a=await login('regular'),p=a.page;
+ // Prime the same real forecast cache through the public weather API. Never
+ // replace an unavailable provider response with invented or fixture weather.
+ for(let attempt=0;attempt<2;attempt++){
+  const warm=await a.context.request.get(base+'/api/weather?'+new URLSearchParams({destination,start_date:date(2),end_date:date(4)}),{timeout:20000});
+  if(warm.ok()){const f=await warm.json();if(['available','partial'].includes(f.status))break;}
+ }
+ await p.goto(base+'/planner');await p.getByLabel(/^Destination/).selectOption(destination);await p.getByLabel('Departure',{exact:true}).fill(date(2));await p.getByLabel('Return',{exact:true}).fill(date(4));await p.getByLabel('Travellers',{exact:true}).fill('3');await p.getByLabel('Whole-group budget · PKR',{exact:true}).fill('100000');
+ await p.getByLabel('AI requested rooms').fill('2');await p.getByLabel('AI departure city').fill('Islamabad');await p.getByLabel('Itinerary pace').selectOption('relaxed');await p.getByLabel('Travel preferences').fill('Relaxed cultural visits with my friends. No invented fees or opening times.');await p.getByLabel('Avoid strenuous activities. Verified access/effort information is still required.').check();await p.getByLabel('All travellers are adults; child pricing is not assumed.').check();
+ const waiting=p.waitForResponse(r=>r.url().endsWith('/api/real/agent-plan')&&r.request().method()==='POST',{timeout:280000});await p.getByRole('button',{name:'Run '+destination+' AI agents',exact:true}).click();const response=await waiting;let d=await response.json();if(response.status()===202){
+  const runId=d.run_id,end=Date.now()+900000;
+  while(!['succeeded','failed','cancelled'].includes(d.state)&&Date.now()<end){await new Promise(r=>setTimeout(r,1500));const poll=await a.context.request.get(base+'/api/real/agent-plan/'+runId,{headers:{Authorization:'Bearer '+a.token},timeout:20000});assert.equal(poll.status(),200);d=await poll.json();}
+  if(d.state!=='succeeded')throw new Error('Agent worker '+d.state+': '+(d.error_code||'did not complete'));d=d.result;
+ }
+ if(response.ok())assert.equal(d.destination,destination);if(!response.ok())throw new Error('Agent API '+response.status()+': '+(d.detail?.code||'request rejected'));assert.equal(d.status,'completed_provisional');assert.equal(d.agents.length,7);assert(d.agents.every(a=>a.method==='gemini_function_calling'&&a.tool_calls.some(t=>t.status==='returned')));assert.equal(d.itinerary.days.length,3);assert(d.itinerary.days.every(day=>day.opening_hours===null&&day.travel_time_minutes===null));assert.equal(d.costing.status,'incomplete');assert(d.costing.plans.every(p=>p.total_minor===null));assert(['available','partial','unavailable'].includes(d.forecast.status));if(d.forecast.status==='unavailable'){assert.equal(d.forecast.days.length,0);assert.deepEqual(d.forecast.missing_dates,[date(2),date(3),date(4)]);}assert(d.forecast.location.includes(destination));
+ await p.getByRole('heading',{name:destination+' · your provisional itinerary'}).waitFor();await p.getByText('See actual AI agent tools',{exact:true}).click();await p.locator('.hunza-agents').screenshot({path:folder+'/desktop.png'});evidence.roles=d.agents.map(a=>({role:a.role,model:a.model,model_calls:a.model_calls,tools:a.tool_calls}));evidence.weather=d.forecast.status;evidence.forecastLocation=d.forecast.location;evidence.unknownPricesPreserved=true;evidence.exactDates=true;evidence.provisionalAccessAndTimings=true;evidence.trip=d.request.planning.trip;evidence.itinerary=d.itinerary;evidence.costing={status:d.costing.status,plans:d.costing.plans.map(p=>({tier:p.tier,status:p.status,total_minor:p.total_minor,missing:p.missing}))};
+ assert.deepEqual(d.itinerary.days.map(day=>day.date),[date(2),date(3),date(4)]);assert(d.itinerary.days.every(day=>day.activity_id?d.references.some(r=>r.kind==='activity'&&r.id===day.activity_id):day.activity_name===null&&day.source_url===null&&day.availability==='not_confirmed'));evidence.unconfirmedActivityDates=d.itinerary.days.filter(day=>!day.activity_id).map(day=>day.date);assert(d.agents.every(a=>a.tool_calls.at(-1).status==='accepted'));
+ const required={supervisor:['inspect_requirements'],accommodation:['search_stay_references','search_exact_stay_quotes'],transport:['search_transport_references','search_exact_transport_quotes'],weather:['get_forecast'],activities:['search_activity_references','inspect_dated_weather'],itinerary:['get_approved_options'],budget:['calculate_verified_costs']};
+ assert.deepEqual(d.agents.map(a=>a.role),Object.keys(required));for(const agent of d.agents)for(const name of required[agent.role])assert(agent.tool_calls.some(t=>t.tool===name&&t.status==='returned'));
+
+
+ const save=p.waitForResponse(r=>r.url().endsWith('/'+d.run_id+'/save'));await p.getByRole('button',{name:'Save AI itinerary',exact:true}).click();const saved=await save;assert.equal(saved.status(),201);const savedId=(await saved.json()).id;await p.getByRole('button',{name:'AI itinerary saved',exact:true}).waitFor();
+ const h={Authorization:'Bearer '+a.token};assert.equal((await a.context.request.post(base+'/api/real/agent-plan/'+d.run_id+'/save',{headers:h,data:{}})).status(),201);evidence.saveIdempotent=true;
+ await p.goto(base+'/saved-trips');await p.reload();await p.getByRole('heading',{name:destination+' AI itinerary',exact:true}).waitFor();await p.locator('.real-main').screenshot({path:folder+'/saved-trips.png'});await p.locator('.real-source-card').filter({has:p.getByRole('heading',{name:destination+' AI itinerary',exact:true})}).getByRole('button',{name:'Open trip',exact:true}).click();await p.waitForURL('**/planner');await p.getByRole('heading',{name:destination+' · your provisional itinerary'}).waitFor();await p.getByText('Saved historical itinerary.',{exact:false}).waitFor();assert.equal(await p.getByLabel('AI departure city').inputValue(),'Islamabad');assert.equal(await p.getByLabel('Itinerary pace').inputValue(),'relaxed');const reopened=await a.context.request.get(base+'/api/real/saved-trips/'+savedId,{headers:h});assert.equal(reopened.status(),200);const restored=await reopened.json();assert.equal(restored.kind,'agent_itinerary');assert.deepEqual(restored.agent_result.itinerary,d.itinerary);assert.deepEqual(restored.agent_result.agents,d.agents);assert.deepEqual(restored.agent_result.costing,d.costing);evidence.exactSnapshotRestored=true;
+ evidence.saveReloadReopen=true;await p.locator('.agent-result').screenshot({path:folder+'/reopened-itinerary.png'});
+ await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));await p.locator('.hunza-agents').screenshot({path:folder+'/mobile.png'});evidence.mobile=true;
+ const other=await login('admin');assert.equal((await other.context.request.get(base+'/api/real/agent-plan/'+d.run_id,{headers:{Authorization:'Bearer '+other.token}})).status(),404);assert.equal((await other.context.request.get(base+'/api/real/saved-trips/'+savedId,{headers:{Authorization:'Bearer '+other.token}})).status(),404);assert.equal((await p.request.get(base+'/api/real/agent-plan/'+d.run_id)).status(),401);evidence.ownerIsolation=true;
+ const status=await a.context.request.get(base+'/api/real/agent-plan/'+d.run_id,{headers:h});assert.equal((await status.json()).status,'completed_provisional');evidence.persistedRun=true;
+ const auth=await(await p.request.get(base+'/api/v2/auth/config')).json();assert.equal(auth.social_providers.google,true);evidence.googleProviderStillConfigured=true;
+ writeFileSync('Docs/'+destination.toLowerCase()+'-agent-live-check.json',JSON.stringify({...evidence,checked_at:new Date().toISOString()},null,2));console.log(destination+': Live Gemini seven-agent browser flow, weather='+d.forecast.status+', null prices, exact Firebase save/reload/reopen, owner isolation and mobile passed.');
+}finally{await browser.close();}

@@ -1,0 +1,8 @@
+{
+  "reviewed_on": "2026-11-13",
+  "tariffs": [
+    {"listing_id":"lahore-reviewed-shahi-hammam","name":"Shahi Hammam admission","unit":"person_visit","amounts":{"domestic":50,"student":20,"foreign":400},"source_url":"https://walledcitylahore.gop.pk/product/shahi-hammam/","conditions":["Student ID required for student ticket; CNIC required for domestic ticket.","Published admission tariff only; guide, transfers and future-date availability are not included or confirmed."]},
+    {"listing_id":"swat-reviewed-resort-entry","name":"Malam Jabba general resort entry","unit":"person_visit","amounts":{"domestic":2100,"student":2100,"foreign":2100},"source_url":"https://malamjabbaskiresort.com/product/entry/","conditions":["Supplier states one-person ticket valid on day of purchase.","Future-date validity and visitor-category eligibility must be confirmed; separately sold rides are not assumed included."]}
+  ],
+  "verified_quotes": []
+}

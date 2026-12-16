@@ -1,0 +1,17 @@
+{
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "hotelProviderDisplayMinor": 1151280,
+  "natcoIndependentFareMinor": [
+    400000,
+    535000
+  ],
+  "natcoCompleteGroupPrice": null,
+  "hotelSnapshotScopeMatches": true,
+  "publishedActivitySubtotal": 100,
+  "total": null,
+  "savedPlanUnchanged": true,
+  "mobileOverflow": false,
+  "generation": "fallback",
+  "weather": "available"
+}

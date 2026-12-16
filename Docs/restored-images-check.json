@@ -1,0 +1,42 @@
+[
+  {
+    "path": "planner",
+    "images": 1,
+    "mobile": true
+  },
+  {
+    "path": "accommodation",
+    "images": 26,
+    "mobile": true
+  },
+  {
+    "path": "transportation",
+    "images": 17,
+    "mobile": true
+  },
+  {
+    "path": "activities",
+    "images": 26,
+    "mobile": true
+  },
+  {
+    "path": "weather",
+    "images": 1,
+    "mobile": true
+  },
+  {
+    "path": "cost",
+    "images": 1,
+    "mobile": true
+  },
+  {
+    "path": "payments",
+    "images": 1,
+    "mobile": true
+  },
+  {
+    "path": "invoicing",
+    "images": 1,
+    "mobile": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "realFirestore": true,
+  "isolatedCollections": true,
+  "idempotencyAndScopeConflict": true,
+  "oneActiveRunPerOwner": true,
+  "ownerIsolation": true,
+  "sameRunRetry": true,
+  "retryCannotDisplaceActiveRun": true,
+  "cancelledCannotResume": true,
+  "deadlineTerminal": true
+}

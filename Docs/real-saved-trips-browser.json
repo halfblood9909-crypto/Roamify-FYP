@@ -1,0 +1,13 @@
+{
+  "realFirebase": true,
+  "crossTabLogin": true,
+  "save": true,
+  "reloadList": true,
+  "reopen": true,
+  "editedReopenedTripSaved": true,
+  "idempotent": true,
+  "browserTotalsRejected": true,
+  "otherOwnerRejected": true,
+  "unauthenticatedRejected": true,
+  "mobile": true
+}

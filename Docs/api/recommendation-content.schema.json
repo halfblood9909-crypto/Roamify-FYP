@@ -1,0 +1,964 @@
+{
+  "$defs": {
+    "Activity": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "price": {
+          "minimum": 0,
+          "title": "Price",
+          "type": "integer"
+        },
+        "category": {
+          "default": "unspecified",
+          "enum": [
+            "culture",
+            "outdoor",
+            "food",
+            "unspecified"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "weather_suitability": {
+          "default": "unreviewed",
+          "enum": [
+            "unreviewed",
+            "indoor",
+            "outdoor",
+            "mixed"
+          ],
+          "title": "Weather Suitability",
+          "type": "string"
+        },
+        "suitability_basis": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Suitability Basis"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "provenance",
+        "price"
+      ],
+      "title": "Activity",
+      "type": "object"
+    },
+    "Costs": {
+      "additionalProperties": false,
+      "properties": {
+        "accommodation": {
+          "minimum": 0,
+          "title": "Accommodation",
+          "type": "integer"
+        },
+        "transport": {
+          "minimum": 0,
+          "title": "Transport",
+          "type": "integer"
+        },
+        "activities": {
+          "minimum": 0,
+          "title": "Activities",
+          "type": "integer"
+        },
+        "meals": {
+          "minimum": 0,
+          "title": "Meals",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "accommodation",
+        "transport",
+        "activities",
+        "meals"
+      ],
+      "title": "Costs",
+      "type": "object"
+    },
+    "DayEligibility": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "title": "Date",
+          "type": "string"
+        },
+        "allowed_activity_ids": {
+          "items": {
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Allowed Activity Ids",
+          "type": "array"
+        },
+        "restricted": {
+          "title": "Restricted",
+          "type": "boolean"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "date",
+        "allowed_activity_ids",
+        "restricted",
+        "reason"
+      ],
+      "title": "DayEligibility",
+      "type": "object"
+    },
+    "Forecast": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "available",
+            "partial",
+            "unavailable",
+            "outside_forecast_range"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "source": {
+          "const": "Open-Meteo",
+          "title": "Source",
+          "type": "string"
+        },
+        "source_url": {
+          "const": "https://open-meteo.com/",
+          "title": "Source Url",
+          "type": "string"
+        },
+        "location": {
+          "title": "Location",
+          "type": "string"
+        },
+        "latitude": {
+          "maximum": 90,
+          "minimum": -90,
+          "title": "Latitude",
+          "type": "number"
+        },
+        "longitude": {
+          "maximum": 180,
+          "minimum": -180,
+          "title": "Longitude",
+          "type": "number"
+        },
+        "timezone": {
+          "const": "Asia/Karachi",
+          "title": "Timezone",
+          "type": "string"
+        },
+        "fetched_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Fetched At"
+        },
+        "days": {
+          "items": {
+            "$ref": "#/$defs/ForecastDay"
+          },
+          "title": "Days",
+          "type": "array"
+        },
+        "missing_dates": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Missing Dates",
+          "type": "array"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "code": {
+          "anyOf": [
+            {
+              "enum": [
+                "PLAN_BUDGET_BASELINE",
+                "PLAN_TIER_POLICY",
+                "GEMINI_NOT_CONFIGURED",
+                "GEMINI_INVALID_CONFIG",
+                "GEMINI_TIMEOUT",
+                "GEMINI_RATE_LIMIT",
+                "GEMINI_AUTH_ERROR",
+                "GEMINI_MODEL_NOT_FOUND",
+                "GEMINI_UNAVAILABLE",
+                "GEMINI_INVALID_OUTPUT",
+                "GEMINI_CONNECTION_ERROR",
+                "WEATHER_DISABLED",
+                "WEATHER_OUTSIDE_RANGE",
+                "WEATHER_TIMEOUT",
+                "WEATHER_RATE_LIMIT",
+                "WEATHER_UNAVAILABLE",
+                "WEATHER_INVALID_OUTPUT"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Code"
+        }
+      },
+      "required": [
+        "status",
+        "source",
+        "source_url",
+        "location",
+        "latitude",
+        "longitude",
+        "timezone",
+        "fetched_at",
+        "days",
+        "missing_dates",
+        "message"
+      ],
+      "title": "Forecast",
+      "type": "object"
+    },
+    "ForecastDay": {
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "title": "Date",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "integer"
+        },
+        "condition": {
+          "title": "Condition",
+          "type": "string"
+        },
+        "low_c": {
+          "maximum": 70,
+          "minimum": -100,
+          "title": "Low C",
+          "type": "number"
+        },
+        "high_c": {
+          "maximum": 70,
+          "minimum": -100,
+          "title": "High C",
+          "type": "number"
+        },
+        "precipitation_probability": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Precipitation Probability"
+        }
+      },
+      "required": [
+        "date",
+        "code",
+        "condition",
+        "low_c",
+        "high_c",
+        "precipitation_probability"
+      ],
+      "title": "ForecastDay",
+      "type": "object"
+    },
+    "Generation": {
+      "additionalProperties": false,
+      "properties": {
+        "method": {
+          "enum": [
+            "deterministic",
+            "gemini"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "not_configured",
+            "fallback",
+            "assisted"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "catalog_validated": {
+          "const": true,
+          "title": "Catalog Validated",
+          "type": "boolean"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "code": {
+          "anyOf": [
+            {
+              "enum": [
+                "PLAN_BUDGET_BASELINE",
+                "PLAN_TIER_POLICY",
+                "GEMINI_NOT_CONFIGURED",
+                "GEMINI_INVALID_CONFIG",
+                "GEMINI_TIMEOUT",
+                "GEMINI_RATE_LIMIT",
+                "GEMINI_AUTH_ERROR",
+                "GEMINI_MODEL_NOT_FOUND",
+                "GEMINI_UNAVAILABLE",
+                "GEMINI_INVALID_OUTPUT",
+                "GEMINI_CONNECTION_ERROR",
+                "WEATHER_DISABLED",
+                "WEATHER_OUTSIDE_RANGE",
+                "WEATHER_TIMEOUT",
+                "WEATHER_RATE_LIMIT",
+                "WEATHER_UNAVAILABLE",
+                "WEATHER_INVALID_OUTPUT"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Code"
+        }
+      },
+      "required": [
+        "method",
+        "status",
+        "catalog_validated",
+        "message"
+      ],
+      "title": "Generation",
+      "type": "object"
+    },
+    "PlanDay": {
+      "additionalProperties": false,
+      "properties": {
+        "day": {
+          "exclusiveMinimum": 0,
+          "title": "Day",
+          "type": "integer"
+        },
+        "date": {
+          "title": "Date",
+          "type": "string"
+        },
+        "activity": {
+          "$ref": "#/$defs/Activity"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "day",
+        "date",
+        "activity",
+        "note"
+      ],
+      "title": "PlanDay",
+      "type": "object"
+    },
+    "PlanV1": {
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": 1,
+          "default": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "catalog_revision": {
+          "title": "Catalog Revision",
+          "type": "string"
+        },
+        "currency": {
+          "const": "PKR",
+          "default": "PKR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "amount_unit": {
+          "const": "whole_rupees",
+          "default": "whole_rupees",
+          "title": "Amount Unit",
+          "type": "string"
+        },
+        "generation": {
+          "$ref": "#/$defs/Generation"
+        },
+        "trip": {
+          "$ref": "#/$defs/TripRequest"
+        },
+        "nights": {
+          "maximum": 14,
+          "minimum": 1,
+          "title": "Nights",
+          "type": "integer"
+        },
+        "rooms": {
+          "exclusiveMinimum": 0,
+          "title": "Rooms",
+          "type": "integer"
+        },
+        "hotel": {
+          "$ref": "#/$defs/Stay"
+        },
+        "transport": {
+          "$ref": "#/$defs/Transport"
+        },
+        "days": {
+          "items": {
+            "$ref": "#/$defs/PlanDay"
+          },
+          "title": "Days",
+          "type": "array"
+        },
+        "costs": {
+          "$ref": "#/$defs/Costs"
+        },
+        "total": {
+          "minimum": 0,
+          "title": "Total",
+          "type": "integer"
+        },
+        "remaining": {
+          "title": "Remaining",
+          "type": "integer"
+        },
+        "within_budget": {
+          "title": "Within Budget",
+          "type": "boolean"
+        },
+        "mode": {
+          "const": "sample",
+          "default": "sample",
+          "title": "Mode",
+          "type": "string"
+        },
+        "weather": {
+          "title": "Weather",
+          "type": "string"
+        },
+        "forecast": {
+          "$ref": "#/$defs/Forecast"
+        },
+        "notice": {
+          "title": "Notice",
+          "type": "string"
+        },
+        "planning": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PlanningReport"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "recommendation_tier": {
+          "anyOf": [
+            {
+              "enum": [
+                "economy",
+                "standard",
+                "premium"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Recommendation Tier"
+        }
+      },
+      "required": [
+        "catalog_revision",
+        "generation",
+        "trip",
+        "nights",
+        "rooms",
+        "hotel",
+        "transport",
+        "days",
+        "costs",
+        "total",
+        "remaining",
+        "within_budget",
+        "weather",
+        "forecast",
+        "notice"
+      ],
+      "title": "PlanV1",
+      "type": "object"
+    },
+    "PlanningReport": {
+      "additionalProperties": false,
+      "properties": {
+        "policy_version": {
+          "const": "weather-options-v1",
+          "default": "weather-options-v1",
+          "title": "Policy Version",
+          "type": "string"
+        },
+        "ranked_stays": {
+          "items": {
+            "$ref": "#/$defs/RankExplanation"
+          },
+          "title": "Ranked Stays",
+          "type": "array"
+        },
+        "ranked_transport": {
+          "items": {
+            "$ref": "#/$defs/RankExplanation"
+          },
+          "title": "Ranked Transport",
+          "type": "array"
+        },
+        "activity_decisions": {
+          "items": {
+            "$ref": "#/$defs/DayEligibility"
+          },
+          "title": "Activity Decisions",
+          "type": "array"
+        },
+        "cheapest_feasible_total": {
+          "minimum": 0,
+          "title": "Cheapest Feasible Total",
+          "type": "integer"
+        },
+        "proposed_total": {
+          "minimum": 0,
+          "title": "Proposed Total",
+          "type": "integer"
+        },
+        "budget_adjusted": {
+          "title": "Budget Adjusted",
+          "type": "boolean"
+        },
+        "selection_source": {
+          "enum": [
+            "gemini",
+            "deterministic",
+            "budget_baseline"
+          ],
+          "title": "Selection Source",
+          "type": "string"
+        },
+        "explanation": {
+          "title": "Explanation",
+          "type": "string"
+        },
+        "cautions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cautions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "ranked_stays",
+        "ranked_transport",
+        "activity_decisions",
+        "cheapest_feasible_total",
+        "proposed_total",
+        "budget_adjusted",
+        "selection_source",
+        "explanation"
+      ],
+      "title": "PlanningReport",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source_type": {
+          "enum": [
+            "sample",
+            "curated",
+            "provider"
+          ],
+          "title": "Source Type",
+          "type": "string"
+        },
+        "source": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "recorded_on": {
+          "title": "Recorded On",
+          "type": "string"
+        },
+        "availability": {
+          "enum": [
+            "unverified",
+            "available",
+            "unavailable"
+          ],
+          "title": "Availability",
+          "type": "string"
+        },
+        "currency": {
+          "const": "PKR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "price_unit": {
+          "enum": [
+            "room_night",
+            "person_return",
+            "person_visit"
+          ],
+          "title": "Price Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_type",
+        "source",
+        "recorded_on",
+        "availability",
+        "currency",
+        "price_unit"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "RankExplanation": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "group_subtotal": {
+          "minimum": 0,
+          "title": "Group Subtotal",
+          "type": "integer"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "group_subtotal",
+        "reason"
+      ],
+      "title": "RankExplanation",
+      "type": "object"
+    },
+    "Stay": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "nightly_price": {
+          "minimum": 0,
+          "title": "Nightly Price",
+          "type": "integer"
+        },
+        "room_capacity": {
+          "exclusiveMinimum": 0,
+          "title": "Room Capacity",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "provenance",
+        "nightly_price",
+        "room_capacity"
+      ],
+      "title": "Stay",
+      "type": "object"
+    },
+    "Transport": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "return_price": {
+          "minimum": 0,
+          "title": "Return Price",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "provenance",
+        "return_price"
+      ],
+      "title": "Transport",
+      "type": "object"
+    },
+    "TripRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "destination": {
+          "enum": [
+            "Hunza",
+            "Skardu",
+            "Murree",
+            "Swat",
+            "Lahore"
+          ],
+          "title": "Destination",
+          "type": "string"
+        },
+        "start_date": {
+          "format": "date",
+          "title": "Start Date",
+          "type": "string"
+        },
+        "end_date": {
+          "format": "date",
+          "title": "End Date",
+          "type": "string"
+        },
+        "budget": {
+          "exclusiveMinimum": 0,
+          "maximum": 10000000,
+          "title": "Budget",
+          "type": "integer"
+        },
+        "people": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "People",
+          "type": "integer"
+        },
+        "stay_id": {
+          "anyOf": [
+            {
+              "maxLength": 100,
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stay Id"
+        },
+        "transport_id": {
+          "anyOf": [
+            {
+              "maxLength": 100,
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transport Id"
+        }
+      },
+      "required": [
+        "destination",
+        "start_date",
+        "end_date",
+        "budget",
+        "people"
+      ],
+      "title": "TripRequest",
+      "type": "object"
+    },
+    "Variant": {
+      "additionalProperties": false,
+      "properties": {
+        "tier": {
+          "enum": [
+            "economy",
+            "standard",
+            "premium"
+          ],
+          "title": "Tier",
+          "type": "string"
+        },
+        "plan": {
+          "$ref": "#/$defs/PlanV1"
+        }
+      },
+      "required": [
+        "tier",
+        "plan"
+      ],
+      "title": "Variant",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "trip": {
+      "$ref": "#/$defs/TripRequest"
+    },
+    "catalog_revision": {
+      "title": "Catalog Revision",
+      "type": "string"
+    },
+    "options": {
+      "items": {
+        "$ref": "#/$defs/Variant"
+      },
+      "maxItems": 3,
+      "minItems": 1,
+      "title": "Options",
+      "type": "array"
+    },
+    "unavailable_tiers": {
+      "items": {
+        "enum": [
+          "economy",
+          "standard",
+          "premium"
+        ],
+        "type": "string"
+      },
+      "title": "Unavailable Tiers",
+      "type": "array"
+    },
+    "notice": {
+      "title": "Notice",
+      "type": "string"
+    },
+    "candidate_count": {
+      "maximum": 5000,
+      "minimum": 1,
+      "title": "Candidate Count",
+      "type": "integer"
+    },
+    "policy_version": {
+      "const": "three-cost-bands-v1",
+      "title": "Policy Version",
+      "type": "string"
+    },
+    "ai_proposal": {
+      "$ref": "#/$defs/Generation"
+    }
+  },
+  "required": [
+    "schema_version",
+    "trip",
+    "catalog_revision",
+    "options",
+    "unavailable_tiers",
+    "notice",
+    "candidate_count",
+    "policy_version",
+    "ai_proposal"
+  ],
+  "title": "RecommendationContent",
+  "type": "object"
+}

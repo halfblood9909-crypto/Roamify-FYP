@@ -1,0 +1,36 @@
+import {chromium} from '../Tools/node_modules/playwright/index.mjs';
+import assert from 'node:assert/strict';
+import {randomBytes} from 'node:crypto';
+import {writeFileSync} from 'node:fs';
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});
+const context=await browser.newContext();const page=await context.newPage();
+const email=`roamify-auth-check-${Date.now()}@example.test`,password=randomBytes(24).toString('base64url');
+let token,uid;const evidence={realFirebase:true,anonymousSignupRequests:0,googleAccountLogin:false};
+page.on('response',async r=>{try{if(r.url().includes('identitytoolkit.googleapis.com')&&r.ok()){const d=await r.json();if(d.idToken){token=d.idToken;uid=d.localId;writeFileSync('.local/cloud-auth-check-user.json',JSON.stringify({uid,email}));}}}catch{}});
+page.on('request',r=>{if(r.url().includes('accounts:signUp')&&!r.postDataJSON()?.email)evidence.anonymousSignupRequests++;});
+try{
+ await page.goto('http://localhost:3001/login');
+ await page.getByRole('button',{name:'Create account',exact:true}).click();
+ assert.equal(evidence.anonymousSignupRequests,0);
+ await page.locator('#account-email').fill(email);await page.locator('#account-password').fill(password);
+ await page.getByRole('button',{name:'Create my account',exact:true}).click();
+ await page.getByRole('heading',{name:'You’re signed in.'}).waitFor({timeout:30000});evidence.signup=true;
+ assert(token&&uid);
+ const me=await context.request.get('http://localhost:3001/api/v2/auth/me',{headers:{Authorization:'Bearer '+token}});
+ assert.equal(me.status(),200);assert.equal((await me.json()).uid,uid);evidence.backendTokenVerified=true;
+ assert.equal((await context.request.get('http://localhost:3001/api/v2/auth/me',{headers:{Authorization:'Bearer invalid'}})).status(),401);
+ await page.reload();await page.getByRole('heading',{name:'You’re signed in.'}).waitFor();evidence.reload=true;
+ await page.getByRole('button',{name:'Sign out',exact:true}).click();
+ await page.getByRole('button',{name:'Create account',exact:true}).waitFor();evidence.logout=true;
+ await page.locator('#account-email').fill(email);await page.locator('#account-password').fill(password);
+ await page.getByRole('button',{name:'Sign in to my account',exact:true}).click();
+ await page.getByRole('heading',{name:'You’re signed in.'}).waitFor();evidence.emailSignin=true;
+ await page.getByRole('button',{name:'Sign out',exact:true}).click();
+ const popupPromise=page.waitForEvent('popup');await page.getByRole('button',{name:'Sign in with Google',exact:true}).click();
+ const popup=await popupPromise;await popup.waitForURL(url=>url.hostname==='accounts.google.com',{timeout:45000});
+ evidence.googleOAuthReached=true;await popup.close();
+ await page.getByRole('alert').filter({hasText:'cancelled'}).waitFor({timeout:15000});evidence.googleCancellation=true;
+ assert.equal(evidence.anonymousSignupRequests,0);
+ writeFileSync('Docs/cloud-auth-browser.json',JSON.stringify(evidence,null,2));
+ console.log('Real email signup/signin, backend token verification, reload/logout and Google OAuth entry/cancellation passed. Google account completion requires the user.');
+}finally{await browser.close();}

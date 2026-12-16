@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Catalog access goes through the validated API. No browser writes/reads.
+    // Admin SDK bypasses rules: restrict its IAM and enforce API ownership in M4.
+    match /{document=**} { allow read, write: if false; }
+  }
+}

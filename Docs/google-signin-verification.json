@@ -1,0 +1,15 @@
+{
+  "project": "roamify-df49c",
+  "googleAccountPresent": false,
+  "googleAccountEnabled": false,
+  "googleEmailVerified": false,
+  "googleSignInWithin24Hours": false,
+  "noEmulators": true,
+  "currentBrowserTokenInspected": false,
+  "firestoreRead": true,
+  "cloudConfig": true,
+  "googleEnabled": true,
+  "unauthenticatedRejected": true,
+  "invalidTokenRejected": true,
+  "loginPageAvailable": true
+}

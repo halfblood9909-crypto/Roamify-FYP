@@ -1,0 +1,119 @@
+{
+  "$defs": {
+    "TripRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "destination": {
+          "enum": [
+            "Hunza",
+            "Skardu",
+            "Murree",
+            "Swat",
+            "Lahore"
+          ],
+          "title": "Destination",
+          "type": "string"
+        },
+        "start_date": {
+          "format": "date",
+          "title": "Start Date",
+          "type": "string"
+        },
+        "end_date": {
+          "format": "date",
+          "title": "End Date",
+          "type": "string"
+        },
+        "budget": {
+          "exclusiveMinimum": 0,
+          "maximum": 10000000,
+          "title": "Budget",
+          "type": "integer"
+        },
+        "people": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "People",
+          "type": "integer"
+        },
+        "stay_id": {
+          "anyOf": [
+            {
+              "maxLength": 100,
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stay Id"
+        },
+        "transport_id": {
+          "anyOf": [
+            {
+              "maxLength": 100,
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Transport Id"
+        }
+      },
+      "required": [
+        "destination",
+        "start_date",
+        "end_date",
+        "budget",
+        "people"
+      ],
+      "title": "TripRequest",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "trip": {
+      "$ref": "#/$defs/TripRequest"
+    },
+    "rooms": {
+      "maximum": 20,
+      "minimum": 1,
+      "title": "Rooms",
+      "type": "integer"
+    },
+    "origin": {
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Origin",
+      "type": "string"
+    },
+    "visitor_category": {
+      "default": "domestic",
+      "enum": [
+        "domestic",
+        "student",
+        "foreign"
+      ],
+      "title": "Visitor Category",
+      "type": "string"
+    },
+    "adults_only_confirmed": {
+      "default": false,
+      "title": "Adults Only Confirmed",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "trip",
+    "rooms",
+    "origin"
+  ],
+  "title": "RealPlanRequest",
+  "type": "object"
+}

@@ -1,0 +1,34 @@
+{
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "checks": [
+    "real stored trip reopened through signed-in browser",
+    "light/dark text and placeholder contrast >= 4.5:1",
+    "receipt demo disclaimer visible in print and A4 PDF generated",
+    "itinerary print hides assistant and generates A4 PDF",
+    "390px layout and images /planner",
+    "390px layout and images /accommodation",
+    "390px layout and images /transportation",
+    "390px layout and images /activities",
+    "390px layout and images /weather",
+    "390px layout and images /cost",
+    "390px layout and images /payments",
+    "390px layout and images /invoicing",
+    "390px layout and images /saved-trips",
+    "390px layout and images /login"
+  ],
+  "light": {
+    "text": "rgb(22, 43, 37)",
+    "background": "rgb(246, 248, 245)",
+    "placeholder": "rgb(82, 100, 91)",
+    "textContrast": 13.982028495111757,
+    "placeholderContrast": 5.900329101298854
+  },
+  "dark": {
+    "text": "rgb(240, 244, 235)",
+    "background": "rgb(19, 34, 26)",
+    "placeholder": "rgb(180, 196, 184)",
+    "textContrast": 14.822016103190867,
+    "placeholderContrast": 9.067656191710988
+  }
+}

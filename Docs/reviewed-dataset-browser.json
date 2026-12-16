@@ -1,0 +1,81 @@
+{
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "checks": [
+    {
+      "destination": "Hunza",
+      "kind": "stays",
+      "count": 5
+    },
+    {
+      "destination": "Skardu",
+      "kind": "stays",
+      "count": 5
+    },
+    {
+      "destination": "Murree",
+      "kind": "stays",
+      "count": 5
+    },
+    {
+      "destination": "Swat",
+      "kind": "stays",
+      "count": 5
+    },
+    {
+      "destination": "Lahore",
+      "kind": "stays",
+      "count": 5
+    },
+    {
+      "destination": "Hunza",
+      "kind": "transport",
+      "count": 3
+    },
+    {
+      "destination": "Skardu",
+      "kind": "transport",
+      "count": 3
+    },
+    {
+      "destination": "Murree",
+      "kind": "transport",
+      "count": 3
+    },
+    {
+      "destination": "Swat",
+      "kind": "transport",
+      "count": 3
+    },
+    {
+      "destination": "Lahore",
+      "kind": "transport",
+      "count": 4
+    },
+    {
+      "destination": "Hunza",
+      "kind": "activities",
+      "count": 5
+    },
+    {
+      "destination": "Skardu",
+      "kind": "activities",
+      "count": 5
+    },
+    {
+      "destination": "Murree",
+      "kind": "activities",
+      "count": 5
+    },
+    {
+      "destination": "Swat",
+      "kind": "activities",
+      "count": 5
+    },
+    {
+      "destination": "Lahore",
+      "kind": "activities",
+      "count": 5
+    }
+  ]
+}

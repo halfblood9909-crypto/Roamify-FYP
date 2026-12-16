@@ -1,0 +1,15 @@
+{
+  "google": true,
+  "backend_identity": true,
+  "saved": true,
+  "reopened": true,
+  "edited_resaved": true,
+  "reopened_edit": true,
+  "gemini": true,
+  "weather": true,
+  "at": "2026-11-14T20:33:00.365500+00:00",
+  "originalUnderGoogleOwner": true,
+  "editedUnderSameGoogleOwner": true,
+  "originalBudgetPreserved": true,
+  "editedBudgetPersisted": true
+}

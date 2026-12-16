@@ -1,0 +1,10 @@
+{
+  "intentionalStopRespected": true,
+  "watchdogDidNotResurrectStoppedServices": true,
+  "servicesRestarted": {
+    "backend": true,
+    "frontend": true,
+    "worker": true,
+    "worker-watchdog": true
+  }
+}

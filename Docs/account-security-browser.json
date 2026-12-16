@@ -1,0 +1,12 @@
+{
+  "realFirebase": true,
+  "inboxDeliveryVerified": false,
+  "emailSendingQuotaBlocked": true,
+  "realVerificationCodeApplied": true,
+  "refreshedVerifiedStatus": true,
+  "realResetCodeApplied": true,
+  "newPasswordSignin": true,
+  "oldPasswordRejected": true,
+  "reusedCodeRejected": true,
+  "invalidCodeRejected": true
+}

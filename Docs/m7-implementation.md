@@ -1,0 +1,13 @@
+# M7 demo confirmation and receipts
+
+11 November 2026. No real payment or supplier reservation is performed.
+
+POST /api/v2/demo-receipts accepts only a signed-in owner's saved ID, expected revision and explicit boolean demo acknowledgement, with Idempotency-Key. Amounts/owners supplied by clients are rejected. The transaction reads the immutable owned result, checks complete cost lines, whole-PKR total, budget and future departure, creates one deterministic receipt per saved revision and increments the result receipt reference atomically. Conflicting retry keys fail. Concurrent duplicate requests return the same receipt. Each new retry key is bound even when the receipt already exists.
+
+GET /api/v2/demo-receipts lists owner-scoped receipts with bounded cursor pagination. GET /api/v2/demo-receipts/{id} returns an owner-only receipt. Each receipt includes a copied original plan, integrity hash, issued time, currency, server amount and DEMO — NO PAYMENT COLLECTED — NO SUPPLIER BOOKING. Saved-pointer removal cannot delete or change its receipt; referenced results remain retained. Direct Firestore client access remains denied; snapshot indexing is excluded.
+
+Payments now requires an opened saved trip and explicit demo acknowledgement. Successful confirmation links to Invoicing. Invoicing loads stored records, supports pagination/retry, clears on account changes and offers browser printing. No card, wallet PIN or OTP fields exist. Standalone PDF generation is deferred; browser print is available.
+
+Verification: five receipt contract/emulator tests passed, including simultaneous duplicate confirmation, one reference increment, cross-owner denial, guest denial, tampered amounts, false/nonboolean acknowledgement, stale revision, over-budget rejection, conflicting keys and immutable receipt after saved-trip removal. Combined receipt/account checks passed before the extra concurrency case (19 checks). All 22 frontend tests passed with acknowledgement gating, ID-only receipt payload and stored receipt rendering. Production build passed. Actual browser: link local guest account → save original Gemini/weather trip → Payments acknowledgement → confirm PKR 46,400 → stored receipt → reload retains exactly one receipt. Eight-page and independent live weather checks passed. Screenshot: Docs/design/m7-demo-receipt.png. Local demo Firebase remains configured; cloud deployment is not verified.
+
+Final post-restart live provider smoke: Swat, Skardu, Hunza and Murree assisted; Lahore used the labelled safe fallback on this run. Weather remained available. Provider fallback is reported, not counted as live AI success for Lahore.

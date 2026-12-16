@@ -1,0 +1,13 @@
+{
+  "realFirebase": true,
+  "productionPublishedSyntheticPrices": false,
+  "adminAccess": true,
+  "scopeChangeClearsOldPrice": true,
+  "unknownDraftSaved": true,
+  "unknownPublicationRejected": true,
+  "reloadReopen": true,
+  "auditVisible": true,
+  "mobile": true,
+  "regularUserDenied": true,
+  "unsignedDenied": true
+}

@@ -1,0 +1,66 @@
+{
+  "headless": false,
+  "windowsCaptureUsed": false,
+  "comparisonReloadBeforeSelection": true,
+  "selectionSavePdfAndCostAllTiers": true,
+  "reopenedTiers": [
+    "economy",
+    "standard",
+    "premium"
+  ],
+  "premiumReceiptMatches": true,
+  "savedStandardReopened": true,
+  "selectedStandardAssistantVerified": true,
+  "crossOwnerDenied": true,
+  "totals": [
+    65000,
+    78800,
+    93200
+  ],
+  "weather": "available",
+  "aiProposal": {
+    "method": "gemini",
+    "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+    "status": "assisted",
+    "model": "gemini-3.5-flash-lite",
+    "catalog_validated": true
+  },
+  "generation": [
+    {
+      "tier": "economy",
+      "status": "fallback"
+    },
+    {
+      "tier": "standard",
+      "status": "fallback"
+    },
+    {
+      "tier": "premium",
+      "status": "fallback"
+    }
+  ],
+  "mobileOverflow": false,
+  "visibleDemoPassed": true,
+  "headlessVerificationPassed": true,
+  "browserLeftOpen": true,
+  "pdfChecks": [
+    {
+      "tier": "economy",
+      "total": 65000,
+      "pages": 2,
+      "verified": true
+    },
+    {
+      "tier": "standard",
+      "total": 78800,
+      "pages": 2,
+      "verified": true
+    },
+    {
+      "tier": "premium",
+      "total": 93200,
+      "pages": 2,
+      "verified": true
+    }
+  ]
+}

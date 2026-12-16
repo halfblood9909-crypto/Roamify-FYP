@@ -1,0 +1,17 @@
+{
+  "headless": true,
+  "windows_capture_used": false,
+  "real_firebase_login": true,
+  "positive_ui_uses_explicit_synthetic_contract": true,
+  "production_fake_quotes": false,
+  "regular_cannot_open_admin": true,
+  "live_saved_trip_open_edit_resave": true,
+  "real_unknown_prices_not_invented": true,
+  "explicit_version_bound_approval_then_separate_submit": true,
+  "request_survives_reload": true,
+  "partial_supplier_status_not_complete": true,
+  "mobile_and_print": true,
+  "incomplete_terms_block_approval": true,
+  "admin_records_only_attested_supplier_facts": true,
+  "manual_final_label_and_no_payment": true
+}

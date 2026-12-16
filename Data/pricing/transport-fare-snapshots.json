@@ -1,0 +1,74 @@
+{
+  "offers": [
+    {
+      "listing_id": "hunza-reviewed-natco",
+      "destination": "Hunza",
+      "source_url": "https://natco.gov.pk/",
+      "reviewed_on": "2026-11-13",
+      "all_mandatory_charges_confirmed": false,
+      "legs": [
+        {
+          "origin": "Rawalpindi",
+          "destination": "Hunza",
+          "service_date": "2026-11-16",
+          "departure_time": "02:00 PM",
+          "service_class": "Hino Natco",
+          "display_fare_minor": 400000,
+          "evidence_file": "natco-hunza-outward.txt",
+          "evidence_sha256": "dcb47e7f5278190db4d8202339fbf13cfb3af85c1459888ba23c15614328975d"
+        },
+        {
+          "origin": "Hunza",
+          "destination": "Rawalpindi",
+          "service_date": "2026-11-18",
+          "departure_time": "08:00 AM",
+          "service_class": "Hino Natco",
+          "display_fare_minor": 535000,
+          "evidence_file": "natco-hunza-return.txt",
+          "evidence_sha256": "46b89791763b599fb1ee1209a7615757b3f8a27ef76c5edc0bc8fb7413a448d9"
+        }
+      ],
+      "conditions": [
+        "Separate official dated search for each direction; return fare was not inferred from outward fare.",
+        "Displayed fare references only; complete fee breakdown, precise passenger eligibility and group-seat availability were not supplied. No group total or scaling is accepted.",
+        "Rawalpindi terminal route; Islamabad feeder transfer and overnight arrival/check-in timing remain unconfirmed.",
+        "NATCO currently displays a restriction on foreign travellers. Do not treat this reference as confirmation of eligibility."
+      ]
+    },
+    {
+      "listing_id": "skardu-reviewed-natco",
+      "destination": "Skardu",
+      "source_url": "https://natco.gov.pk/",
+      "reviewed_on": "2026-11-13",
+      "all_mandatory_charges_confirmed": false,
+      "legs": [
+        {
+          "origin": "Rawalpindi",
+          "destination": "Skardu",
+          "service_date": "2026-11-16",
+          "departure_time": "03:30 PM",
+          "service_class": "Youtong Natco",
+          "display_fare_minor": 500000,
+          "evidence_file": "natco-skardu-outward.txt",
+          "evidence_sha256": "cf57e434799d4e03ddd51276b2e3f1b7c2b393d1ebcfa035c4397c9e0ccae3f3"
+        },
+        {
+          "origin": "Skardu",
+          "destination": "Rawalpindi",
+          "service_date": "2026-11-18",
+          "departure_time": "08:30 AM",
+          "service_class": "Youtong Natco",
+          "display_fare_minor": 650000,
+          "evidence_file": "natco-skardu-return.txt",
+          "evidence_sha256": "c2be5ec0ca35d28183e45c1cc6e3dd145903a6d4a5a9f32706e684fb9ae118f9"
+        }
+      ],
+      "conditions": [
+        "Separate official dated search for each direction; return fare was not inferred from outward fare.",
+        "Displayed fare references only; complete fee breakdown, precise passenger eligibility and group-seat availability were not supplied. No group total or scaling is accepted.",
+        "Rawalpindi terminal route; Islamabad feeder transfer and overnight arrival/check-in timing remain unconfirmed.",
+        "NATCO currently displays a restriction on foreign travellers. Do not treat this reference as confirmation of eligibility."
+      ]
+    }
+  ]
+}

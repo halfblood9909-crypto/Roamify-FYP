@@ -1,0 +1,98 @@
+[
+  {
+    "destination": "Skardu",
+    "checked_at": "2026-11-16T11:58:45.446Z",
+    "trip": {
+      "destination": "Skardu",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-20",
+      "budget": 100000,
+      "people": 3,
+      "stay_id": null,
+      "transport_id": null
+    },
+    "activities": [
+      "Kharpocho Fort",
+      "Manthal Buddha Rock",
+      "Satpara Lake sightseeing"
+    ],
+    "weather": "available",
+    "required_agent_tools_verified": true,
+    "exact_snapshot_restored": true,
+    "unknown_prices": true,
+    "owner_isolation": true,
+    "mobile": true
+  },
+  {
+    "destination": "Murree",
+    "checked_at": "2026-11-16T12:05:04.683Z",
+    "trip": {
+      "destination": "Murree",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-20",
+      "budget": 100000,
+      "people": 3,
+      "stay_id": null,
+      "transport_id": null
+    },
+    "activities": [
+      "Mall Road walk",
+      "Kashmir Point viewpoint",
+      "Murree Archives gallery"
+    ],
+    "weather": "available",
+    "required_agent_tools_verified": true,
+    "exact_snapshot_restored": true,
+    "unknown_prices": true,
+    "owner_isolation": true,
+    "mobile": true
+  },
+  {
+    "destination": "Swat",
+    "checked_at": "2026-11-16T12:11:29.244Z",
+    "trip": {
+      "destination": "Swat",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-20",
+      "budget": 100000,
+      "people": 3,
+      "stay_id": null,
+      "transport_id": null
+    },
+    "activities": [
+      "Swat Museum",
+      "Butkara-I archaeological site",
+      "Shingardar Stupa"
+    ],
+    "weather": "available",
+    "required_agent_tools_verified": true,
+    "exact_snapshot_restored": true,
+    "unknown_prices": true,
+    "owner_isolation": true,
+    "mobile": true
+  },
+  {
+    "destination": "Lahore",
+    "checked_at": "2026-11-16T12:13:55.487Z",
+    "trip": {
+      "destination": "Lahore",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-20",
+      "budget": 100000,
+      "people": 3,
+      "stay_id": null,
+      "transport_id": null
+    },
+    "activities": [
+      "Badshahi Mosque",
+      "Lahore Fort",
+      "Shalimar Gardens"
+    ],
+    "weather": "available",
+    "required_agent_tools_verified": true,
+    "exact_snapshot_restored": true,
+    "unknown_prices": true,
+    "owner_isolation": true,
+    "mobile": true
+  }
+]

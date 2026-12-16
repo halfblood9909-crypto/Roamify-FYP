@@ -1,0 +1,9 @@
+{
+  "emailPasswordEnabled": true,
+  "localhostAuthorized": true,
+  "sendMethod": "DEFAULT",
+  "customSmtpConfigured": false,
+  "verificationTemplateConfigured": true,
+  "resetTemplateConfigured": true,
+  "usesCustomCallback": true
+}

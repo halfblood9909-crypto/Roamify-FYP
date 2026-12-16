@@ -1,0 +1,349 @@
+{
+  "checked_at": "2026-11-18T10:40:36.999Z",
+  "headless": true,
+  "windows_capture_used": false,
+  "real_firebase_auth": true,
+  "real_backend_and_firestore": true,
+  "response_mocks": false,
+  "isolated_synthetic_supplier_offers": true,
+  "production_fake_quotes": false,
+  "actual_supplier_contacts": 0,
+  "actual_reservations": 0,
+  "payments": 0,
+  "steps": [
+    "Exact canonical quote review; approval disabled until all acknowledgements.",
+    "Approval alone creates no request; separate submit remains supplier-pending.",
+    "Manual contact is pending; partial confirmation is incomplete; withdrawal waits for supplier cancellation; final cancellation survives reload."
+  ],
+  "screenshots": [
+    "Docs/design/g5-live/01-quote-review.png",
+    "Docs/design/g5-live/02-user-approved-not-submitted.png",
+    "Docs/design/g5-live/03-request-pending.png",
+    "Docs/design/g5-live/04-awaiting-supplier.png",
+    "Docs/design/g5-live/05-partial-supplier-confirmation.png",
+    "Docs/design/g5-live/06-cancellation-pending.png",
+    "Docs/design/g5-live/07-cancelled-after-supplier-evidence.png",
+    "Docs/design/g5-live/08-mobile-cancelled.png"
+  ],
+  "production_unknown_prices_remain_unknown": true,
+  "reload_resumes_same_persisted_request": true,
+  "admin_role_enforced": true,
+  "cross_owner_denied": true,
+  "partial_never_complete": true,
+  "customer_cannot_fake_supplier_cancellation": true,
+  "cancellation_prevents_late_confirmation": true,
+  "cancellation_persisted_after_reload": true,
+  "audit_private_evidence_hidden": true,
+  "mobile_print": true,
+  "saved_canonical_plan_reopens_with_review_link": true,
+  "http_trace": [
+    {
+      "path": "/api/real/plans",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-reviews",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-reviews/a5fb0b8788ba11736eeacc83fe03133c",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-reviews/a5fb0b8788ba11736eeacc83fe03133c/approve",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-reviews/a5fb0b8788ba11736eeacc83fe03133c",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-reviews/a5fb0b8788ba11736eeacc83fe03133c/submit",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-reviews/a5fb0b8788ba11736eeacc83fe03133c",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/supplier-update",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/supplier-update",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/withdraw",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/supplier-update",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55/events",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/plans",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/api/admin/booking-requests/ccf6d7df2442452c1186e819f7fb4b55",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/plans/086abfa2093982ab70afab51620e0f11/save",
+      "method": "POST",
+      "status": 201
+    },
+    {
+      "path": "/api/real/saved-trips",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/real/saved-trips/c76c98a8891637baddd3bb6310511b90",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "completed_at": "2026-11-18T10:42:07.320Z",
+  "qa_server_stopped": true,
+  "qa_records_and_accounts_removed": true
+}

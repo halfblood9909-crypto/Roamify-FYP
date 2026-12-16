@@ -1,0 +1,26 @@
+{
+  "emulated": true,
+  "realProviderLoginTested": false,
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "providers": [
+    {
+      "provider": "Google",
+      "signup": true,
+      "cancellation": true,
+      "guestUidPreserved": true,
+      "backendAccepted": true,
+      "reload": true,
+      "existingAccountSignin": true
+    },
+    {
+      "provider": "Apple",
+      "signup": true,
+      "cancellation": true,
+      "guestUidPreserved": true,
+      "backendAccepted": true,
+      "reload": true,
+      "existingAccountSignin": true
+    }
+  ]
+}

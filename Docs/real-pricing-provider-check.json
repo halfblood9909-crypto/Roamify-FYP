@@ -1,0 +1,10 @@
+{
+  "generation": {
+    "method": "gemini",
+    "status": "assisted",
+    "catalog_validated": true,
+    "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "weather_status": "available"
+}

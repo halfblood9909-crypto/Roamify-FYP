@@ -1,0 +1,3177 @@
+{
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/real/booking-reviews": {
+      "post": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Create",
+        "operationId": "create_api_real_booking_reviews_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{16,128}$",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateQuoteReview"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-reviews/{id}": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Review",
+        "operationId": "review_api_real_booking_reviews__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-reviews/{id}/approve": {
+      "post": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Approve",
+        "operationId": "approve_api_real_booking_reviews__id__approve_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApproveQuote"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-reviews/{id}/submit": {
+      "post": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Submit",
+        "operationId": "submit_api_real_booking_reviews__id__submit_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubmitBooking"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-requests": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Requests",
+        "operationId": "requests_api_real_booking_requests_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-requests/{id}": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Request",
+        "operationId": "request_api_real_booking_requests__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-requests/{id}/events": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Events",
+        "operationId": "events_api_real_booking_requests__id__events_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/booking-requests/{id}/withdraw": {
+      "post": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Withdraw",
+        "operationId": "withdraw_api_real_booking_requests__id__withdraw_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WithdrawBooking"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/booking-requests": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Admin Requests",
+        "operationId": "admin_requests_api_admin_booking_requests_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/booking-requests/{id}": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Admin Request",
+        "operationId": "admin_request_api_admin_booking_requests__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/booking-requests/{id}/events": {
+      "get": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Admin Events",
+        "operationId": "admin_events_api_admin_booking_requests__id__events_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/booking-requests/{id}/supplier-update": {
+      "post": {
+        "tags": [
+          "manual booking requests"
+        ],
+        "summary": "Supplier Update",
+        "operationId": "supplier_update_api_admin_booking_requests__id__supplier_update_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RecordSupplierUpdate"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Activity": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/Provenance"
+          },
+          "price": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Price"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "culture",
+              "outdoor",
+              "food",
+              "unspecified"
+            ],
+            "title": "Category",
+            "default": "unspecified"
+          },
+          "weather_suitability": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "indoor",
+              "outdoor",
+              "mixed"
+            ],
+            "title": "Weather Suitability",
+            "default": "unreviewed"
+          },
+          "suitability_basis": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Suitability Basis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provenance",
+          "price"
+        ],
+        "title": "Activity"
+      },
+      "AdminQuoteDraft": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "stay",
+              "transport",
+              "activity",
+              "meal",
+              "transfer"
+            ],
+            "title": "Category"
+          },
+          "destination": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Destination"
+          },
+          "listing_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,99}$",
+            "title": "Listing Id"
+          },
+          "supplier": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Supplier"
+          },
+          "supplier_reference": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Supplier Reference",
+            "default": ""
+          },
+          "start_date": {
+            "type": "string",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "type": "string",
+            "title": "End Date"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "party_basis": {
+            "type": "string",
+            "const": "adults_only",
+            "title": "Party Basis",
+            "default": "adults_only"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category",
+            "default": "domestic"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency",
+            "default": "PKR"
+          },
+          "availability": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "available",
+              "request_only",
+              "unavailable"
+            ],
+            "title": "Availability",
+            "default": "unknown"
+          },
+          "rooms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rooms"
+          },
+          "room_type": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Room Type",
+            "default": ""
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Origin",
+            "default": ""
+          },
+          "pricing": {
+            "$ref": "#/components/schemas/DraftPricing"
+          },
+          "return_pricing": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DraftPricing"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "observed_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed At"
+          },
+          "valid_until": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valid Until"
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Source Url",
+            "default": ""
+          },
+          "evidence": {
+            "type": "string",
+            "maxLength": 12000,
+            "title": "Evidence",
+            "default": ""
+          },
+          "inclusions": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Inclusions",
+            "default": ""
+          },
+          "exclusions": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Exclusions",
+            "default": ""
+          },
+          "supplier_terms": {
+            "type": "string",
+            "maxLength": 4000,
+            "title": "Supplier Terms",
+            "default": ""
+          },
+          "payment_terms": {
+            "type": "string",
+            "maxLength": 4000,
+            "title": "Payment Terms",
+            "default": ""
+          },
+          "cancellation_terms": {
+            "type": "string",
+            "maxLength": 4000,
+            "title": "Cancellation Terms",
+            "default": ""
+          },
+          "booking_terms_confirmed": {
+            "type": "boolean",
+            "title": "Booking Terms Confirmed",
+            "default": false
+          },
+          "covers_meals": {
+            "type": "boolean",
+            "title": "Covers Meals",
+            "default": false
+          },
+          "covers_local_transfers": {
+            "type": "boolean",
+            "title": "Covers Local Transfers",
+            "default": false
+          },
+          "covers_activities": {
+            "type": "boolean",
+            "title": "Covers Activities",
+            "default": false
+          },
+          "full_service_confirmed": {
+            "type": "boolean",
+            "title": "Full Service Confirmed",
+            "default": false
+          },
+          "covered_activity_ids": {
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Covered Activity Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "category",
+          "destination",
+          "listing_id",
+          "supplier",
+          "start_date",
+          "end_date",
+          "people"
+        ],
+        "title": "AdminQuoteDraft"
+      },
+      "AgentPlanRequest": {
+        "properties": {
+          "planning": {
+            "$ref": "#/components/schemas/RealPlanRequest"
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Notes",
+            "default": ""
+          },
+          "pace": {
+            "type": "string",
+            "enum": [
+              "relaxed",
+              "balanced",
+              "active"
+            ],
+            "title": "Pace",
+            "default": "balanced"
+          },
+          "avoid_strenuous": {
+            "type": "boolean",
+            "title": "Avoid Strenuous",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "planning"
+        ],
+        "title": "AgentPlanRequest"
+      },
+      "ApproveQuote": {
+        "properties": {
+          "review_hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Review Hash"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "maximum": 1000000.0,
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "scope_and_total_accepted": {
+            "type": "boolean",
+            "title": "Scope And Total Accepted",
+            "default": false
+          },
+          "supplier_terms_read": {
+            "type": "boolean",
+            "title": "Supplier Terms Read",
+            "default": false
+          },
+          "manual_request_understood": {
+            "type": "boolean",
+            "title": "Manual Request Understood",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "review_hash",
+          "expected_revision"
+        ],
+        "title": "ApproveQuote"
+      },
+      "AssistantRequest": {
+        "properties": {
+          "message": {
+            "type": "string",
+            "maxLength": 1500,
+            "minLength": 1,
+            "title": "Message"
+          },
+          "brief": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Brief"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "message"
+        ],
+        "title": "AssistantRequest"
+      },
+      "Brief": {
+        "properties": {
+          "destination": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "Hunza",
+                  "Skardu",
+                  "Murree",
+                  "Swat",
+                  "Lahore"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Destination"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End Date"
+          },
+          "people": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "People"
+          },
+          "budget": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 10000000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Budget"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "Brief"
+      },
+      "CatalogItem": {
+        "properties": {
+          "destination_id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Destination Id"
+          },
+          "destination_name": {
+            "type": "string",
+            "title": "Destination Name"
+          },
+          "record": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Stay"
+              },
+              {
+                "$ref": "#/components/schemas/Transport"
+              },
+              {
+                "$ref": "#/components/schemas/Activity"
+              },
+              {
+                "$ref": "#/components/schemas/ReviewedListing"
+              }
+            ],
+            "title": "Record"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "destination_id",
+          "destination_name",
+          "record"
+        ],
+        "title": "CatalogItem"
+      },
+      "CatalogPage": {
+        "properties": {
+          "catalog_revision": {
+            "type": "string",
+            "title": "Catalog Revision"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/CatalogItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          },
+          "inventory_status": {
+            "type": "string",
+            "enum": [
+              "sample",
+              "curated",
+              "provider",
+              "mixed"
+            ],
+            "title": "Inventory Status"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "catalog_revision",
+          "items",
+          "next_cursor",
+          "inventory_status"
+        ],
+        "title": "CatalogPage"
+      },
+      "ConfirmReceipt": {
+        "properties": {
+          "saved_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Saved Id"
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Expected Revision"
+          },
+          "demo_acknowledged": {
+            "type": "boolean",
+            "const": true,
+            "title": "Demo Acknowledged"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "saved_id",
+          "expected_revision",
+          "demo_acknowledged"
+        ],
+        "title": "ConfirmReceipt"
+      },
+      "Costs": {
+        "properties": {
+          "accommodation": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Accommodation"
+          },
+          "transport": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Transport"
+          },
+          "activities": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Activities"
+          },
+          "meals": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Meals"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "accommodation",
+          "transport",
+          "activities",
+          "meals"
+        ],
+        "title": "Costs"
+      },
+      "CreateJobRequest": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "single",
+              "three_plans"
+            ],
+            "title": "Mode",
+            "default": "single"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip"
+        ],
+        "title": "CreateJobRequest"
+      },
+      "CreateQuoteReview": {
+        "properties": {
+          "result_set_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Result Set Id"
+          },
+          "tier": {
+            "type": "string",
+            "enum": [
+              "economy",
+              "standard",
+              "premium"
+            ],
+            "title": "Tier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "result_set_id",
+          "tier"
+        ],
+        "title": "CreateQuoteReview"
+      },
+      "DayEligibility": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "allowed_activity_ids": {
+            "items": {
+              "type": "string",
+              "maxLength": 100,
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+            },
+            "type": "array",
+            "title": "Allowed Activity Ids"
+          },
+          "restricted": {
+            "type": "boolean",
+            "title": "Restricted"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "date",
+          "allowed_activity_ids",
+          "restricted",
+          "reason"
+        ],
+        "title": "DayEligibility"
+      },
+      "Destination": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Name"
+          },
+          "region": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Region"
+          },
+          "tagline": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Tagline"
+          },
+          "hotel": {
+            "$ref": "#/components/schemas/Stay"
+          },
+          "transport": {
+            "$ref": "#/components/schemas/Transport"
+          },
+          "activities": {
+            "items": {
+              "$ref": "#/components/schemas/Activity"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Activities"
+          },
+          "activity_options": {
+            "items": {
+              "$ref": "#/components/schemas/Activity"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Activity Options"
+          },
+          "stay_options": {
+            "items": {
+              "$ref": "#/components/schemas/Stay"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Stay Options"
+          },
+          "transport_options": {
+            "items": {
+              "$ref": "#/components/schemas/Transport"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Transport Options"
+          },
+          "reviewed_stays": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedListing"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Reviewed Stays"
+          },
+          "reviewed_transport": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedListing"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Reviewed Transport"
+          },
+          "reviewed_activities": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedListing"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Reviewed Activities"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "region",
+          "tagline",
+          "hotel",
+          "transport",
+          "activities"
+        ],
+        "title": "Destination"
+      },
+      "DraftCharge": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "amount_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 1000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Amount Minor"
+          },
+          "treatment": {
+            "type": "string",
+            "enum": [
+              "included",
+              "additional"
+            ],
+            "title": "Treatment",
+            "default": "additional"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "title": "DraftCharge"
+      },
+      "DraftPricing": {
+        "properties": {
+          "display_amount_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 1000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Display Amount Minor"
+          },
+          "mandatory_charges": {
+            "items": {
+              "$ref": "#/components/schemas/DraftCharge"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Mandatory Charges"
+          },
+          "mandatory_charges_complete": {
+            "type": "boolean",
+            "title": "Mandatory Charges Complete",
+            "default": false
+          },
+          "charges_statement": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Charges Statement",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DraftPricing"
+      },
+      "Edit": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "quote": {
+            "$ref": "#/components/schemas/AdminQuoteDraft"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "quote"
+        ],
+        "title": "Edit"
+      },
+      "Forecast": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "partial",
+              "unavailable",
+              "outside_forecast_range"
+            ],
+            "title": "Status"
+          },
+          "source": {
+            "type": "string",
+            "const": "Open-Meteo",
+            "title": "Source"
+          },
+          "source_url": {
+            "type": "string",
+            "const": "https://open-meteo.com/",
+            "title": "Source Url"
+          },
+          "location": {
+            "type": "string",
+            "title": "Location"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "timezone": {
+            "type": "string",
+            "const": "Asia/Karachi",
+            "title": "Timezone"
+          },
+          "fetched_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fetched At"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/ForecastDay"
+            },
+            "type": "array",
+            "title": "Days"
+          },
+          "missing_dates": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing Dates"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "PLAN_BUDGET_BASELINE",
+                  "PLAN_TIER_POLICY",
+                  "GEMINI_NOT_CONFIGURED",
+                  "GEMINI_INVALID_CONFIG",
+                  "GEMINI_TIMEOUT",
+                  "GEMINI_RATE_LIMIT",
+                  "GEMINI_AUTH_ERROR",
+                  "GEMINI_MODEL_NOT_FOUND",
+                  "GEMINI_UNAVAILABLE",
+                  "GEMINI_INVALID_OUTPUT",
+                  "GEMINI_CONNECTION_ERROR",
+                  "WEATHER_DISABLED",
+                  "WEATHER_OUTSIDE_RANGE",
+                  "WEATHER_TIMEOUT",
+                  "WEATHER_RATE_LIMIT",
+                  "WEATHER_UNAVAILABLE",
+                  "WEATHER_INVALID_OUTPUT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status",
+          "source",
+          "source_url",
+          "location",
+          "latitude",
+          "longitude",
+          "timezone",
+          "fetched_at",
+          "days",
+          "missing_dates",
+          "message"
+        ],
+        "title": "Forecast"
+      },
+      "ForecastDay": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "code": {
+            "type": "integer",
+            "title": "Code"
+          },
+          "condition": {
+            "type": "string",
+            "title": "Condition"
+          },
+          "low_c": {
+            "type": "number",
+            "maximum": 70.0,
+            "minimum": -100.0,
+            "title": "Low C"
+          },
+          "high_c": {
+            "type": "number",
+            "maximum": 70.0,
+            "minimum": -100.0,
+            "title": "High C"
+          },
+          "precipitation_probability": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Precipitation Probability"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "date",
+          "code",
+          "condition",
+          "low_c",
+          "high_c",
+          "precipitation_probability"
+        ],
+        "title": "ForecastDay"
+      },
+      "Generation": {
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": [
+              "deterministic",
+              "gemini"
+            ],
+            "title": "Method"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "not_configured",
+              "fallback",
+              "assisted"
+            ],
+            "title": "Status"
+          },
+          "catalog_validated": {
+            "type": "boolean",
+            "const": true,
+            "title": "Catalog Validated"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model"
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "PLAN_BUDGET_BASELINE",
+                  "PLAN_TIER_POLICY",
+                  "GEMINI_NOT_CONFIGURED",
+                  "GEMINI_INVALID_CONFIG",
+                  "GEMINI_TIMEOUT",
+                  "GEMINI_RATE_LIMIT",
+                  "GEMINI_AUTH_ERROR",
+                  "GEMINI_MODEL_NOT_FOUND",
+                  "GEMINI_UNAVAILABLE",
+                  "GEMINI_INVALID_OUTPUT",
+                  "GEMINI_CONNECTION_ERROR",
+                  "WEATHER_DISABLED",
+                  "WEATHER_OUTSIDE_RANGE",
+                  "WEATHER_TIMEOUT",
+                  "WEATHER_RATE_LIMIT",
+                  "WEATHER_UNAVAILABLE",
+                  "WEATHER_INVALID_OUTPUT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "method",
+          "status",
+          "catalog_validated",
+          "message"
+        ],
+        "title": "Generation"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "JobStatus": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Id"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed",
+              "cancelled"
+            ],
+            "title": "State"
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "planning",
+              "publishing",
+              "complete"
+            ],
+            "title": "Stage"
+          },
+          "attempt": {
+            "type": "integer",
+            "maximum": 3.0,
+            "minimum": 0.0,
+            "title": "Attempt"
+          },
+          "result_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{32}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Result Id"
+          },
+          "result_revision": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Result Revision"
+          },
+          "error_code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "DEADLINE_EXCEEDED",
+                  "ATTEMPTS_EXHAUSTED",
+                  "PLANNING_FAILED"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error Code"
+          },
+          "poll_after_ms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 10000.0,
+                "minimum": 1000.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Poll After Ms"
+          },
+          "recommendation_set_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{32}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommendation Set Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "state",
+          "stage",
+          "attempt"
+        ],
+        "title": "JobStatus"
+      },
+      "Lookup": {
+        "properties": {
+          "destination": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Destination"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "stay",
+              "transport",
+              "activity",
+              "meal",
+              "transfer"
+            ],
+            "title": "Category"
+          },
+          "listing_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,99}$",
+            "title": "Listing Id"
+          },
+          "start_date": {
+            "type": "string",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "type": "string",
+            "title": "End Date"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category"
+          },
+          "adults_only_confirmed": {
+            "type": "boolean",
+            "title": "Adults Only Confirmed",
+            "default": false
+          },
+          "rooms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rooms"
+          },
+          "room_type": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Room Type",
+            "default": ""
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Origin",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "destination",
+          "category",
+          "listing_id",
+          "start_date",
+          "end_date",
+          "people",
+          "visitor_category"
+        ],
+        "title": "Lookup"
+      },
+      "PlanDay": {
+        "properties": {
+          "day": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Day"
+          },
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "activity": {
+            "$ref": "#/components/schemas/Activity"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "day",
+          "date",
+          "activity",
+          "note"
+        ],
+        "title": "PlanDay"
+      },
+      "PlanV1": {
+        "properties": {
+          "schema_version": {
+            "type": "integer",
+            "const": 1,
+            "title": "Schema Version",
+            "default": 1
+          },
+          "catalog_revision": {
+            "type": "string",
+            "title": "Catalog Revision"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency",
+            "default": "PKR"
+          },
+          "amount_unit": {
+            "type": "string",
+            "const": "whole_rupees",
+            "title": "Amount Unit",
+            "default": "whole_rupees"
+          },
+          "generation": {
+            "$ref": "#/components/schemas/Generation"
+          },
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "nights": {
+            "type": "integer",
+            "maximum": 14.0,
+            "minimum": 1.0,
+            "title": "Nights"
+          },
+          "rooms": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Rooms"
+          },
+          "hotel": {
+            "$ref": "#/components/schemas/Stay"
+          },
+          "transport": {
+            "$ref": "#/components/schemas/Transport"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/PlanDay"
+            },
+            "type": "array",
+            "title": "Days"
+          },
+          "costs": {
+            "$ref": "#/components/schemas/Costs"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total"
+          },
+          "remaining": {
+            "type": "integer",
+            "title": "Remaining"
+          },
+          "within_budget": {
+            "type": "boolean",
+            "title": "Within Budget"
+          },
+          "mode": {
+            "type": "string",
+            "const": "sample",
+            "title": "Mode",
+            "default": "sample"
+          },
+          "weather": {
+            "type": "string",
+            "title": "Weather"
+          },
+          "forecast": {
+            "$ref": "#/components/schemas/Forecast"
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          },
+          "planning": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PlanningReport"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recommendation_tier": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "economy",
+                  "standard",
+                  "premium"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommendation Tier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "catalog_revision",
+          "generation",
+          "trip",
+          "nights",
+          "rooms",
+          "hotel",
+          "transport",
+          "days",
+          "costs",
+          "total",
+          "remaining",
+          "within_budget",
+          "weather",
+          "forecast",
+          "notice"
+        ],
+        "title": "PlanV1"
+      },
+      "PlanningReport": {
+        "properties": {
+          "policy_version": {
+            "type": "string",
+            "const": "weather-options-v1",
+            "title": "Policy Version",
+            "default": "weather-options-v1"
+          },
+          "ranked_stays": {
+            "items": {
+              "$ref": "#/components/schemas/RankExplanation"
+            },
+            "type": "array",
+            "title": "Ranked Stays"
+          },
+          "ranked_transport": {
+            "items": {
+              "$ref": "#/components/schemas/RankExplanation"
+            },
+            "type": "array",
+            "title": "Ranked Transport"
+          },
+          "activity_decisions": {
+            "items": {
+              "$ref": "#/components/schemas/DayEligibility"
+            },
+            "type": "array",
+            "title": "Activity Decisions"
+          },
+          "cheapest_feasible_total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Cheapest Feasible Total"
+          },
+          "proposed_total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Proposed Total"
+          },
+          "budget_adjusted": {
+            "type": "boolean",
+            "title": "Budget Adjusted"
+          },
+          "selection_source": {
+            "type": "string",
+            "enum": [
+              "gemini",
+              "deterministic",
+              "budget_baseline"
+            ],
+            "title": "Selection Source"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation"
+          },
+          "cautions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Cautions"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ranked_stays",
+          "ranked_transport",
+          "activity_decisions",
+          "cheapest_feasible_total",
+          "proposed_total",
+          "budget_adjusted",
+          "selection_source",
+          "explanation"
+        ],
+        "title": "PlanningReport"
+      },
+      "Provenance": {
+        "properties": {
+          "source_type": {
+            "type": "string",
+            "enum": [
+              "sample",
+              "curated",
+              "provider"
+            ],
+            "title": "Source Type"
+          },
+          "source": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Source"
+          },
+          "recorded_on": {
+            "type": "string",
+            "title": "Recorded On"
+          },
+          "availability": {
+            "type": "string",
+            "enum": [
+              "unverified",
+              "available",
+              "unavailable"
+            ],
+            "title": "Availability"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency"
+          },
+          "price_unit": {
+            "type": "string",
+            "enum": [
+              "room_night",
+              "person_return",
+              "person_visit"
+            ],
+            "title": "Price Unit"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_type",
+          "source",
+          "recorded_on",
+          "availability",
+          "currency",
+          "price_unit"
+        ],
+        "title": "Provenance"
+      },
+      "QuestionRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 1500,
+            "minLength": 1,
+            "title": "Question"
+          },
+          "result_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Result Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question",
+          "result_id"
+        ],
+        "title": "QuestionRequest"
+      },
+      "RankExplanation": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "group_subtotal": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Group Subtotal"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "group_subtotal",
+          "reason"
+        ],
+        "title": "RankExplanation"
+      },
+      "RealPlanRequest": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "rooms": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Rooms"
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Origin"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category",
+            "default": "domestic"
+          },
+          "adults_only_confirmed": {
+            "type": "boolean",
+            "title": "Adults Only Confirmed",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip",
+          "rooms",
+          "origin"
+        ],
+        "title": "RealPlanRequest"
+      },
+      "RealPriceRequest": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category"
+          },
+          "rooms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rooms"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "Islamabad",
+              "Rawalpindi"
+            ],
+            "title": "Origin",
+            "default": "Islamabad"
+          },
+          "adults_only_confirmed": {
+            "type": "boolean",
+            "title": "Adults Only Confirmed",
+            "default": false
+          },
+          "stay_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stay Id"
+          },
+          "transport_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Transport Id"
+          },
+          "visits": {
+            "items": {
+              "$ref": "#/components/schemas/Visit"
+            },
+            "type": "array",
+            "maxItems": 15,
+            "title": "Visits"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip",
+          "visitor_category"
+        ],
+        "title": "RealPriceRequest"
+      },
+      "RecordSupplierUpdate": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "maximum": 1000000.0,
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "review_hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Review Hash"
+          },
+          "component_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,128}$",
+            "title": "Component Id"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "contacted",
+              "confirmed",
+              "unavailable",
+              "cancelled"
+            ],
+            "title": "Action"
+          },
+          "observed_at": {
+            "type": "string",
+            "title": "Observed At"
+          },
+          "supplier_reference": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Supplier Reference"
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Source Url"
+          },
+          "evidence": {
+            "type": "string",
+            "maxLength": 12000,
+            "minLength": 30,
+            "title": "Evidence"
+          },
+          "public_note": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Public Note",
+            "default": ""
+          },
+          "actual_supplier_response": {
+            "type": "boolean",
+            "title": "Actual Supplier Response",
+            "default": false
+          },
+          "final_reservation_not_availability": {
+            "type": "boolean",
+            "title": "Final Reservation Not Availability",
+            "default": false
+          },
+          "exact_approved_scope_and_terms": {
+            "type": "boolean",
+            "title": "Exact Approved Scope And Terms",
+            "default": false
+          },
+          "all_supplier_confirmation_conditions_met": {
+            "type": "boolean",
+            "title": "All Supplier Confirmation Conditions Met",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "review_hash",
+          "component_id",
+          "action",
+          "observed_at",
+          "supplier_reference",
+          "source_url",
+          "evidence"
+        ],
+        "title": "RecordSupplierUpdate"
+      },
+      "Report": {
+        "properties": {
+          "google": {
+            "type": "boolean",
+            "title": "Google"
+          },
+          "backend_identity": {
+            "type": "boolean",
+            "title": "Backend Identity"
+          },
+          "saved": {
+            "type": "boolean",
+            "title": "Saved"
+          },
+          "reopened": {
+            "type": "boolean",
+            "title": "Reopened"
+          },
+          "edited_resaved": {
+            "type": "boolean",
+            "title": "Edited Resaved"
+          },
+          "reopened_edit": {
+            "type": "boolean",
+            "title": "Reopened Edit"
+          },
+          "gemini": {
+            "type": "boolean",
+            "title": "Gemini"
+          },
+          "weather": {
+            "type": "boolean",
+            "title": "Weather"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "google",
+          "backend_identity",
+          "saved",
+          "reopened",
+          "edited_resaved",
+          "reopened_edit",
+          "gemini",
+          "weather"
+        ],
+        "title": "Report"
+      },
+      "Review": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "publish",
+              "revoke"
+            ],
+            "title": "Action"
+          },
+          "attestation": {
+            "type": "boolean",
+            "title": "Attestation",
+            "default": false
+          },
+          "reason": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Reason",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "action"
+        ],
+        "title": "Review"
+      },
+      "ReviewedListing": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "stay",
+              "transport",
+              "activity"
+            ],
+            "title": "Kind"
+          },
+          "advertised_price": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Advertised Price"
+          },
+          "capacity": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capacity"
+          },
+          "planning_eligible": {
+            "type": "boolean",
+            "const": false,
+            "title": "Planning Eligible",
+            "default": false
+          },
+          "area": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Area"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "culture",
+              "outdoor",
+              "food",
+              "unspecified"
+            ],
+            "title": "Category",
+            "default": "unspecified"
+          },
+          "weather_suitability": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "indoor",
+              "outdoor",
+              "mixed"
+            ],
+            "title": "Weather Suitability",
+            "default": "unreviewed"
+          },
+          "suitability_basis": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Suitability Basis"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/ReviewedProvenance"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "advertised_price",
+          "capacity",
+          "provenance"
+        ],
+        "title": "ReviewedListing"
+      },
+      "ReviewedProvenance": {
+        "properties": {
+          "source_type": {
+            "type": "string",
+            "const": "curated",
+            "title": "Source Type",
+            "default": "curated"
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 500,
+            "title": "Source Url"
+          },
+          "source_title": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Source Title"
+          },
+          "recorded_on": {
+            "type": "string",
+            "title": "Recorded On"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "public_source_reviewed",
+            "title": "Review Status",
+            "default": "public_source_reviewed"
+          },
+          "availability": {
+            "type": "string",
+            "const": "unverified",
+            "title": "Availability",
+            "default": "unverified"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency",
+            "default": "PKR"
+          },
+          "price_unit": {
+            "type": "string",
+            "enum": [
+              "room_night",
+              "room_day",
+              "room_quote",
+              "vehicle_one_way",
+              "vehicle_back_to_back",
+              "person_visit",
+              "person_one_way",
+              "not_listed"
+            ],
+            "title": "Price Unit"
+          },
+          "price_basis": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Price Basis"
+          },
+          "limitations": {
+            "items": {
+              "type": "string",
+              "maxLength": 200,
+              "minLength": 1
+            },
+            "type": "array",
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Limitations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_url",
+          "source_title",
+          "recorded_on",
+          "price_unit",
+          "price_basis",
+          "limitations"
+        ],
+        "title": "ReviewedProvenance"
+      },
+      "SaveBrief": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Title"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip",
+          "title"
+        ],
+        "title": "SaveBrief"
+      },
+      "SaveRequest": {
+        "properties": {
+          "result_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Result Id"
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Expected Revision"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 80,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "result_id",
+          "expected_revision"
+        ],
+        "title": "SaveRequest"
+      },
+      "SelectPlan": {
+        "properties": {
+          "tier": {
+            "type": "string",
+            "enum": [
+              "economy",
+              "standard",
+              "premium"
+            ],
+            "title": "Tier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "tier"
+        ],
+        "title": "SelectPlan"
+      },
+      "Stay": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/Provenance"
+          },
+          "nightly_price": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Nightly Price"
+          },
+          "room_capacity": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Room Capacity"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provenance",
+          "nightly_price",
+          "room_capacity"
+        ],
+        "title": "Stay"
+      },
+      "SubmitBooking": {
+        "properties": {
+          "review_hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Review Hash"
+          },
+          "expected_revision": {
+            "type": "integer",
+            "maximum": 1000000.0,
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "review_hash",
+          "expected_revision"
+        ],
+        "title": "SubmitBooking"
+      },
+      "Transport": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/Provenance"
+          },
+          "return_price": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Return Price"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provenance",
+          "return_price"
+        ],
+        "title": "Transport"
+      },
+      "TripRequest": {
+        "properties": {
+          "destination": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Destination"
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date"
+          },
+          "budget": {
+            "type": "integer",
+            "maximum": 10000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Budget"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "stay_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stay Id"
+          },
+          "transport_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Transport Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "destination",
+          "start_date",
+          "end_date",
+          "budget",
+          "people"
+        ],
+        "title": "TripRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "Visit": {
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Listing Id"
+          },
+          "date": {
+            "type": "string",
+            "title": "Date"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "listing_id",
+          "date"
+        ],
+        "title": "Visit"
+      },
+      "WithdrawBooking": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "maximum": 1000000.0,
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision"
+        ],
+        "title": "WithdrawBooking"
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

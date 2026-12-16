@@ -1,0 +1,10 @@
+{
+  "project": "demo-roamify-restore",
+  "auth_login_restored": true,
+  "same_uid": true,
+  "saved_snapshot_identical": true,
+  "receipt_identical": true,
+  "queued_job_restored": true,
+  "receipt_reference_preserved": true,
+  "main_database_untouched": true
+}

@@ -1,0 +1,10 @@
+{
+  "realFirebaseLogin": true,
+  "productionEmptyQuoteCheck": true,
+  "positiveUiUsesSyntheticContract": true,
+  "productionSyntheticPublishedPrices": false,
+  "allThreeSelectable": true,
+  "quotedSnapshotRenderingAndReopen": true,
+  "costPage": true,
+  "mobile": true
+}

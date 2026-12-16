@@ -1,0 +1,12 @@
+{
+  "realFirebase": true,
+  "anonymousSignupRequests": 0,
+  "googleAccountLogin": false,
+  "signup": true,
+  "backendTokenVerified": true,
+  "reload": true,
+  "logout": true,
+  "emailSignin": true,
+  "googleOAuthReached": true,
+  "googleCancellation": true
+}

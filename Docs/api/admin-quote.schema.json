@@ -1,0 +1,297 @@
+{
+  "$defs": {
+    "DraftCharge": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "amount_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount Minor"
+        },
+        "treatment": {
+          "default": "additional",
+          "enum": [
+            "included",
+            "additional"
+          ],
+          "title": "Treatment",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "DraftCharge",
+      "type": "object"
+    },
+    "DraftPricing": {
+      "additionalProperties": false,
+      "properties": {
+        "display_amount_minor": {
+          "anyOf": [
+            {
+              "maximum": 1000000000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Display Amount Minor"
+        },
+        "mandatory_charges": {
+          "items": {
+            "$ref": "#/$defs/DraftCharge"
+          },
+          "maxItems": 20,
+          "title": "Mandatory Charges",
+          "type": "array"
+        },
+        "mandatory_charges_complete": {
+          "default": false,
+          "title": "Mandatory Charges Complete",
+          "type": "boolean"
+        },
+        "charges_statement": {
+          "default": "",
+          "maxLength": 2000,
+          "title": "Charges Statement",
+          "type": "string"
+        }
+      },
+      "title": "DraftPricing",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "category": {
+      "enum": [
+        "stay",
+        "transport",
+        "activity",
+        "meal",
+        "transfer"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "destination": {
+      "enum": [
+        "Hunza",
+        "Skardu",
+        "Murree",
+        "Swat",
+        "Lahore"
+      ],
+      "title": "Destination",
+      "type": "string"
+    },
+    "listing_id": {
+      "pattern": "^[a-z0-9][a-z0-9-]{0,99}$",
+      "title": "Listing Id",
+      "type": "string"
+    },
+    "supplier": {
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Supplier",
+      "type": "string"
+    },
+    "supplier_reference": {
+      "default": "",
+      "maxLength": 200,
+      "title": "Supplier Reference",
+      "type": "string"
+    },
+    "start_date": {
+      "title": "Start Date",
+      "type": "string"
+    },
+    "end_date": {
+      "title": "End Date",
+      "type": "string"
+    },
+    "people": {
+      "maximum": 20,
+      "minimum": 1,
+      "title": "People",
+      "type": "integer"
+    },
+    "party_basis": {
+      "const": "adults_only",
+      "default": "adults_only",
+      "title": "Party Basis",
+      "type": "string"
+    },
+    "visitor_category": {
+      "default": "domestic",
+      "enum": [
+        "domestic",
+        "student",
+        "foreign"
+      ],
+      "title": "Visitor Category",
+      "type": "string"
+    },
+    "currency": {
+      "const": "PKR",
+      "default": "PKR",
+      "title": "Currency",
+      "type": "string"
+    },
+    "availability": {
+      "default": "unknown",
+      "enum": [
+        "unknown",
+        "available",
+        "request_only",
+        "unavailable"
+      ],
+      "title": "Availability",
+      "type": "string"
+    },
+    "rooms": {
+      "anyOf": [
+        {
+          "maximum": 20,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Rooms"
+    },
+    "room_type": {
+      "default": "",
+      "maxLength": 200,
+      "title": "Room Type",
+      "type": "string"
+    },
+    "origin": {
+      "default": "",
+      "maxLength": 200,
+      "title": "Origin",
+      "type": "string"
+    },
+    "pricing": {
+      "$ref": "#/$defs/DraftPricing"
+    },
+    "return_pricing": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/DraftPricing"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "observed_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Observed At"
+    },
+    "valid_until": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Valid Until"
+    },
+    "source_url": {
+      "default": "",
+      "maxLength": 2000,
+      "title": "Source Url",
+      "type": "string"
+    },
+    "evidence": {
+      "default": "",
+      "maxLength": 12000,
+      "title": "Evidence",
+      "type": "string"
+    },
+    "inclusions": {
+      "default": "",
+      "maxLength": 2000,
+      "title": "Inclusions",
+      "type": "string"
+    },
+    "exclusions": {
+      "default": "",
+      "maxLength": 2000,
+      "title": "Exclusions",
+      "type": "string"
+    },
+    "supplier_terms": {
+      "default": "",
+      "maxLength": 4000,
+      "title": "Supplier Terms",
+      "type": "string"
+    },
+    "covers_meals": {
+      "default": false,
+      "title": "Covers Meals",
+      "type": "boolean"
+    },
+    "covers_local_transfers": {
+      "default": false,
+      "title": "Covers Local Transfers",
+      "type": "boolean"
+    },
+    "covers_activities": {
+      "default": false,
+      "title": "Covers Activities",
+      "type": "boolean"
+    },
+    "full_service_confirmed": {
+      "default": false,
+      "title": "Full Service Confirmed",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "category",
+    "destination",
+    "listing_id",
+    "supplier",
+    "start_date",
+    "end_date",
+    "people"
+  ],
+  "title": "AdminQuoteDraft",
+  "type": "object"
+}

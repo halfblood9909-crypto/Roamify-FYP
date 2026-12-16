@@ -1,0 +1,13 @@
+.env*
+!.env.example
+node_modules/
+.next/
+__pycache__/
+.venv/
+venv/
+serviceAccountKey.json
+.test-build/
+*.sqlite3
+.local/
+*-debug.log
+*-debug.*.log

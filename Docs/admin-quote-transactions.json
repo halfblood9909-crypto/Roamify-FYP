@@ -1,0 +1,12 @@
+{
+  "realFirestoreTransactions": true,
+  "isolatedFromProductionQuotes": true,
+  "unknownDraftRejectedForPublication": true,
+  "idempotentCreate": true,
+  "revisionConflictsRejected": true,
+  "includedTaxNotDoubleCounted": true,
+  "exactScopeMatch": true,
+  "editUnpublishes": true,
+  "revocationExcludesPrice": true,
+  "auditRevisions": 6
+}

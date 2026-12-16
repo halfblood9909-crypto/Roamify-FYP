@@ -1,0 +1,30 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "catalog_revisions",
+      "fieldPath": "records",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "plan_results",
+      "fieldPath": "plan",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "demo_receipts",
+      "fieldPath": "snapshot",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "recommendation_sets",
+      "fieldPath": "content",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "recommendation_sets",
+      "fieldPath": "children",
+      "indexes": []
+    }
+  ]
+}

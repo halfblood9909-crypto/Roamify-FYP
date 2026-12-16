@@ -1,0 +1,9 @@
+{
+  "realFirestore": true,
+  "model": "explicit offline fake; no provider requests",
+  "durableSupervisorCheckpoint": true,
+  "recoveryWithoutRepeatingCompletedAgent": true,
+  "staleWriterFenced": true,
+  "nullPrices": true,
+  "cancellationFenced": true
+}

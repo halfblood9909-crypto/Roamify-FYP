@@ -1,0 +1,273 @@
+{
+  "recorded_at": "2026-11-11T13:49:36.467766+00:00",
+  "mode": "live",
+  "catalog_revision": "566d488c7a65449b",
+  "method": "Same catalog and dated forecast per pair. One sample per variant; service-only latency excludes initial forecast lookup, HTTP, queue and browser. Not a quality or statistical latency benchmark.",
+  "cases": [
+    {
+      "trip": {
+        "destination": "Hunza",
+        "start_date": "2026-11-14",
+        "end_date": "2026-11-16",
+        "budget": 100000,
+        "people": 3
+      },
+      "variants": {
+        "baseline": {
+          "seconds": 0.002,
+          "generation": {
+            "method": "deterministic",
+            "status": "not_configured",
+            "catalog_validated": true,
+            "message": "Sample planning rules.",
+            "model": null,
+            "code": "GEMINI_NOT_CONFIGURED"
+          },
+          "total": 68900,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "hunza-activity-indoor-demo",
+            "hunza-activity-indoor-demo",
+            "hunza-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 65000
+        },
+        "live": {
+          "seconds": 1.682,
+          "generation": {
+            "method": "gemini",
+            "status": "assisted",
+            "catalog_validated": true,
+            "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+            "model": "gemini-3.5-flash-lite",
+            "code": null
+          },
+          "total": 65000,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "hunza-activity-indoor-demo",
+            "hunza-activity-indoor-demo",
+            "hunza-activity-01"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 65000
+        }
+      }
+    },
+    {
+      "trip": {
+        "destination": "Skardu",
+        "start_date": "2026-11-14",
+        "end_date": "2026-11-16",
+        "budget": 100000,
+        "people": 3
+      },
+      "variants": {
+        "baseline": {
+          "seconds": 0.002,
+          "generation": {
+            "method": "deterministic",
+            "status": "not_configured",
+            "catalog_validated": true,
+            "message": "Sample planning rules.",
+            "model": null,
+            "code": "GEMINI_NOT_CONFIGURED"
+          },
+          "total": 74100,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "skardu-activity-01",
+            "skardu-activity-indoor-demo",
+            "skardu-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 72000
+        },
+        "live": {
+          "seconds": 2.558,
+          "generation": {
+            "method": "gemini",
+            "status": "assisted",
+            "catalog_validated": true,
+            "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+            "model": "gemini-3.5-flash-lite",
+            "code": null
+          },
+          "total": 74100,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "skardu-activity-01",
+            "skardu-activity-indoor-demo",
+            "skardu-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 72000
+        }
+      }
+    },
+    {
+      "trip": {
+        "destination": "Murree",
+        "start_date": "2026-11-14",
+        "end_date": "2026-11-16",
+        "budget": 100000,
+        "people": 3
+      },
+      "variants": {
+        "baseline": {
+          "seconds": 0.002,
+          "generation": {
+            "method": "deterministic",
+            "status": "not_configured",
+            "catalog_validated": true,
+            "message": "Sample planning rules.",
+            "model": null,
+            "code": "GEMINI_NOT_CONFIGURED"
+          },
+          "total": 37800,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "murree-activity-01",
+            "murree-activity-02",
+            "murree-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 34500
+        },
+        "live": {
+          "seconds": 3.637,
+          "generation": {
+            "method": "gemini",
+            "status": "assisted",
+            "catalog_validated": true,
+            "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+            "model": "gemini-3.5-flash-lite",
+            "code": null
+          },
+          "total": 36900,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "murree-activity-indoor-demo",
+            "murree-activity-01",
+            "murree-activity-02"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 34500
+        }
+      }
+    },
+    {
+      "trip": {
+        "destination": "Swat",
+        "start_date": "2026-11-14",
+        "end_date": "2026-11-16",
+        "budget": 100000,
+        "people": 3
+      },
+      "variants": {
+        "baseline": {
+          "seconds": 0.001,
+          "generation": {
+            "method": "deterministic",
+            "status": "not_configured",
+            "catalog_validated": true,
+            "message": "Sample planning rules.",
+            "model": null,
+            "code": "GEMINI_NOT_CONFIGURED"
+          },
+          "total": 44900,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "swat-activity-01",
+            "swat-activity-02",
+            "swat-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 42500
+        },
+        "live": {
+          "seconds": 3.444,
+          "generation": {
+            "method": "gemini",
+            "status": "assisted",
+            "catalog_validated": true,
+            "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+            "model": "gemini-3.5-flash-lite",
+            "code": null
+          },
+          "total": 44900,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "swat-activity-01",
+            "swat-activity-02",
+            "swat-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 42500
+        }
+      }
+    },
+    {
+      "trip": {
+        "destination": "Lahore",
+        "start_date": "2026-11-14",
+        "end_date": "2026-11-16",
+        "budget": 100000,
+        "people": 3
+      },
+      "variants": {
+        "baseline": {
+          "seconds": 0.018,
+          "generation": {
+            "method": "deterministic",
+            "status": "not_configured",
+            "catalog_validated": true,
+            "message": "Sample planning rules.",
+            "model": null,
+            "code": "GEMINI_NOT_CONFIGURED"
+          },
+          "total": 54400,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "lahore-activity-01",
+            "lahore-activity-02",
+            "lahore-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 52000
+        },
+        "live": {
+          "seconds": 2.552,
+          "generation": {
+            "method": "gemini",
+            "status": "assisted",
+            "catalog_validated": true,
+            "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+            "model": "gemini-3.5-flash-lite",
+            "code": null
+          },
+          "total": 54400,
+          "within_budget": true,
+          "rooms": 1,
+          "activities": [
+            "lahore-activity-01",
+            "lahore-activity-02",
+            "lahore-activity-03"
+          ],
+          "weather_status": "available",
+          "cheapest_feasible_total": 52000
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4935 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Roamify API",
+    "version": "0.2.0"
+  },
+  "paths": {
+    "/api/v2/catalog/stays": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Stays",
+        "operationId": "stays_api_v2_catalog_stays_get",
+        "parameters": [
+          {
+            "name": "destination_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "hunza",
+                    "skardu",
+                    "murree",
+                    "swat",
+                    "lahore"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Destination Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 1024
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          },
+          {
+            "name": "source_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "sample",
+                    "curated",
+                    "provider"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source Type"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogPage"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/catalog/transport": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Transport",
+        "operationId": "transport_api_v2_catalog_transport_get",
+        "parameters": [
+          {
+            "name": "destination_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "hunza",
+                    "skardu",
+                    "murree",
+                    "swat",
+                    "lahore"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Destination Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 1024
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          },
+          {
+            "name": "source_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "sample",
+                    "curated",
+                    "provider"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source Type"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogPage"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/catalog/activities": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Activities",
+        "operationId": "activities_api_v2_catalog_activities_get",
+        "parameters": [
+          {
+            "name": "destination_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "hunza",
+                    "skardu",
+                    "murree",
+                    "swat",
+                    "lahore"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Destination Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 1024
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          },
+          {
+            "name": "source_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "sample",
+                    "curated",
+                    "provider"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Source Type"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CatalogPage"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/auth/config": {
+      "get": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Auth Config",
+        "operationId": "auth_config_api_v2_auth_config_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/auth/me": {
+      "get": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Whoami",
+        "operationId": "whoami_api_v2_auth_me_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v2/results": {
+      "post": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Generate Result",
+        "operationId": "generate_result_api_v2_results_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TripRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/results/{id}": {
+      "get": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Read Result",
+        "operationId": "read_result_api_v2_results__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/saved-plans": {
+      "post": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Save Trip",
+        "operationId": "save_trip_api_v2_saved_plans_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SaveRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "List Trips",
+        "operationId": "list_trips_api_v2_saved_plans_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 20,
+              "minimum": 1,
+              "default": 10,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 512
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/saved-plans/{id}": {
+      "get": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Open Trip",
+        "operationId": "open_trip_api_v2_saved_plans__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "accounts and saved trips"
+        ],
+        "summary": "Remove Trip",
+        "operationId": "remove_trip_api_v2_saved_plans__id__delete",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/plan-jobs": {
+      "post": {
+        "tags": [
+          "generation jobs"
+        ],
+        "summary": "Create",
+        "operationId": "create_api_v2_plan_jobs_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateJobRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobStatus"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/plan-jobs/{id}": {
+      "get": {
+        "tags": [
+          "generation jobs"
+        ],
+        "summary": "Read",
+        "operationId": "read_api_v2_plan_jobs__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobStatus"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/plan-jobs/{id}/cancel": {
+      "post": {
+        "tags": [
+          "generation jobs"
+        ],
+        "summary": "Cancel",
+        "operationId": "cancel_api_v2_plan_jobs__id__cancel_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JobStatus"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/demo-receipts": {
+      "post": {
+        "tags": [
+          "demo receipts"
+        ],
+        "summary": "Confirm",
+        "operationId": "confirm_api_v2_demo_receipts_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConfirmReceipt"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "demo receipts"
+        ],
+        "summary": "Receipts",
+        "operationId": "receipts_api_v2_demo_receipts_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 20,
+              "minimum": 1,
+              "default": 10,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/demo-receipts/{id}": {
+      "get": {
+        "tags": [
+          "demo receipts"
+        ],
+        "summary": "Receipt",
+        "operationId": "receipt_api_v2_demo_receipts__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/assistant/brief": {
+      "post": {
+        "tags": [
+          "travel assistant"
+        ],
+        "summary": "Brief",
+        "operationId": "brief_api_v2_assistant_brief_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AssistantRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v2/assistant/question": {
+      "post": {
+        "tags": [
+          "travel assistant"
+        ],
+        "summary": "Question",
+        "operationId": "question_api_v2_assistant_question_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QuestionRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v2/pricing/suppliers": {
+      "get": {
+        "tags": [
+          "real pricing evidence"
+        ],
+        "summary": "Suppliers",
+        "operationId": "suppliers_api_v2_pricing_suppliers_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v2/pricing/references": {
+      "get": {
+        "tags": [
+          "real pricing evidence"
+        ],
+        "summary": "References",
+        "operationId": "references_api_v2_pricing_references_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "destination",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "enum": [
+                "Hunza",
+                "Skardu",
+                "Murree",
+                "Swat",
+                "Lahore"
+              ],
+              "type": "string",
+              "title": "Destination"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/pricing/estimate": {
+      "post": {
+        "tags": [
+          "real pricing evidence"
+        ],
+        "summary": "Real Estimate",
+        "operationId": "real_estimate_api_v2_pricing_estimate_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RealPriceRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/v2/results/{id}/pdf": {
+      "get": {
+        "tags": [
+          "private PDF exports"
+        ],
+        "summary": "Itinerary",
+        "operationId": "itinerary_api_v2_results__id__pdf_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/demo-receipts/{id}/pdf": {
+      "get": {
+        "tags": [
+          "private PDF exports"
+        ],
+        "summary": "Receipt",
+        "operationId": "receipt_api_v2_demo_receipts__id__pdf_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v2/recommendations/{id}": {
+      "get": {
+        "tags": [
+          "three-plan recommendations"
+        ],
+        "summary": "Read",
+        "operationId": "read_api_v2_recommendations__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/capabilities": {
+      "get": {
+        "tags": [
+          "real product"
+        ],
+        "summary": "Capabilities",
+        "operationId": "capabilities_api_real_capabilities_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/catalog": {
+      "get": {
+        "tags": [
+          "real product"
+        ],
+        "summary": "Real Catalog",
+        "operationId": "real_catalog_api_real_catalog_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/plan": {
+      "post": {
+        "tags": [
+          "real product"
+        ],
+        "summary": "Check Trip",
+        "operationId": "check_trip_api_real_plan_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TripRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/brief": {
+      "post": {
+        "tags": [
+          "real product"
+        ],
+        "summary": "Brief",
+        "operationId": "brief_api_real_brief_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "additionalProperties": true,
+                "type": "object",
+                "title": "Body"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/saved-trips": {
+      "post": {
+        "tags": [
+          "real saved trips"
+        ],
+        "summary": "Save",
+        "operationId": "save_api_real_saved_trips_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{16,128}$",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SaveBrief"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "real saved trips"
+        ],
+        "summary": "Listing",
+        "operationId": "listing_api_real_saved_trips_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/saved-trips/{id}": {
+      "get": {
+        "tags": [
+          "real saved trips"
+        ],
+        "summary": "Open Trip",
+        "operationId": "open_trip_api_real_saved_trips__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/local-verification": {
+      "post": {
+        "tags": [
+          "local development"
+        ],
+        "summary": "Report",
+        "operationId": "report_api_real_local_verification_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Report"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/admin/me": {
+      "get": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "Me",
+        "operationId": "me_api_admin_me_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/admin/references": {
+      "get": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "Refs",
+        "operationId": "refs_api_admin_references_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/admin/quotes": {
+      "post": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "Create",
+        "operationId": "create_api_admin_quotes_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{16,128}$",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminQuoteDraft"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "Listing",
+        "operationId": "listing_api_admin_quotes_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/quotes/{id}/edit": {
+      "post": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "Edit",
+        "operationId": "edit_api_admin_quotes__id__edit_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Edit"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/quotes/{id}/review": {
+      "post": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "Review",
+        "operationId": "review_api_admin_quotes__id__review_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Review"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/quotes/{id}/history": {
+      "get": {
+        "tags": [
+          "supplier quote administration"
+        ],
+        "summary": "History",
+        "operationId": "history_api_admin_quotes__id__history_get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/supplier-quotes/match": {
+      "post": {
+        "tags": [
+          "reviewed supplier quotes"
+        ],
+        "summary": "Match",
+        "operationId": "match_api_real_supplier_quotes_match_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Lookup"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/real/plans": {
+      "post": {
+        "tags": [
+          "real quoted plans"
+        ],
+        "summary": "Generate",
+        "operationId": "generate_api_real_plans_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{16,128}$",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RealPlanRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/plans/{id}/save": {
+      "post": {
+        "tags": [
+          "real quoted plans"
+        ],
+        "summary": "Save Plan",
+        "operationId": "save_plan_api_real_plans__id__save_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SelectPlan"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/agent-plan": {
+      "post": {
+        "tags": [
+          "Travel AI agent workflow"
+        ],
+        "summary": "Generate",
+        "operationId": "generate_api_real_agent_plan_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{16,128}$",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AgentPlanRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/agent-plan/current": {
+      "get": {
+        "tags": [
+          "Travel AI agent workflow"
+        ],
+        "summary": "Current",
+        "operationId": "current_api_real_agent_plan_current_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ]
+      }
+    },
+    "/api/real/agent-plan/{id}/cancel": {
+      "post": {
+        "tags": [
+          "Travel AI agent workflow"
+        ],
+        "summary": "Cancel",
+        "operationId": "cancel_api_real_agent_plan__id__cancel_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/agent-plan/{id}/retry": {
+      "post": {
+        "tags": [
+          "Travel AI agent workflow"
+        ],
+        "summary": "Retry",
+        "operationId": "retry_api_real_agent_plan__id__retry_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/agent-plan/{id}": {
+      "get": {
+        "tags": [
+          "Travel AI agent workflow"
+        ],
+        "summary": "Status",
+        "operationId": "status_api_real_agent_plan__id__get",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/real/agent-plan/{id}/save": {
+      "post": {
+        "tags": [
+          "Travel AI agent workflow"
+        ],
+        "summary": "Save",
+        "operationId": "save_api_real_agent_plan__id__save_post",
+        "security": [
+          {
+            "HTTPBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{32}$",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_api_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health/live": {
+      "get": {
+        "summary": "Live",
+        "operationId": "live_api_health_live_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/health/ready": {
+      "get": {
+        "summary": "Ready",
+        "operationId": "ready_api_health_ready_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/destinations": {
+      "get": {
+        "summary": "Destinations",
+        "operationId": "destinations_api_destinations_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/Destination"
+                  },
+                  "type": "array",
+                  "title": "Response Destinations Api Destinations Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/plan": {
+      "post": {
+        "summary": "Create Plan",
+        "operationId": "create_plan_api_plan_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TripRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlanV1"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/weather": {
+      "get": {
+        "summary": "Weather Lookup",
+        "operationId": "weather_lookup_api_weather_get",
+        "parameters": [
+          {
+            "name": "destination",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "enum": [
+                "Hunza",
+                "Skardu",
+                "Murree",
+                "Swat",
+                "Lahore"
+              ],
+              "type": "string",
+              "title": "Destination"
+            }
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "Start Date"
+            }
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "End Date"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Forecast"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Activity": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/Provenance"
+          },
+          "price": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Price"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "culture",
+              "outdoor",
+              "food",
+              "unspecified"
+            ],
+            "title": "Category",
+            "default": "unspecified"
+          },
+          "weather_suitability": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "indoor",
+              "outdoor",
+              "mixed"
+            ],
+            "title": "Weather Suitability",
+            "default": "unreviewed"
+          },
+          "suitability_basis": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Suitability Basis"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provenance",
+          "price"
+        ],
+        "title": "Activity"
+      },
+      "AdminQuoteDraft": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "stay",
+              "transport",
+              "activity",
+              "meal",
+              "transfer"
+            ],
+            "title": "Category"
+          },
+          "destination": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Destination"
+          },
+          "listing_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,99}$",
+            "title": "Listing Id"
+          },
+          "supplier": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Supplier"
+          },
+          "supplier_reference": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Supplier Reference",
+            "default": ""
+          },
+          "start_date": {
+            "type": "string",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "type": "string",
+            "title": "End Date"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "party_basis": {
+            "type": "string",
+            "const": "adults_only",
+            "title": "Party Basis",
+            "default": "adults_only"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category",
+            "default": "domestic"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency",
+            "default": "PKR"
+          },
+          "availability": {
+            "type": "string",
+            "enum": [
+              "unknown",
+              "available",
+              "request_only",
+              "unavailable"
+            ],
+            "title": "Availability",
+            "default": "unknown"
+          },
+          "rooms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rooms"
+          },
+          "room_type": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Room Type",
+            "default": ""
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Origin",
+            "default": ""
+          },
+          "pricing": {
+            "$ref": "#/components/schemas/DraftPricing"
+          },
+          "return_pricing": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DraftPricing"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "observed_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observed At"
+          },
+          "valid_until": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Valid Until"
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Source Url",
+            "default": ""
+          },
+          "evidence": {
+            "type": "string",
+            "maxLength": 12000,
+            "title": "Evidence",
+            "default": ""
+          },
+          "inclusions": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Inclusions",
+            "default": ""
+          },
+          "exclusions": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Exclusions",
+            "default": ""
+          },
+          "supplier_terms": {
+            "type": "string",
+            "maxLength": 4000,
+            "title": "Supplier Terms",
+            "default": ""
+          },
+          "covers_meals": {
+            "type": "boolean",
+            "title": "Covers Meals",
+            "default": false
+          },
+          "covers_local_transfers": {
+            "type": "boolean",
+            "title": "Covers Local Transfers",
+            "default": false
+          },
+          "covers_activities": {
+            "type": "boolean",
+            "title": "Covers Activities",
+            "default": false
+          },
+          "full_service_confirmed": {
+            "type": "boolean",
+            "title": "Full Service Confirmed",
+            "default": false
+          },
+          "covered_activity_ids": {
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]{0,99}$"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Covered Activity Ids"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "category",
+          "destination",
+          "listing_id",
+          "supplier",
+          "start_date",
+          "end_date",
+          "people"
+        ],
+        "title": "AdminQuoteDraft"
+      },
+      "AgentPlanRequest": {
+        "properties": {
+          "planning": {
+            "$ref": "#/components/schemas/RealPlanRequest"
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Notes",
+            "default": ""
+          },
+          "pace": {
+            "type": "string",
+            "enum": [
+              "relaxed",
+              "balanced",
+              "active"
+            ],
+            "title": "Pace",
+            "default": "balanced"
+          },
+          "avoid_strenuous": {
+            "type": "boolean",
+            "title": "Avoid Strenuous",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "planning"
+        ],
+        "title": "AgentPlanRequest"
+      },
+      "AssistantRequest": {
+        "properties": {
+          "message": {
+            "type": "string",
+            "maxLength": 1500,
+            "minLength": 1,
+            "title": "Message"
+          },
+          "brief": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Brief"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "message"
+        ],
+        "title": "AssistantRequest"
+      },
+      "Brief": {
+        "properties": {
+          "destination": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "Hunza",
+                  "Skardu",
+                  "Murree",
+                  "Swat",
+                  "Lahore"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Destination"
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start Date"
+          },
+          "end_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End Date"
+          },
+          "people": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "People"
+          },
+          "budget": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 10000000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Budget"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "Brief"
+      },
+      "CatalogItem": {
+        "properties": {
+          "destination_id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Destination Id"
+          },
+          "destination_name": {
+            "type": "string",
+            "title": "Destination Name"
+          },
+          "record": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Stay"
+              },
+              {
+                "$ref": "#/components/schemas/Transport"
+              },
+              {
+                "$ref": "#/components/schemas/Activity"
+              },
+              {
+                "$ref": "#/components/schemas/ReviewedListing"
+              }
+            ],
+            "title": "Record"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "destination_id",
+          "destination_name",
+          "record"
+        ],
+        "title": "CatalogItem"
+      },
+      "CatalogPage": {
+        "properties": {
+          "catalog_revision": {
+            "type": "string",
+            "title": "Catalog Revision"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/CatalogItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          },
+          "inventory_status": {
+            "type": "string",
+            "enum": [
+              "sample",
+              "curated",
+              "provider",
+              "mixed"
+            ],
+            "title": "Inventory Status"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "catalog_revision",
+          "items",
+          "next_cursor",
+          "inventory_status"
+        ],
+        "title": "CatalogPage"
+      },
+      "ConfirmReceipt": {
+        "properties": {
+          "saved_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Saved Id"
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Expected Revision"
+          },
+          "demo_acknowledged": {
+            "type": "boolean",
+            "const": true,
+            "title": "Demo Acknowledged"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "saved_id",
+          "expected_revision",
+          "demo_acknowledged"
+        ],
+        "title": "ConfirmReceipt"
+      },
+      "Costs": {
+        "properties": {
+          "accommodation": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Accommodation"
+          },
+          "transport": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Transport"
+          },
+          "activities": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Activities"
+          },
+          "meals": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Meals"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "accommodation",
+          "transport",
+          "activities",
+          "meals"
+        ],
+        "title": "Costs"
+      },
+      "CreateJobRequest": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "single",
+              "three_plans"
+            ],
+            "title": "Mode",
+            "default": "single"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip"
+        ],
+        "title": "CreateJobRequest"
+      },
+      "DayEligibility": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "allowed_activity_ids": {
+            "items": {
+              "type": "string",
+              "maxLength": 100,
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+            },
+            "type": "array",
+            "title": "Allowed Activity Ids"
+          },
+          "restricted": {
+            "type": "boolean",
+            "title": "Restricted"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "date",
+          "allowed_activity_ids",
+          "restricted",
+          "reason"
+        ],
+        "title": "DayEligibility"
+      },
+      "Destination": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Name"
+          },
+          "region": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Region"
+          },
+          "tagline": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Tagline"
+          },
+          "hotel": {
+            "$ref": "#/components/schemas/Stay"
+          },
+          "transport": {
+            "$ref": "#/components/schemas/Transport"
+          },
+          "activities": {
+            "items": {
+              "$ref": "#/components/schemas/Activity"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Activities"
+          },
+          "activity_options": {
+            "items": {
+              "$ref": "#/components/schemas/Activity"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Activity Options"
+          },
+          "stay_options": {
+            "items": {
+              "$ref": "#/components/schemas/Stay"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Stay Options"
+          },
+          "transport_options": {
+            "items": {
+              "$ref": "#/components/schemas/Transport"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Transport Options"
+          },
+          "reviewed_stays": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedListing"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Reviewed Stays"
+          },
+          "reviewed_transport": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedListing"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Reviewed Transport"
+          },
+          "reviewed_activities": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewedListing"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Reviewed Activities"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "region",
+          "tagline",
+          "hotel",
+          "transport",
+          "activities"
+        ],
+        "title": "Destination"
+      },
+      "DraftCharge": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "amount_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 1000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Amount Minor"
+          },
+          "treatment": {
+            "type": "string",
+            "enum": [
+              "included",
+              "additional"
+            ],
+            "title": "Treatment",
+            "default": "additional"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "title": "DraftCharge"
+      },
+      "DraftPricing": {
+        "properties": {
+          "display_amount_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 1000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Display Amount Minor"
+          },
+          "mandatory_charges": {
+            "items": {
+              "$ref": "#/components/schemas/DraftCharge"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "title": "Mandatory Charges"
+          },
+          "mandatory_charges_complete": {
+            "type": "boolean",
+            "title": "Mandatory Charges Complete",
+            "default": false
+          },
+          "charges_statement": {
+            "type": "string",
+            "maxLength": 2000,
+            "title": "Charges Statement",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DraftPricing"
+      },
+      "Edit": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "quote": {
+            "$ref": "#/components/schemas/AdminQuoteDraft"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "quote"
+        ],
+        "title": "Edit"
+      },
+      "Forecast": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "partial",
+              "unavailable",
+              "outside_forecast_range"
+            ],
+            "title": "Status"
+          },
+          "source": {
+            "type": "string",
+            "const": "Open-Meteo",
+            "title": "Source"
+          },
+          "source_url": {
+            "type": "string",
+            "const": "https://open-meteo.com/",
+            "title": "Source Url"
+          },
+          "location": {
+            "type": "string",
+            "title": "Location"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "timezone": {
+            "type": "string",
+            "const": "Asia/Karachi",
+            "title": "Timezone"
+          },
+          "fetched_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fetched At"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/ForecastDay"
+            },
+            "type": "array",
+            "title": "Days"
+          },
+          "missing_dates": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing Dates"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "PLAN_BUDGET_BASELINE",
+                  "PLAN_TIER_POLICY",
+                  "GEMINI_NOT_CONFIGURED",
+                  "GEMINI_INVALID_CONFIG",
+                  "GEMINI_TIMEOUT",
+                  "GEMINI_RATE_LIMIT",
+                  "GEMINI_AUTH_ERROR",
+                  "GEMINI_MODEL_NOT_FOUND",
+                  "GEMINI_UNAVAILABLE",
+                  "GEMINI_INVALID_OUTPUT",
+                  "GEMINI_CONNECTION_ERROR",
+                  "WEATHER_DISABLED",
+                  "WEATHER_OUTSIDE_RANGE",
+                  "WEATHER_TIMEOUT",
+                  "WEATHER_RATE_LIMIT",
+                  "WEATHER_UNAVAILABLE",
+                  "WEATHER_INVALID_OUTPUT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "status",
+          "source",
+          "source_url",
+          "location",
+          "latitude",
+          "longitude",
+          "timezone",
+          "fetched_at",
+          "days",
+          "missing_dates",
+          "message"
+        ],
+        "title": "Forecast"
+      },
+      "ForecastDay": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "code": {
+            "type": "integer",
+            "title": "Code"
+          },
+          "condition": {
+            "type": "string",
+            "title": "Condition"
+          },
+          "low_c": {
+            "type": "number",
+            "maximum": 70.0,
+            "minimum": -100.0,
+            "title": "Low C"
+          },
+          "high_c": {
+            "type": "number",
+            "maximum": 70.0,
+            "minimum": -100.0,
+            "title": "High C"
+          },
+          "precipitation_probability": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Precipitation Probability"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "date",
+          "code",
+          "condition",
+          "low_c",
+          "high_c",
+          "precipitation_probability"
+        ],
+        "title": "ForecastDay"
+      },
+      "Generation": {
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": [
+              "deterministic",
+              "gemini"
+            ],
+            "title": "Method"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "not_configured",
+              "fallback",
+              "assisted"
+            ],
+            "title": "Status"
+          },
+          "catalog_validated": {
+            "type": "boolean",
+            "const": true,
+            "title": "Catalog Validated"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model"
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "PLAN_BUDGET_BASELINE",
+                  "PLAN_TIER_POLICY",
+                  "GEMINI_NOT_CONFIGURED",
+                  "GEMINI_INVALID_CONFIG",
+                  "GEMINI_TIMEOUT",
+                  "GEMINI_RATE_LIMIT",
+                  "GEMINI_AUTH_ERROR",
+                  "GEMINI_MODEL_NOT_FOUND",
+                  "GEMINI_UNAVAILABLE",
+                  "GEMINI_INVALID_OUTPUT",
+                  "GEMINI_CONNECTION_ERROR",
+                  "WEATHER_DISABLED",
+                  "WEATHER_OUTSIDE_RANGE",
+                  "WEATHER_TIMEOUT",
+                  "WEATHER_RATE_LIMIT",
+                  "WEATHER_UNAVAILABLE",
+                  "WEATHER_INVALID_OUTPUT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "method",
+          "status",
+          "catalog_validated",
+          "message"
+        ],
+        "title": "Generation"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "JobStatus": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Id"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed",
+              "cancelled"
+            ],
+            "title": "State"
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "planning",
+              "publishing",
+              "complete"
+            ],
+            "title": "Stage"
+          },
+          "attempt": {
+            "type": "integer",
+            "maximum": 3.0,
+            "minimum": 0.0,
+            "title": "Attempt"
+          },
+          "result_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{32}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Result Id"
+          },
+          "result_revision": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Result Revision"
+          },
+          "error_code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "DEADLINE_EXCEEDED",
+                  "ATTEMPTS_EXHAUSTED",
+                  "PLANNING_FAILED"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error Code"
+          },
+          "poll_after_ms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 10000.0,
+                "minimum": 1000.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Poll After Ms"
+          },
+          "recommendation_set_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{32}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommendation Set Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "state",
+          "stage",
+          "attempt"
+        ],
+        "title": "JobStatus"
+      },
+      "Lookup": {
+        "properties": {
+          "destination": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Destination"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "stay",
+              "transport",
+              "activity",
+              "meal",
+              "transfer"
+            ],
+            "title": "Category"
+          },
+          "listing_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,99}$",
+            "title": "Listing Id"
+          },
+          "start_date": {
+            "type": "string",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "type": "string",
+            "title": "End Date"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category"
+          },
+          "adults_only_confirmed": {
+            "type": "boolean",
+            "title": "Adults Only Confirmed",
+            "default": false
+          },
+          "rooms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rooms"
+          },
+          "room_type": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Room Type",
+            "default": ""
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Origin",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "destination",
+          "category",
+          "listing_id",
+          "start_date",
+          "end_date",
+          "people",
+          "visitor_category"
+        ],
+        "title": "Lookup"
+      },
+      "PlanDay": {
+        "properties": {
+          "day": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Day"
+          },
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "activity": {
+            "$ref": "#/components/schemas/Activity"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "day",
+          "date",
+          "activity",
+          "note"
+        ],
+        "title": "PlanDay"
+      },
+      "PlanV1": {
+        "properties": {
+          "schema_version": {
+            "type": "integer",
+            "const": 1,
+            "title": "Schema Version",
+            "default": 1
+          },
+          "catalog_revision": {
+            "type": "string",
+            "title": "Catalog Revision"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency",
+            "default": "PKR"
+          },
+          "amount_unit": {
+            "type": "string",
+            "const": "whole_rupees",
+            "title": "Amount Unit",
+            "default": "whole_rupees"
+          },
+          "generation": {
+            "$ref": "#/components/schemas/Generation"
+          },
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "nights": {
+            "type": "integer",
+            "maximum": 14.0,
+            "minimum": 1.0,
+            "title": "Nights"
+          },
+          "rooms": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Rooms"
+          },
+          "hotel": {
+            "$ref": "#/components/schemas/Stay"
+          },
+          "transport": {
+            "$ref": "#/components/schemas/Transport"
+          },
+          "days": {
+            "items": {
+              "$ref": "#/components/schemas/PlanDay"
+            },
+            "type": "array",
+            "title": "Days"
+          },
+          "costs": {
+            "$ref": "#/components/schemas/Costs"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total"
+          },
+          "remaining": {
+            "type": "integer",
+            "title": "Remaining"
+          },
+          "within_budget": {
+            "type": "boolean",
+            "title": "Within Budget"
+          },
+          "mode": {
+            "type": "string",
+            "const": "sample",
+            "title": "Mode",
+            "default": "sample"
+          },
+          "weather": {
+            "type": "string",
+            "title": "Weather"
+          },
+          "forecast": {
+            "$ref": "#/components/schemas/Forecast"
+          },
+          "notice": {
+            "type": "string",
+            "title": "Notice"
+          },
+          "planning": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PlanningReport"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recommendation_tier": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "economy",
+                  "standard",
+                  "premium"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommendation Tier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "catalog_revision",
+          "generation",
+          "trip",
+          "nights",
+          "rooms",
+          "hotel",
+          "transport",
+          "days",
+          "costs",
+          "total",
+          "remaining",
+          "within_budget",
+          "weather",
+          "forecast",
+          "notice"
+        ],
+        "title": "PlanV1"
+      },
+      "PlanningReport": {
+        "properties": {
+          "policy_version": {
+            "type": "string",
+            "const": "weather-options-v1",
+            "title": "Policy Version",
+            "default": "weather-options-v1"
+          },
+          "ranked_stays": {
+            "items": {
+              "$ref": "#/components/schemas/RankExplanation"
+            },
+            "type": "array",
+            "title": "Ranked Stays"
+          },
+          "ranked_transport": {
+            "items": {
+              "$ref": "#/components/schemas/RankExplanation"
+            },
+            "type": "array",
+            "title": "Ranked Transport"
+          },
+          "activity_decisions": {
+            "items": {
+              "$ref": "#/components/schemas/DayEligibility"
+            },
+            "type": "array",
+            "title": "Activity Decisions"
+          },
+          "cheapest_feasible_total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Cheapest Feasible Total"
+          },
+          "proposed_total": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Proposed Total"
+          },
+          "budget_adjusted": {
+            "type": "boolean",
+            "title": "Budget Adjusted"
+          },
+          "selection_source": {
+            "type": "string",
+            "enum": [
+              "gemini",
+              "deterministic",
+              "budget_baseline"
+            ],
+            "title": "Selection Source"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation"
+          },
+          "cautions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Cautions"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "ranked_stays",
+          "ranked_transport",
+          "activity_decisions",
+          "cheapest_feasible_total",
+          "proposed_total",
+          "budget_adjusted",
+          "selection_source",
+          "explanation"
+        ],
+        "title": "PlanningReport"
+      },
+      "Provenance": {
+        "properties": {
+          "source_type": {
+            "type": "string",
+            "enum": [
+              "sample",
+              "curated",
+              "provider"
+            ],
+            "title": "Source Type"
+          },
+          "source": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Source"
+          },
+          "recorded_on": {
+            "type": "string",
+            "title": "Recorded On"
+          },
+          "availability": {
+            "type": "string",
+            "enum": [
+              "unverified",
+              "available",
+              "unavailable"
+            ],
+            "title": "Availability"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency"
+          },
+          "price_unit": {
+            "type": "string",
+            "enum": [
+              "room_night",
+              "person_return",
+              "person_visit"
+            ],
+            "title": "Price Unit"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_type",
+          "source",
+          "recorded_on",
+          "availability",
+          "currency",
+          "price_unit"
+        ],
+        "title": "Provenance"
+      },
+      "QuestionRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 1500,
+            "minLength": 1,
+            "title": "Question"
+          },
+          "result_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Result Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question",
+          "result_id"
+        ],
+        "title": "QuestionRequest"
+      },
+      "RankExplanation": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "group_subtotal": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Group Subtotal"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "group_subtotal",
+          "reason"
+        ],
+        "title": "RankExplanation"
+      },
+      "RealPlanRequest": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "rooms": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "Rooms"
+          },
+          "origin": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Origin"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category",
+            "default": "domestic"
+          },
+          "adults_only_confirmed": {
+            "type": "boolean",
+            "title": "Adults Only Confirmed",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip",
+          "rooms",
+          "origin"
+        ],
+        "title": "RealPlanRequest"
+      },
+      "RealPriceRequest": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "visitor_category": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "student",
+              "foreign"
+            ],
+            "title": "Visitor Category"
+          },
+          "rooms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rooms"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "Islamabad",
+              "Rawalpindi"
+            ],
+            "title": "Origin",
+            "default": "Islamabad"
+          },
+          "adults_only_confirmed": {
+            "type": "boolean",
+            "title": "Adults Only Confirmed",
+            "default": false
+          },
+          "stay_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stay Id"
+          },
+          "transport_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Transport Id"
+          },
+          "visits": {
+            "items": {
+              "$ref": "#/components/schemas/Visit"
+            },
+            "type": "array",
+            "maxItems": 15,
+            "title": "Visits"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip",
+          "visitor_category"
+        ],
+        "title": "RealPriceRequest"
+      },
+      "Report": {
+        "properties": {
+          "google": {
+            "type": "boolean",
+            "title": "Google"
+          },
+          "backend_identity": {
+            "type": "boolean",
+            "title": "Backend Identity"
+          },
+          "saved": {
+            "type": "boolean",
+            "title": "Saved"
+          },
+          "reopened": {
+            "type": "boolean",
+            "title": "Reopened"
+          },
+          "edited_resaved": {
+            "type": "boolean",
+            "title": "Edited Resaved"
+          },
+          "reopened_edit": {
+            "type": "boolean",
+            "title": "Reopened Edit"
+          },
+          "gemini": {
+            "type": "boolean",
+            "title": "Gemini"
+          },
+          "weather": {
+            "type": "boolean",
+            "title": "Weather"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "google",
+          "backend_identity",
+          "saved",
+          "reopened",
+          "edited_resaved",
+          "reopened_edit",
+          "gemini",
+          "weather"
+        ],
+        "title": "Report"
+      },
+      "Review": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "publish",
+              "revoke"
+            ],
+            "title": "Action"
+          },
+          "attestation": {
+            "type": "boolean",
+            "title": "Attestation",
+            "default": false
+          },
+          "reason": {
+            "type": "string",
+            "maxLength": 1000,
+            "title": "Reason",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "action"
+        ],
+        "title": "Review"
+      },
+      "ReviewedListing": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "stay",
+              "transport",
+              "activity"
+            ],
+            "title": "Kind"
+          },
+          "advertised_price": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Advertised Price"
+          },
+          "capacity": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Capacity"
+          },
+          "planning_eligible": {
+            "type": "boolean",
+            "const": false,
+            "title": "Planning Eligible",
+            "default": false
+          },
+          "area": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Area"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "culture",
+              "outdoor",
+              "food",
+              "unspecified"
+            ],
+            "title": "Category",
+            "default": "unspecified"
+          },
+          "weather_suitability": {
+            "type": "string",
+            "enum": [
+              "unreviewed",
+              "indoor",
+              "outdoor",
+              "mixed"
+            ],
+            "title": "Weather Suitability",
+            "default": "unreviewed"
+          },
+          "suitability_basis": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Suitability Basis"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/ReviewedProvenance"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "advertised_price",
+          "capacity",
+          "provenance"
+        ],
+        "title": "ReviewedListing"
+      },
+      "ReviewedProvenance": {
+        "properties": {
+          "source_type": {
+            "type": "string",
+            "const": "curated",
+            "title": "Source Type",
+            "default": "curated"
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 500,
+            "title": "Source Url"
+          },
+          "source_title": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Source Title"
+          },
+          "recorded_on": {
+            "type": "string",
+            "title": "Recorded On"
+          },
+          "review_status": {
+            "type": "string",
+            "const": "public_source_reviewed",
+            "title": "Review Status",
+            "default": "public_source_reviewed"
+          },
+          "availability": {
+            "type": "string",
+            "const": "unverified",
+            "title": "Availability",
+            "default": "unverified"
+          },
+          "currency": {
+            "type": "string",
+            "const": "PKR",
+            "title": "Currency",
+            "default": "PKR"
+          },
+          "price_unit": {
+            "type": "string",
+            "enum": [
+              "room_night",
+              "room_day",
+              "room_quote",
+              "vehicle_one_way",
+              "vehicle_back_to_back",
+              "person_visit",
+              "person_one_way",
+              "not_listed"
+            ],
+            "title": "Price Unit"
+          },
+          "price_basis": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 1,
+            "title": "Price Basis"
+          },
+          "limitations": {
+            "items": {
+              "type": "string",
+              "maxLength": 200,
+              "minLength": 1
+            },
+            "type": "array",
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Limitations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_url",
+          "source_title",
+          "recorded_on",
+          "price_unit",
+          "price_basis",
+          "limitations"
+        ],
+        "title": "ReviewedProvenance"
+      },
+      "SaveBrief": {
+        "properties": {
+          "trip": {
+            "$ref": "#/components/schemas/TripRequest"
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 100,
+            "minLength": 1,
+            "title": "Title"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "trip",
+          "title"
+        ],
+        "title": "SaveBrief"
+      },
+      "SaveRequest": {
+        "properties": {
+          "result_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{32}$",
+            "title": "Result Id"
+          },
+          "expected_revision": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Expected Revision"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 80,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "result_id",
+          "expected_revision"
+        ],
+        "title": "SaveRequest"
+      },
+      "SelectPlan": {
+        "properties": {
+          "tier": {
+            "type": "string",
+            "enum": [
+              "economy",
+              "standard",
+              "premium"
+            ],
+            "title": "Tier"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "tier"
+        ],
+        "title": "SelectPlan"
+      },
+      "Stay": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/Provenance"
+          },
+          "nightly_price": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Nightly Price"
+          },
+          "room_capacity": {
+            "type": "integer",
+            "exclusiveMinimum": 0.0,
+            "title": "Room Capacity"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provenance",
+          "nightly_price",
+          "room_capacity"
+        ],
+        "title": "Stay"
+      },
+      "Transport": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "provenance": {
+            "$ref": "#/components/schemas/Provenance"
+          },
+          "return_price": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Return Price"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "provenance",
+          "return_price"
+        ],
+        "title": "Transport"
+      },
+      "TripRequest": {
+        "properties": {
+          "destination": {
+            "type": "string",
+            "enum": [
+              "Hunza",
+              "Skardu",
+              "Murree",
+              "Swat",
+              "Lahore"
+            ],
+            "title": "Destination"
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date"
+          },
+          "end_date": {
+            "type": "string",
+            "format": "date",
+            "title": "End Date"
+          },
+          "budget": {
+            "type": "integer",
+            "maximum": 10000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Budget"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "stay_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stay Id"
+          },
+          "transport_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Transport Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "destination",
+          "start_date",
+          "end_date",
+          "budget",
+          "people"
+        ],
+        "title": "TripRequest"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "Visit": {
+        "properties": {
+          "listing_id": {
+            "type": "string",
+            "maxLength": 100,
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "title": "Listing Id"
+          },
+          "date": {
+            "type": "string",
+            "title": "Date"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "listing_id",
+          "date"
+        ],
+        "title": "Visit"
+      }
+    },
+    "securitySchemes": {
+      "HTTPBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

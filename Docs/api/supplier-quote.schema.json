@@ -1,0 +1,371 @@
+{
+  "$defs": {
+    "Breakdown": {
+      "additionalProperties": false,
+      "properties": {
+        "display_amount_minor": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Display Amount Minor",
+          "type": "integer"
+        },
+        "mandatory_charges": {
+          "items": {
+            "$ref": "#/$defs/Charge"
+          },
+          "maxItems": 20,
+          "title": "Mandatory Charges",
+          "type": "array"
+        },
+        "total_minor": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Total Minor",
+          "type": "integer"
+        },
+        "mandatory_charges_complete": {
+          "const": true,
+          "title": "Mandatory Charges Complete",
+          "type": "boolean"
+        },
+        "charges_statement": {
+          "maxLength": 2000,
+          "minLength": 10,
+          "title": "Charges Statement",
+          "type": "string"
+        }
+      },
+      "required": [
+        "display_amount_minor",
+        "mandatory_charges",
+        "total_minor",
+        "mandatory_charges_complete",
+        "charges_statement"
+      ],
+      "title": "Breakdown",
+      "type": "object"
+    },
+    "Charge": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "amount_minor": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Amount Minor",
+          "type": "integer"
+        },
+        "treatment": {
+          "enum": [
+            "included",
+            "additional"
+          ],
+          "title": "Treatment",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "amount_minor",
+        "treatment"
+      ],
+      "title": "Charge",
+      "type": "object"
+    },
+    "Leg": {
+      "additionalProperties": false,
+      "properties": {
+        "origin": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Origin",
+          "type": "string"
+        },
+        "destination": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Destination",
+          "type": "string"
+        },
+        "service_date": {
+          "title": "Service Date",
+          "type": "string"
+        },
+        "service_class": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Service Class",
+          "type": "string"
+        },
+        "passengers": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Passengers",
+          "type": "integer"
+        },
+        "pricing": {
+          "$ref": "#/$defs/Breakdown"
+        }
+      },
+      "required": [
+        "origin",
+        "destination",
+        "service_date",
+        "service_class",
+        "passengers",
+        "pricing"
+      ],
+      "title": "Leg",
+      "type": "object"
+    },
+    "SupplierQuote": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "listing_id": {
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+          "title": "Listing Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "stay",
+            "transport"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "destination": {
+          "enum": [
+            "Hunza",
+            "Skardu",
+            "Murree",
+            "Swat",
+            "Lahore"
+          ],
+          "title": "Destination",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "supplier": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Supplier",
+          "type": "string"
+        },
+        "currency": {
+          "const": "PKR",
+          "title": "Currency",
+          "type": "string"
+        },
+        "start_date": {
+          "title": "Start Date",
+          "type": "string"
+        },
+        "end_date": {
+          "title": "End Date",
+          "type": "string"
+        },
+        "people": {
+          "maximum": 20,
+          "minimum": 1,
+          "title": "People",
+          "type": "integer"
+        },
+        "visitor_category": {
+          "enum": [
+            "domestic",
+            "student",
+            "foreign"
+          ],
+          "title": "Visitor Category",
+          "type": "string"
+        },
+        "party_basis": {
+          "const": "adults_only",
+          "title": "Party Basis",
+          "type": "string"
+        },
+        "rooms": {
+          "anyOf": [
+            {
+              "maximum": 20,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rooms"
+        },
+        "room_type": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Room Type"
+        },
+        "origin": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Origin"
+        },
+        "hotel_pricing": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Breakdown"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "legs": {
+          "items": {
+            "$ref": "#/$defs/Leg"
+          },
+          "maxItems": 2,
+          "title": "Legs",
+          "type": "array"
+        },
+        "total_minor": {
+          "maximum": 1000000000,
+          "minimum": 0,
+          "title": "Total Minor",
+          "type": "integer"
+        },
+        "source_url": {
+          "title": "Source Url",
+          "type": "string"
+        },
+        "observed_at": {
+          "title": "Observed At",
+          "type": "string"
+        },
+        "valid_until": {
+          "title": "Valid Until",
+          "type": "string"
+        },
+        "reviewed_by": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Reviewed By",
+          "type": "string"
+        },
+        "evidence_file": {
+          "maxLength": 120,
+          "pattern": "^[a-z0-9][a-z0-9-]*\\.(?:txt|json)$",
+          "title": "Evidence File",
+          "type": "string"
+        },
+        "evidence_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Evidence Sha256",
+          "type": "string"
+        },
+        "inclusions": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Inclusions",
+          "type": "array"
+        },
+        "exclusions": {
+          "items": {
+            "maxLength": 200,
+            "minLength": 1,
+            "type": "string"
+          },
+          "maxItems": 30,
+          "title": "Exclusions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "listing_id",
+        "kind",
+        "destination",
+        "name",
+        "supplier",
+        "currency",
+        "start_date",
+        "end_date",
+        "people",
+        "visitor_category",
+        "party_basis",
+        "total_minor",
+        "source_url",
+        "observed_at",
+        "valid_until",
+        "reviewed_by",
+        "evidence_file",
+        "evidence_sha256",
+        "inclusions",
+        "exclusions"
+      ],
+      "title": "SupplierQuote",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "quotes": {
+      "items": {
+        "$ref": "#/$defs/SupplierQuote"
+      },
+      "maxItems": 500,
+      "title": "Quotes",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "quotes"
+  ],
+  "title": "QuoteFile",
+  "type": "object"
+}

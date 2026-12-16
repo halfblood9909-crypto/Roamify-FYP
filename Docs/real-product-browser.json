@@ -1,0 +1,22 @@
+{
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "pages": [
+    "/",
+    "/planner",
+    "/accommodation",
+    "/transportation",
+    "/activities",
+    "/weather",
+    "/cost",
+    "/payments",
+    "/invoicing",
+    "/login",
+    "/saved-trips"
+  ],
+  "noInventedPlansOrTotal": true,
+  "liveAiBrief": true,
+  "weather": "available",
+  "simulatedPaymentBlocked": true,
+  "cloudAuthEnabled": true
+}

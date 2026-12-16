@@ -1,0 +1,25 @@
+{
+  "realFirebase": true,
+  "realGemini": true,
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "acceptedAsBackgroundJob": true,
+  "liveToolProgress": true,
+  "liveWorkerKilled": true,
+  "reloadDidNotCreateDuplicate": true,
+  "reclaimedAfterLeaseExpiry": true,
+  "automaticWorkerRestart": true,
+  "completedCheckpointsReused": [
+    "supervisor"
+  ],
+  "allSevenAgentsCompleted": true,
+  "unknownPricesPreserved": true,
+  "weather": "available",
+  "savedResultReopened": true,
+  "mobile": true,
+  "liveCancellationStopsPublication": true,
+  "cancelledRunNotResumed": true,
+  "ownerIsolation": true,
+  "checked_at": "2026-11-16T13:37:47.912Z",
+  "exactCompletedCheckpointHashesPreserved": true
+}

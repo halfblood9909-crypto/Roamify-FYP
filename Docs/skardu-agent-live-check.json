@@ -1,0 +1,230 @@
+{
+  "destination": "Skardu",
+  "realFirebase": true,
+  "realGemini": true,
+  "realOpenMeteo": true,
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "roles": [
+    {
+      "role": "supervisor",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 2,
+      "tools": [
+        {
+          "tool": "inspect_requirements",
+          "status": "returned"
+        },
+        {
+          "tool": "inspect_capabilities",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_supervisor",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "role": "accommodation",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 3,
+      "tools": [
+        {
+          "tool": "search_stay_references",
+          "status": "returned"
+        },
+        {
+          "tool": "search_exact_stay_quotes",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_accommodation",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "role": "transport",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 2,
+      "tools": [
+        {
+          "tool": "search_transport_references",
+          "status": "returned"
+        },
+        {
+          "tool": "search_exact_transport_quotes",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_transport",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "role": "weather",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 2,
+      "tools": [
+        {
+          "tool": "get_forecast",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_weather",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "role": "activities",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 3,
+      "tools": [
+        {
+          "tool": "search_activity_references",
+          "status": "returned"
+        },
+        {
+          "tool": "inspect_dated_weather",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_activities",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "role": "itinerary",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 2,
+      "tools": [
+        {
+          "tool": "get_approved_options",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_itinerary",
+          "status": "accepted"
+        }
+      ]
+    },
+    {
+      "role": "budget",
+      "model": "gemini-3.5-flash-lite",
+      "model_calls": 3,
+      "tools": [
+        {
+          "tool": "calculate_verified_costs",
+          "status": "returned"
+        },
+        {
+          "tool": "submit_budget",
+          "status": "rejected"
+        },
+        {
+          "tool": "submit_budget",
+          "status": "accepted"
+        }
+      ]
+    }
+  ],
+  "weather": "available",
+  "forecastLocation": "Skardu town",
+  "unknownPricesPreserved": true,
+  "exactDates": true,
+  "provisionalAccessAndTimings": true,
+  "trip": {
+    "destination": "Skardu",
+    "start_date": "2026-11-18",
+    "end_date": "2026-11-20",
+    "budget": 100000,
+    "people": 3,
+    "stay_id": null,
+    "transport_id": null
+  },
+  "itinerary": {
+    "days": [
+      {
+        "date": "2026-11-18",
+        "activity_id": "skardu-reviewed-kharpocho",
+        "pace": "relaxed",
+        "activity_name": "Kharpocho Fort",
+        "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+        "opening_hours": null,
+        "visit_duration_minutes": null,
+        "travel_time_minutes": null,
+        "availability": "not_confirmed"
+      },
+      {
+        "date": "2026-11-19",
+        "activity_id": "skardu-reviewed-manthal",
+        "pace": "relaxed",
+        "activity_name": "Manthal Buddha Rock",
+        "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+        "opening_hours": null,
+        "visit_duration_minutes": null,
+        "travel_time_minutes": null,
+        "availability": "not_confirmed"
+      },
+      {
+        "date": "2026-11-20",
+        "activity_id": "skardu-reviewed-satpara",
+        "pace": "relaxed",
+        "activity_name": "Satpara Lake sightseeing",
+        "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+        "opening_hours": null,
+        "visit_duration_minutes": null,
+        "travel_time_minutes": null,
+        "availability": "not_confirmed"
+      }
+    ],
+    "hotel_reference_id": "skardu-reviewed-qayam-deluxe",
+    "transport_reference_id": "skardu-reviewed-jinwheels-sedan",
+    "status": "source_validated_provisional",
+    "notice": "Only IDs, dates, stated pace and quote-cost alignment are validated. Opening hours, effort/access, travel durations and date-specific site access still need confirmation."
+  },
+  "costing": {
+    "status": "incomplete",
+    "plans": [
+      {
+        "tier": "economy",
+        "status": "incomplete",
+        "total_minor": null,
+        "missing": [
+          "Exact-date full-group hotel quote with requested rooms and all taxes/fees.",
+          "Exact-origin outward and return transport quote, independently priced with all extras."
+        ]
+      },
+      {
+        "tier": "standard",
+        "status": "incomplete",
+        "total_minor": null,
+        "missing": [
+          "Exact-date full-group hotel quote with requested rooms and all taxes/fees.",
+          "Exact-origin outward and return transport quote, independently priced with all extras."
+        ]
+      },
+      {
+        "tier": "premium",
+        "status": "incomplete",
+        "total_minor": null,
+        "missing": [
+          "Exact-date full-group hotel quote with requested rooms and all taxes/fees.",
+          "Exact-origin outward and return transport quote, independently priced with all extras."
+        ]
+      }
+    ]
+  },
+  "saveIdempotent": true,
+  "exactSnapshotRestored": true,
+  "saveReloadReopen": true,
+  "mobile": true,
+  "ownerIsolation": true,
+  "persistedRun": true,
+  "googleProviderStillConfigured": true,
+  "checked_at": "2026-11-16T11:58:45.446Z"
+}

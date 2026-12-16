@@ -1,0 +1,17 @@
+{
+  "isolatedRealFirestore": true,
+  "productionSyntheticQuotes": false,
+  "threeCanonicalTotals": [
+    38000,
+    48000,
+    58000
+  ],
+  "idempotentCompareAndSave": true,
+  "saveAndReopenQuotedPlan": true,
+  "browserPricesRejected": true,
+  "crossOwnerRejected": true,
+  "revocationDetectedOnReopen": true,
+  "savedHistoricalPricePreserved": true,
+  "cachedStaleSetRejected": true,
+  "expiredQuoteRejectedOnSave": true
+}

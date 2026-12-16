@@ -1,0 +1,8 @@
+{
+  "name": "roamify-design-checks",
+  "private": true,
+  "scripts": { "verify": "node verify.mjs" },
+  "devDependencies": {
+    "happy-dom": "^21.0.4"
+  }
+}

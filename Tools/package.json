@@ -1,0 +1,11 @@
+{
+  "name": "roamify-local-tools",
+  "private": true,
+  "scripts": {
+    "emulator": "firebase emulators:start --only firestore --project demo-roamify --config ../firebase.json"
+  },
+  "devDependencies": {
+    "firebase-tools": "^15.0.0",
+    "playwright": "^1.65.0"
+  }
+}

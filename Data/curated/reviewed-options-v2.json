@@ -1,0 +1,1826 @@
+{
+  "schema_version": 2,
+  "reviewed_on": "2026-11-12",
+  "sources": {
+    "pc": {
+      "url": "https://www.pchotels.com/",
+      "title": "Pearl-Continental official hotel directory"
+    },
+    "serena": {
+      "url": "https://www.serenahotels.com/hunza",
+      "title": "Hunza Serena official hotel page"
+    },
+    "skardu-hotels": {
+      "url": "https://e-tourism.visitgilgitbaltistan.gov.pk/plan-trip/hotels-and-resorts?page=3",
+      "title": "GB Tourism hotels and resorts register"
+    },
+    "shelton": {
+      "url": "https://kptourism.com/book-stay/8/?slug=shelton-rezidor-swat-fge2h",
+      "title": "KPCTA Shelton Rezidor Swat listing"
+    },
+    "natco": {
+      "url": "https://natco.gov.pk/",
+      "title": "NATCO official services and terminal contacts"
+    },
+    "daewoo": {
+      "url": "https://daewoo.com.pk/Home/Terminals",
+      "title": "Daewoo official terminal directory"
+    },
+    "faisal": {
+      "url": "https://faisalmovers.com/",
+      "title": "Faisal Movers official journey booking"
+    },
+    "murree-bus": {
+      "url": "https://www.app.com.pk/punjab/bangladeshi-delegation-reviews-tourism-facilities-in-murree-and-patriata/",
+      "title": "APP report on TDCP Murree and Patriata facilities"
+    },
+    "hunza": {
+      "url": "https://www.visitgilgitbaltistan.gov.pk/public/district/id/8",
+      "title": "GB Tourism Hunza destination guide"
+    },
+    "skardu": {
+      "url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+      "title": "GB Tourism Skardu destination guide"
+    },
+    "murree": {
+      "url": "https://tdcp.gop.pk/",
+      "title": "TDCP official destination overview"
+    },
+    "murree-train": {
+      "url": "https://webapi.tdcp.gop.pk/uploads/1769507081355-805516427.pdf",
+      "title": "TDCP tourism magazine: softwheel train and Murree Archives"
+    },
+    "museum": {
+      "url": "https://kparchaeology.gkp.pk/swat-museum/",
+      "title": "KP Archaeology Swat Museum"
+    },
+    "butkara": {
+      "url": "https://doam.gov.pk/public/sites/3304",
+      "title": "Department of Archaeology Butkara-I"
+    },
+    "amluk": {
+      "url": "https://kparchaeology.gkp.pk/amlukdara-stupa/",
+      "title": "KP Archaeology Amlukdara Stupa"
+    },
+    "shingardar": {
+      "url": "https://doam.gov.pk/public/sites/3323",
+      "title": "Department of Archaeology Shingardar Stupa"
+    },
+    "malam": {
+      "url": "https://malamjabbaskiresort.com/shop/",
+      "title": "Malam Jabba Ski Resort official activity shop"
+    },
+    "lahore": {
+      "url": "https://walledcitylahore.gop.pk/monuments/",
+      "title": "Punjab Walled Cities and Heritage Areas Authority monuments"
+    }
+  },
+  "destinations": {
+    "hunza": {
+      "reviewed_stays": [
+        {
+          "id": "hunza-reviewed-eagles-standard",
+          "name": "Eagle's Nest - Standard Garden Room",
+          "kind": "stay",
+          "advertised_price": 14000,
+          "capacity": 2,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://eaglesnesthotels.com/rooms/",
+            "source_title": "Eagle's Nest rooms",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_night",
+            "price_basis": "Advertised starting room-night rate for the Standard Garden Block.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-horizon-twin",
+          "name": "Horizon Hunza Resort - Twin Room",
+          "kind": "stay",
+          "advertised_price": 21500,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://horizonhunza.com/rooms-suites/",
+            "source_title": "Horizon Hunza rooms",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_night",
+            "price_basis": "Advertised Twin Room room-night rate.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing.",
+              "Page shows conflicting two/four guest labels; occupancy not accepted as verified."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-serena",
+          "name": "Hunza Serena Hotel",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Karimabad, Hunza",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.serenahotels.com/hunza",
+            "source_title": "Hunza Serena official hotel page",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-pc-legacy",
+          "name": "PC Legacy Hunza",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Nasirabad, Hunza",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-pc-attabad",
+          "name": "Pearl-Continental Hotel Attabad Lake",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Attabad Lake, Hunza",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        }
+      ],
+      "reviewed_transport": [
+        {
+          "id": "hunza-reviewed-jinwheels-economy",
+          "name": "JinWheels - Islamabad to Hunza economy",
+          "kind": "transport",
+          "advertised_price": 25520,
+          "capacity": 3,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://jinwheels.com/northern-areas-tours-by-car/",
+            "source_title": "JinWheels northern one-way route prices",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "October 2026 weekday daytime one-way vehicle reference; not a per-person return fare.",
+            "limitations": [
+              "Return leg and date-specific quote are missing.",
+              "Luggage, fees and exact vehicle require confirmation; never multiply this as a person-return fare."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-jinwheels-sedan",
+          "name": "JinWheels - Islamabad to Hunza sedan",
+          "kind": "transport",
+          "advertised_price": 38790,
+          "capacity": 3,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://jinwheels.com/northern-areas-tours-by-car/",
+            "source_title": "JinWheels northern one-way route prices",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "October 2026 weekday daytime one-way vehicle reference; not a per-person return fare.",
+            "limitations": [
+              "Return leg and date-specific quote are missing.",
+              "Luggage, fees and exact vehicle require confirmation; never multiply this as a person-return fare."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-natco",
+          "name": "NATCO Hunza terminal / bus enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Hunza / Rawalpindi terminals",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://natco.gov.pk/",
+            "source_title": "NATCO official services and terminal contacts",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "No dated per-person return fare accepted; terminal presence does not prove a direct route or timetable.",
+              "Official site states foreign travellers are not permitted on NATCO; confirm current operator policy."
+            ]
+          }
+        }
+      ],
+      "reviewed_activities": [
+        {
+          "id": "hunza-reviewed-baltit",
+          "name": "Baltit Fort",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Karimabad, Hunza",
+          "category": "culture",
+          "weather_suitability": "mixed",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/district/id/8",
+            "source_title": "GB Tourism Hunza destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-altit",
+          "name": "Altit Fort",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Altit, Hunza",
+          "category": "culture",
+          "weather_suitability": "mixed",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/district/id/8",
+            "source_title": "GB Tourism Hunza destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-attabad",
+          "name": "Attabad Lake sightseeing",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Gojal, Hunza",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/district/id/8",
+            "source_title": "GB Tourism Hunza destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-duikar",
+          "name": "Duikar viewpoint",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Duikar, Hunza",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/district/id/8",
+            "source_title": "GB Tourism Hunza destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "hunza-reviewed-passu",
+          "name": "Passu Valley sightseeing",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Passu, Gojal, Hunza",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/district/id/8",
+            "source_title": "GB Tourism Hunza destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        }
+      ]
+    },
+    "skardu": {
+      "reviewed_stays": [
+        {
+          "id": "skardu-reviewed-fivestar-twin",
+          "name": "Hotel FiveStar Skardu - Standard Twin 306",
+          "kind": "stay",
+          "advertised_price": 6000,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://hotel5starandrestaurant.com/rooms/",
+            "source_title": "Hotel FiveStar Skardu rooms",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_night",
+            "price_basis": "Published Standard Twin Bed 306 room-night amount.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing.",
+              "Maximum occupancy is not explicitly confirmed."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-qayam-deluxe",
+          "name": "Qayam Skardu - Deluxe Room",
+          "kind": "stay",
+          "advertised_price": 16000,
+          "capacity": 2,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://qayamhospitality.com/qayam-skardu/",
+            "source_title": "Qayam Skardu seasonal room tariffs",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_quote",
+            "price_basis": "Two-person tariff shown for Jan-April and October-December; billing period and dates require confirmation.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing.",
+              "Seasonal quote; not a year-round room-night price."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-pc-legacy",
+          "name": "PC Legacy Skardu",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Skardu",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-snowland",
+          "name": "Snowland Resort",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Skardu",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://e-tourism.visitgilgitbaltistan.gov.pk/plan-trip/hotels-and-resorts?page=3",
+            "source_title": "GB Tourism hotels and resorts register",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-harriot",
+          "name": "Harriot Skardu",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Skardu",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://e-tourism.visitgilgitbaltistan.gov.pk/plan-trip/hotels-and-resorts?page=3",
+            "source_title": "GB Tourism hotels and resorts register",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        }
+      ],
+      "reviewed_transport": [
+        {
+          "id": "skardu-reviewed-jinwheels-economy",
+          "name": "JinWheels - Islamabad to Skardu economy",
+          "kind": "transport",
+          "advertised_price": 28420,
+          "capacity": 3,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://jinwheels.com/northern-areas-tours-by-car/",
+            "source_title": "JinWheels northern one-way route prices",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "October 2026 weekday daytime one-way vehicle reference; not a per-person return fare.",
+            "limitations": [
+              "Return leg and date-specific quote are missing.",
+              "Luggage, fees and exact vehicle require confirmation; never multiply this as a person-return fare."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-jinwheels-sedan",
+          "name": "JinWheels - Islamabad to Skardu sedan",
+          "kind": "transport",
+          "advertised_price": 43120,
+          "capacity": 3,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://jinwheels.com/northern-areas-tours-by-car/",
+            "source_title": "JinWheels northern one-way route prices",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "October 2026 weekday daytime one-way vehicle reference; not a per-person return fare.",
+            "limitations": [
+              "Return leg and date-specific quote are missing.",
+              "Luggage, fees and exact vehicle require confirmation; never multiply this as a person-return fare."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-natco",
+          "name": "NATCO Skardu terminal / bus enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Skardu / Rawalpindi terminals",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://natco.gov.pk/",
+            "source_title": "NATCO official services and terminal contacts",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "No dated per-person return fare accepted; terminal presence does not prove a direct route or timetable.",
+              "Official site states foreign travellers are not permitted on NATCO; confirm current operator policy."
+            ]
+          }
+        }
+      ],
+      "reviewed_activities": [
+        {
+          "id": "skardu-reviewed-kharpocho",
+          "name": "Kharpocho Fort",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Skardu",
+          "category": "culture",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+            "source_title": "GB Tourism Skardu destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-manthal",
+          "name": "Manthal Buddha Rock",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Manthal, Skardu",
+          "category": "culture",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+            "source_title": "GB Tourism Skardu destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-satpara",
+          "name": "Satpara Lake sightseeing",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Skardu district",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+            "source_title": "GB Tourism Skardu destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-kachura",
+          "name": "Kachura Lakes sightseeing",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Kachura, Skardu",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+            "source_title": "GB Tourism Skardu destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "skardu-reviewed-katpana",
+          "name": "Katpana cold-desert sightseeing",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Katpana, Skardu",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.visitgilgitbaltistan.gov.pk/public/index.php/district/id/3",
+            "source_title": "GB Tourism Skardu destination guide",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        }
+      ]
+    },
+    "murree": {
+      "reviewed_stays": [
+        {
+          "id": "murree-reviewed-shangrila-deluxe",
+          "name": "Shangrila Murree - Deluxe Room",
+          "kind": "stay",
+          "advertised_price": 14000,
+          "capacity": 2,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://shangrila.pk/murre/",
+            "source_title": "Shangrila Murree room categories",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_night",
+            "price_basis": "Published starting rate for a two-adult Deluxe Room.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-queenstown-standard",
+          "name": "Queenstown Murree - Standard Room",
+          "kind": "stay",
+          "advertised_price": 10000,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://queenstown.pk/rooms",
+            "source_title": "Queenstown Murree rooms",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_day",
+            "price_basis": "Published standard-room daily rate from the indexed public rooms page.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing.",
+              "Rendered page requires JavaScript; confirm rate and occupancy directly."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-pc-bhurban",
+          "name": "Pearl-Continental Hotel Bhurban",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Bhurban, Murree district",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-cecil",
+          "name": "Cecil Hotel by Pearl Continental",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Murree",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-hotel-one-bhurban",
+          "name": "Hotel One Bhurban",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Bhurban, Murree district",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        }
+      ],
+      "reviewed_transport": [
+        {
+          "id": "murree-reviewed-rentacarisb-sedan",
+          "name": "Rent a Car Islamabad - Murree sedan drop",
+          "kind": "transport",
+          "advertised_price": 12000,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://rentacarisb.pk/cars/",
+            "source_title": "Rent a Car Islamabad intercity fares",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "Published standard-sedan one-way drop reference.",
+            "limitations": [
+              "Return date, exact capacity and full fuel/fee basis require a quote.",
+              "Back-to-back return pricing is not a multi-night trip return fare."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-rentka-drop",
+          "name": "RentKA - Islamabad to Murree drop enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.rentka.co/one-way-drop",
+            "source_title": "RentKA one-way drop services",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Provider lists this destination among one-way transfer destinations; no fare accepted.",
+            "limitations": [
+              "No dated fare, confirmed vehicle capacity or return quote."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-tdcp-local",
+          "name": "TDCP Murree-Patriata sightseeing bus enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Murree and Patriata; local sightseeing, not Islamabad return travel",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.app.com.pk/punjab/bangladeshi-delegation-reviews-tourism-facilities-in-murree-and-patriata/",
+            "source_title": "APP report on TDCP Murree and Patriata facilities",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "No dated per-person return fare accepted; terminal presence does not prove a direct route or timetable."
+            ]
+          }
+        }
+      ],
+      "reviewed_activities": [
+        {
+          "id": "murree-reviewed-mall-road",
+          "name": "Mall Road walk",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Mall Road, Murree",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://tdcp.gop.pk/",
+            "source_title": "TDCP official destination overview",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-kashmir-point",
+          "name": "Kashmir Point viewpoint",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Kashmir Point, Murree",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://tdcp.gop.pk/",
+            "source_title": "TDCP official destination overview",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-patriata",
+          "name": "Patriata chairlift enquiry",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Patriata, Murree district",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://tdcp.gop.pk/",
+            "source_title": "TDCP official destination overview",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-softwheel",
+          "name": "TDCP softwheel train enquiry",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Kashmir Point to Government House, Murree",
+          "category": "culture",
+          "weather_suitability": "mixed",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://webapi.tdcp.gop.pk/uploads/1769507081355-805516427.pdf",
+            "source_title": "TDCP tourism magazine: softwheel train and Murree Archives",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "murree-reviewed-archives",
+          "name": "Murree Archives gallery",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Kashmir Point, Murree",
+          "category": "culture",
+          "weather_suitability": "indoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://webapi.tdcp.gop.pk/uploads/1769507081355-805516427.pdf",
+            "source_title": "TDCP tourism magazine: softwheel train and Murree Archives",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        }
+      ]
+    },
+    "swat": {
+      "reviewed_stays": [
+        {
+          "id": "swat-reviewed-ramada-deluxe",
+          "name": "Ramada Inn Kalam - Deluxe Room",
+          "kind": "stay",
+          "advertised_price": 8000,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://ramadainnswat.com/rooms-2/",
+            "source_title": "Ramada Inn Swat rooms",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "room_day",
+            "price_basis": "Published Deluxe Room daily rate; property describes its location as Kalam.",
+            "limitations": [
+              "Advertised reference only; no date-specific availability checked.",
+              "Taxes and mandatory fees need a supplier quote before trip costing.",
+              "Occupancy unspecified; page contains unrelated template text, so obtain a direct quote."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-swat-hotel-deluxe",
+          "name": "Swat Hotel - Deluxe Room",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.swathotels.com/room",
+            "source_title": "Swat Hotel room details",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Room category confirmed on the property page; no public price or occupancy accepted.",
+            "limitations": [
+              "No public price, confirmed capacity or date-specific availability."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-pc-malam-jabba",
+          "name": "Pearl-Continental Hotel Malam Jabba",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Malam Jabba, Swat",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-hotel-one",
+          "name": "Hotel One Swat",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Swat",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-shelton",
+          "name": "Shelton Rezidor Swat",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Swat",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://kptourism.com/book-stay/8/?slug=shelton-rezidor-swat-fge2h",
+            "source_title": "KPCTA Shelton Rezidor Swat listing",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        }
+      ],
+      "reviewed_transport": [
+        {
+          "id": "swat-reviewed-jinwheels-economy",
+          "name": "JinWheels - Islamabad to Swat economy",
+          "kind": "transport",
+          "advertised_price": 12570,
+          "capacity": 3,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://jinwheels.com/northern-areas-tours-by-car/",
+            "source_title": "JinWheels northern one-way route prices",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "October 2026 weekday daytime one-way vehicle reference; not a per-person return fare.",
+            "limitations": [
+              "Return leg and date-specific quote are missing.",
+              "Luggage, fees and exact vehicle require confirmation; never multiply this as a person-return fare."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-jinwheels-sedan",
+          "name": "JinWheels - Islamabad to Swat sedan",
+          "kind": "transport",
+          "advertised_price": 19360,
+          "capacity": 3,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://jinwheels.com/northern-areas-tours-by-car/",
+            "source_title": "JinWheels northern one-way route prices",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "October 2026 weekday daytime one-way vehicle reference; not a per-person return fare.",
+            "limitations": [
+              "Return leg and date-specific quote are missing.",
+              "Luggage, fees and exact vehicle require confirmation; never multiply this as a person-return fare."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-daewoo",
+          "name": "Daewoo Swat terminal / bus enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Amankot, GT Road, Mingora, Swat",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://daewoo.com.pk/Home/Terminals",
+            "source_title": "Daewoo official terminal directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "No dated per-person return fare accepted; terminal presence does not prove a direct route or timetable."
+            ]
+          }
+        }
+      ],
+      "reviewed_activities": [
+        {
+          "id": "swat-reviewed-museum",
+          "name": "Swat Museum",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Saidu Sharif Road, Swat",
+          "category": "culture",
+          "weather_suitability": "indoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://kparchaeology.gkp.pk/swat-museum/",
+            "source_title": "KP Archaeology Swat Museum",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-butkara",
+          "name": "Butkara-I archaeological site",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Swat",
+          "category": "culture",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://doam.gov.pk/public/sites/3304",
+            "source_title": "Department of Archaeology Butkara-I",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-amluk",
+          "name": "Amlukdara Stupa",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Barikot, Swat",
+          "category": "culture",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://kparchaeology.gkp.pk/amlukdara-stupa/",
+            "source_title": "KP Archaeology Amlukdara Stupa",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-shingardar",
+          "name": "Shingardar Stupa",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Mingora-Barikot road, Swat",
+          "category": "culture",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://doam.gov.pk/public/sites/3323",
+            "source_title": "Department of Archaeology Shingardar Stupa",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "swat-reviewed-chairlift",
+          "name": "Malam Jabba chairlift",
+          "kind": "activity",
+          "advertised_price": 1500,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Malam Jabba, Swat",
+          "category": "outdoor",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://malamjabbaskiresort.com/shop/",
+            "source_title": "Malam Jabba Ski Resort official activity shop",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "person_visit",
+            "price_basis": "Supplier shop displays PKR 1,500–2,900 chairlift variants. 1,500 is only the lowest advertised variant, not a complete trip quote.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free.",
+              "Ticket type/age and mandatory entry inclusions must be checked; entry is sold separately on the same shop."
+            ]
+          }
+        }
+      ]
+    },
+    "lahore": {
+      "reviewed_stays": [
+        {
+          "id": "lahore-reviewed-nishat-twin",
+          "name": "The Nishat Johar Town - Deluxe Twin",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": 2,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://nishathotels.com/room-listing/johar-town/",
+            "source_title": "The Nishat Johar Town room listing",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source shows USD 99 for this two-guest room; no PKR conversion or dated quote made.",
+            "limitations": [
+              "PKR price and tax treatment require confirmation; no availability checked."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-nishat-king",
+          "name": "The Nishat Johar Town - Executive King",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": 2,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://nishathotels.com/room-listing/johar-town/",
+            "source_title": "The Nishat Johar Town room listing",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source shows USD 114 for this two-guest category; no PKR conversion or dated quote made.",
+            "limitations": [
+              "Different room category at the same property, not another hotel.",
+              "PKR price and tax treatment require confirmation; no availability checked."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-pc",
+          "name": "Pearl-Continental Hotel Lahore",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "The Mall, Lahore",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-pc-airport",
+          "name": "PC Legacy Lahore Airport",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Lahore airport area",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-hotel-one-mall",
+          "name": "Hotel One The Mall Lahore",
+          "kind": "stay",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "The Mall, Lahore",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.pchotels.com/",
+            "source_title": "Pearl-Continental official hotel directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Room occupancy, date-specific whole-PKR rate, taxes and mandatory charges require a supplier quote."
+            ]
+          }
+        }
+      ],
+      "reviewed_transport": [
+        {
+          "id": "lahore-reviewed-rentacarisb-sedan",
+          "name": "Rent a Car Islamabad - Lahore sedan drop",
+          "kind": "transport",
+          "advertised_price": 13000,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://rentacarisb.pk/cars/",
+            "source_title": "Rent a Car Islamabad intercity fares",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "vehicle_one_way",
+            "price_basis": "Published standard-sedan one-way drop reference.",
+            "limitations": [
+              "Return date, exact capacity and full fuel/fee basis require a quote.",
+              "Back-to-back return pricing is not a multi-night trip return fare."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-rentka-drop",
+          "name": "RentKA - Islamabad to Lahore drop enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://www.rentka.co/one-way-drop",
+            "source_title": "RentKA one-way drop services",
+            "recorded_on": "2026-11-11",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Provider lists this destination among one-way transfer destinations; no fare accepted.",
+            "limitations": [
+              "No dated fare, confirmed vehicle capacity or return quote."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-daewoo",
+          "name": "Daewoo Lahore Thokar terminal / bus enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Thokar Niaz Baig, Lahore",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://daewoo.com.pk/Home/Terminals",
+            "source_title": "Daewoo official terminal directory",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "No dated per-person return fare accepted; terminal presence does not prove a direct route or timetable."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-faisal",
+          "name": "Faisal Movers Lahore journey enquiry",
+          "kind": "transport",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Lahore; route/date selection required",
+          "category": "unspecified",
+          "weather_suitability": "unreviewed",
+          "suitability_basis": null,
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://faisalmovers.com/",
+            "source_title": "Faisal Movers official journey booking",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "No dated per-person return fare accepted; terminal presence does not prove a direct route or timetable."
+            ]
+          }
+        }
+      ],
+      "reviewed_activities": [
+        {
+          "id": "lahore-reviewed-fort",
+          "name": "Lahore Fort",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Walled City, Lahore",
+          "category": "culture",
+          "weather_suitability": "mixed",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://walledcitylahore.gop.pk/monuments/",
+            "source_title": "Punjab Walled Cities and Heritage Areas Authority monuments",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-badshahi",
+          "name": "Badshahi Mosque",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Lahore Fort area, Lahore",
+          "category": "culture",
+          "weather_suitability": "mixed",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://walledcitylahore.gop.pk/monuments/",
+            "source_title": "Punjab Walled Cities and Heritage Areas Authority monuments",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-wazir-khan",
+          "name": "Wazir Khan Mosque",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Walled City, Lahore",
+          "category": "culture",
+          "weather_suitability": "mixed",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://walledcitylahore.gop.pk/monuments/",
+            "source_title": "Punjab Walled Cities and Heritage Areas Authority monuments",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-shahi-hammam",
+          "name": "Shahi Hammam",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Delhi Gate area, Lahore",
+          "category": "culture",
+          "weather_suitability": "indoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://walledcitylahore.gop.pk/monuments/",
+            "source_title": "Punjab Walled Cities and Heritage Areas Authority monuments",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        },
+        {
+          "id": "lahore-reviewed-shalimar",
+          "name": "Shalimar Gardens",
+          "kind": "activity",
+          "advertised_price": null,
+          "capacity": null,
+          "planning_eligible": false,
+          "area": "Baghbanpura, Lahore",
+          "category": "culture",
+          "weather_suitability": "outdoor",
+          "suitability_basis": "Editorial classification from the cited site description; not a weather-safety or operating-status guarantee.",
+          "provenance": {
+            "source_type": "curated",
+            "source_url": "https://walledcitylahore.gop.pk/monuments/",
+            "source_title": "Punjab Walled Cities and Heritage Areas Authority monuments",
+            "recorded_on": "2026-11-12",
+            "review_status": "public_source_reviewed",
+            "availability": "unverified",
+            "currency": "PKR",
+            "price_unit": "not_listed",
+            "price_basis": "Source confirms the listing/location; no usable dated PKR price is published in the reviewed evidence.",
+            "limitations": [
+              "Public reference only; date-specific opening, access and availability are not confirmed.",
+              "Admission, local transfers, opening hours and any guide/equipment charges require confirmation; unknown is not free."
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "headless": true,
+  "windowsCaptureUsed": false,
+  "checks": [
+    "local account registration",
+    "live Roman Urdu brief extraction and reviewed dates",
+    "assistant brief generated durable trip",
+    "live itinerary cost question",
+    "owner trip saved and listed",
+    "sign out / sign in / identical saved snapshot reopened",
+    "saved reload without another generation",
+    "Q&A on reopened owner snapshot",
+    "light/dark input contrast captured",
+    "stored demo receipt and A4 print PDF",
+    "itinerary A4 print PDF",
+    "390px layout and images /planner",
+    "390px layout and images /accommodation",
+    "390px layout and images /transportation",
+    "390px layout and images /activities",
+    "390px layout and images /weather",
+    "390px layout and images /cost",
+    "390px layout and images /payments",
+    "390px layout and images /invoicing",
+    "390px layout and images /saved-trips",
+    "390px layout and images /login",
+    "mobile assistant captured"
+  ],
+  "provider": [],
+  "lightInput": {
+    "text": "rgb(22, 43, 37)",
+    "background": "rgb(246, 248, 245)",
+    "placeholder": "rgb(82, 100, 91)"
+  },
+  "darkInput": {
+    "text": "rgb(240, 244, 235)",
+    "background": "rgb(19, 34, 26)",
+    "placeholder": "rgb(180, 196, 184)"
+  }
+}

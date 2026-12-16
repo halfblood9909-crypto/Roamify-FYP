@@ -1,0 +1,36 @@
+{
+  "supplier_status_endpoint": 200,
+  "no_store": true,
+  "supplier_state": {
+    "hotel": {
+      "provider": "booking_demand",
+      "environment": "sandbox",
+      "enabled": false,
+      "credentials_present": false,
+      "missing_variables": [
+        "BOOKING_DEMAND_API_TOKEN",
+        "BOOKING_DEMAND_AFFILIATE_ID"
+      ],
+      "status": "disabled"
+    },
+    "transport": {
+      "status": "partner_access_required",
+      "adapter_implemented": false,
+      "requirements": [
+        "Approved supplier API documentation and sandbox access",
+        "Authentication method and credentials issued by provider",
+        "Both dated route legs with complete mandatory fees and group availability"
+      ]
+    },
+    "complete_live_costing_enabled": false,
+    "notice": "Configuration presence is not a successful supplier connection. Sandbox data is not a real quote."
+  },
+  "generation": {
+    "method": "gemini",
+    "status": "assisted",
+    "catalog_validated": true,
+    "message": "Gemini arranged approved sample activities. All prices and totals come from the server catalog.",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "weather_status": "available"
+}

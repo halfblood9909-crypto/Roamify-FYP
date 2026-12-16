@@ -1,0 +1,13 @@
+{
+  "isolated_real_firestore": true,
+  "production_synthetic_quotes": false,
+  "supplier_messages_sent": 0,
+  "payments_collected": 0,
+  "approval_required_idempotent_submit_and_duplicate_scope_gate": true,
+  "cross_owner_private": true,
+  "partial_not_complete_final_conditions_required_private_audit": true,
+  "confirmed_facts_preserved_and_cancellation_waits_for_suppliers": true,
+  "missing_terms_changed_quote_and_expired_approval_blocked": true,
+  "stale_confirmation_preserves_evidence_without_claiming_booking": true,
+  "server_admin_role_required": true
+}

@@ -1,0 +1,36 @@
+{
+  "separateTestAccount": true,
+  "verificationRequest": {
+    "attemptedAt": "2026-11-14T20:47:30.238591+00:00",
+    "accepted": true,
+    "httpStatus": 200,
+    "error": null
+  },
+  "verifiedInFirebase": true,
+  "resetRequest": {
+    "attemptedAt": "2026-11-15T13:06:14.839042+00:00",
+    "accepted": true,
+    "httpStatus": 200,
+    "error": null
+  },
+  "passwordChangedAfterResetRequest": true,
+  "verificationInboxReceiptUserConfirmed": true,
+  "resetInboxReceiptUserConfirmed": true,
+  "inboxReceiptUserConfirmed": true,
+  "oldTestPasswordRejected": true,
+  "cloudGoogleConfigActive": true,
+  "existingGoogleAccountsAndSavedTripsMatchBaseline": true,
+  "newPasswordLoginTested": true,
+  "savedTripsRejectUnsignedAccess": true,
+  "newPasswordSignInAfterReset": true,
+  "testAccountEnabled": true,
+  "testEmailVerified": true,
+  "googleAccountsEnabled": true,
+  "googleSavedTripsMatchBaseline": true,
+  "existingGoogleSavedTripCounts": [
+    2
+  ],
+  "testAccountSavedTrips": 0,
+  "savedTripsLiveRegressionPassed": true,
+  "geminiWeatherLiveRegressionPassed": true
+}

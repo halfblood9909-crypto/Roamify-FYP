@@ -1,0 +1,1172 @@
+{
+  "review": {
+    "id": "d58d73981396a8b18141a68017b56340",
+    "revision": 1,
+    "state": "awaiting_approval",
+    "review_hash": "43d7b5fd3064a0659c0f66886a220cabb4764b786467756262721aaf4e74daf4",
+    "policy_version": 1,
+    "request": {
+      "rooms": 2,
+      "visitor_category": "domestic",
+      "trip": {
+        "transport_id": null,
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-23",
+        "destination": "Hunza",
+        "budget": 1000,
+        "people": 3
+      },
+      "origin": "Islamabad",
+      "adults_only_confirmed": true
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": true,
+          "covers_meals": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "end_date": "2026-11-23",
+          "category": "stay",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "ee9081d636b844878d018ad2b3099154",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": null,
+          "room_type": "Test room",
+          "quote_fingerprint": "8a613f1a6622ecafd9b7a740de19432dc4438ae248f5a55c22fc38b9be3087fc",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": true,
+          "covers_activities": true,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": true,
+          "covers_meals": false,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "",
+          "rooms": null,
+          "end_date": "2026-11-23",
+          "category": "transport",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "0911eb0d73404342bb577e9eaf933cd7",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "room_type": "",
+          "quote_fingerprint": "f017a304deaeac55facc808b7f07571822fb55f88ae70fd05402f51f38822769",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": false,
+          "covers_activities": false,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "notices": [
+      "Approval covers only the exact group, dates, services, amount and supplier terms listed here.",
+      "Submitting a manual request does not reserve a room or seat. Supplier acceptance is still required.",
+      "Roamify does not collect payment in this flow. Supplier payment conditions remain applicable.",
+      "Changes to price, services or supplier terms require a new quote review and approval.",
+      "Opening hours, access and itinerary timing remain provisional unless explicitly confirmed by the supplier."
+    ],
+    "created_at": "2026-11-18T10:06:49.513321+00:00",
+    "approved_at": null,
+    "request_id": null,
+    "quote_valid": true,
+    "missing": [],
+    "can_approve": true,
+    "can_submit": false,
+    "payment_state": "not_collected"
+  },
+  "approved": {
+    "id": "d58d73981396a8b18141a68017b56340",
+    "revision": 2,
+    "state": "approved",
+    "review_hash": "43d7b5fd3064a0659c0f66886a220cabb4764b786467756262721aaf4e74daf4",
+    "policy_version": 1,
+    "request": {
+      "adults_only_confirmed": true,
+      "origin": "Islamabad",
+      "trip": {
+        "destination": "Hunza",
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "transport_id": null,
+        "end_date": "2026-11-23",
+        "budget": 1000,
+        "people": 3
+      },
+      "visitor_category": "domestic",
+      "rooms": 2
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "covers_meals": true,
+          "booking_terms_confirmed": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "end_date": "2026-11-23",
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "revision": 1,
+          "category": "stay",
+          "source_url": "https://example.test/quote",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "return_pricing": null,
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "exclusions": "",
+          "quote_fingerprint": "8a613f1a6622ecafd9b7a740de19432dc4438ae248f5a55c22fc38b9be3087fc",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "room_type": "Test room",
+          "start_date": "2026-11-21",
+          "quote_id": "ee9081d636b844878d018ad2b3099154",
+          "covers_activities": true,
+          "covers_local_transfers": true,
+          "currency": "PKR",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "covers_meals": false,
+          "booking_terms_confirmed": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "end_date": "2026-11-23",
+          "inclusions": "",
+          "rooms": null,
+          "revision": 1,
+          "category": "transport",
+          "source_url": "https://example.test/quote",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "exclusions": "",
+          "quote_fingerprint": "f017a304deaeac55facc808b7f07571822fb55f88ae70fd05402f51f38822769",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "room_type": "",
+          "start_date": "2026-11-21",
+          "quote_id": "0911eb0d73404342bb577e9eaf933cd7",
+          "covers_activities": false,
+          "covers_local_transfers": false,
+          "currency": "PKR",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "notices": [
+      "Approval covers only the exact group, dates, services, amount and supplier terms listed here.",
+      "Submitting a manual request does not reserve a room or seat. Supplier acceptance is still required.",
+      "Roamify does not collect payment in this flow. Supplier payment conditions remain applicable.",
+      "Changes to price, services or supplier terms require a new quote review and approval.",
+      "Opening hours, access and itinerary timing remain provisional unless explicitly confirmed by the supplier."
+    ],
+    "created_at": "2026-11-18T10:06:49.513321+00:00",
+    "approved_at": "2026-11-18T10:06:52.827436+00:00",
+    "request_id": null,
+    "quote_valid": true,
+    "missing": [],
+    "can_approve": false,
+    "can_submit": true,
+    "payment_state": "not_collected"
+  },
+  "submitted": {
+    "id": "90065166f833ae39f3dc54c70c5c7b18",
+    "state": "submitted",
+    "status_label": "Request received \u2014 supplier confirmation pending",
+    "revision": 1,
+    "trip": {
+      "destination": "Hunza",
+      "stay_id": null,
+      "start_date": "2026-11-21",
+      "transport_id": null,
+      "end_date": "2026-11-23",
+      "budget": 1000,
+      "people": 3
+    },
+    "tier": "economy",
+    "approved_total_minor": 38000,
+    "currency": "PKR",
+    "created_at": "2026-11-18T10:06:58.558695+00:00",
+    "updated_at": "2026-11-18T10:06:58.558695+00:00",
+    "payment_state": "not_collected",
+    "all_supplier_confirmations_recorded": false,
+    "quote_valid": true,
+    "missing": [],
+    "request": {
+      "adults_only_confirmed": true,
+      "origin": "Islamabad",
+      "trip": {
+        "destination": "Hunza",
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "transport_id": null,
+        "end_date": "2026-11-23",
+        "budget": 1000,
+        "people": 3
+      },
+      "visitor_category": "domestic",
+      "rooms": 2
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "covers_meals": true,
+          "booking_terms_confirmed": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "end_date": "2026-11-23",
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "revision": 1,
+          "category": "stay",
+          "source_url": "https://example.test/quote",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "return_pricing": null,
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "exclusions": "",
+          "quote_fingerprint": "8a613f1a6622ecafd9b7a740de19432dc4438ae248f5a55c22fc38b9be3087fc",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "room_type": "Test room",
+          "start_date": "2026-11-21",
+          "quote_id": "ee9081d636b844878d018ad2b3099154",
+          "covers_activities": true,
+          "covers_local_transfers": true,
+          "currency": "PKR",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "covers_meals": false,
+          "booking_terms_confirmed": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "end_date": "2026-11-23",
+          "inclusions": "",
+          "rooms": null,
+          "revision": 1,
+          "category": "transport",
+          "source_url": "https://example.test/quote",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "exclusions": "",
+          "quote_fingerprint": "f017a304deaeac55facc808b7f07571822fb55f88ae70fd05402f51f38822769",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "room_type": "",
+          "start_date": "2026-11-21",
+          "quote_id": "0911eb0d73404342bb577e9eaf933cd7",
+          "covers_activities": false,
+          "covers_local_transfers": false,
+          "currency": "PKR",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "review_id": "d58d73981396a8b18141a68017b56340",
+    "review_hash": "43d7b5fd3064a0659c0f66886a220cabb4764b786467756262721aaf4e74daf4",
+    "components": [
+      {
+        "component_id": "ee9081d636b844878d018ad2b3099154",
+        "category": "stay",
+        "supplier_reference": null,
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "pending",
+        "observed_at": null
+      },
+      {
+        "component_id": "0911eb0d73404342bb577e9eaf933cd7",
+        "category": "transport",
+        "supplier_reference": null,
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "pending",
+        "observed_at": null
+      }
+    ],
+    "approved_at": "2026-11-18T10:06:52.827436+00:00",
+    "cancel_requested_at": null
+  },
+  "partial": {
+    "id": "90065166f833ae39f3dc54c70c5c7b18",
+    "state": "partially_confirmed",
+    "status_label": "Some supplier confirmations recorded \u2014 trip incomplete",
+    "revision": 3,
+    "trip": {
+      "destination": "Hunza",
+      "stay_id": null,
+      "start_date": "2026-11-21",
+      "transport_id": null,
+      "end_date": "2026-11-23",
+      "budget": 1000,
+      "people": 3
+    },
+    "tier": "economy",
+    "approved_total_minor": 38000,
+    "currency": "PKR",
+    "created_at": "2026-11-18T10:06:58.558695+00:00",
+    "updated_at": "2026-11-18T10:07:27.884633+00:00",
+    "payment_state": "not_collected",
+    "all_supplier_confirmations_recorded": false,
+    "quote_valid": true,
+    "missing": [],
+    "request": {
+      "adults_only_confirmed": true,
+      "origin": "Islamabad",
+      "trip": {
+        "destination": "Hunza",
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "transport_id": null,
+        "end_date": "2026-11-23",
+        "budget": 1000,
+        "people": 3
+      },
+      "visitor_category": "domestic",
+      "rooms": 2
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": true,
+          "covers_meals": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "end_date": "2026-11-23",
+          "category": "stay",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "ee9081d636b844878d018ad2b3099154",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": null,
+          "room_type": "Test room",
+          "quote_fingerprint": "8a613f1a6622ecafd9b7a740de19432dc4438ae248f5a55c22fc38b9be3087fc",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": true,
+          "covers_activities": true,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": true,
+          "covers_meals": false,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "",
+          "rooms": null,
+          "end_date": "2026-11-23",
+          "category": "transport",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "0911eb0d73404342bb577e9eaf933cd7",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "room_type": "",
+          "quote_fingerprint": "f017a304deaeac55facc808b7f07571822fb55f88ae70fd05402f51f38822769",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": false,
+          "covers_activities": false,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "review_id": "d58d73981396a8b18141a68017b56340",
+    "review_hash": "43d7b5fd3064a0659c0f66886a220cabb4764b786467756262721aaf4e74daf4",
+    "components": [
+      {
+        "component_id": "ee9081d636b844878d018ad2b3099154",
+        "category": "stay",
+        "supplier_reference": "SYNTHETIC-QA-RESERVATION",
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "confirmed",
+        "observed_at": "2026-11-18T10:07:26.657234+00:00"
+      },
+      {
+        "component_id": "0911eb0d73404342bb577e9eaf933cd7",
+        "category": "transport",
+        "supplier_reference": null,
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "pending",
+        "observed_at": null
+      }
+    ],
+    "approved_at": "2026-11-18T10:06:52.827436+00:00",
+    "cancel_requested_at": null
+  },
+  "confirmed": {
+    "id": "90065166f833ae39f3dc54c70c5c7b18",
+    "state": "supplier_confirmed",
+    "status_label": "All supplier confirmations recorded (manual)",
+    "revision": 4,
+    "trip": {
+      "destination": "Hunza",
+      "stay_id": null,
+      "start_date": "2026-11-21",
+      "transport_id": null,
+      "end_date": "2026-11-23",
+      "budget": 1000,
+      "people": 3
+    },
+    "tier": "economy",
+    "approved_total_minor": 38000,
+    "currency": "PKR",
+    "created_at": "2026-11-18T10:06:58.558695+00:00",
+    "updated_at": "2026-11-18T10:07:29.413386+00:00",
+    "payment_state": "not_collected",
+    "all_supplier_confirmations_recorded": true,
+    "quote_valid": true,
+    "missing": [],
+    "request": {
+      "adults_only_confirmed": true,
+      "origin": "Islamabad",
+      "trip": {
+        "destination": "Hunza",
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "transport_id": null,
+        "end_date": "2026-11-23",
+        "budget": 1000,
+        "people": 3
+      },
+      "visitor_category": "domestic",
+      "rooms": 2
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "covers_meals": true,
+          "booking_terms_confirmed": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "end_date": "2026-11-23",
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "revision": 1,
+          "category": "stay",
+          "source_url": "https://example.test/quote",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "return_pricing": null,
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "exclusions": "",
+          "quote_fingerprint": "8a613f1a6622ecafd9b7a740de19432dc4438ae248f5a55c22fc38b9be3087fc",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "room_type": "Test room",
+          "start_date": "2026-11-21",
+          "quote_id": "ee9081d636b844878d018ad2b3099154",
+          "covers_activities": true,
+          "covers_local_transfers": true,
+          "currency": "PKR",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "covers_meals": false,
+          "booking_terms_confirmed": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "end_date": "2026-11-23",
+          "inclusions": "",
+          "rooms": null,
+          "revision": 1,
+          "category": "transport",
+          "source_url": "https://example.test/quote",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "exclusions": "",
+          "quote_fingerprint": "f017a304deaeac55facc808b7f07571822fb55f88ae70fd05402f51f38822769",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "room_type": "",
+          "start_date": "2026-11-21",
+          "quote_id": "0911eb0d73404342bb577e9eaf933cd7",
+          "covers_activities": false,
+          "covers_local_transfers": false,
+          "currency": "PKR",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "review_id": "d58d73981396a8b18141a68017b56340",
+    "review_hash": "43d7b5fd3064a0659c0f66886a220cabb4764b786467756262721aaf4e74daf4",
+    "components": [
+      {
+        "component_id": "ee9081d636b844878d018ad2b3099154",
+        "category": "stay",
+        "supplier_reference": "SYNTHETIC-QA-RESERVATION",
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "confirmed",
+        "observed_at": "2026-11-18T10:07:26.657234+00:00"
+      },
+      {
+        "component_id": "0911eb0d73404342bb577e9eaf933cd7",
+        "category": "transport",
+        "supplier_reference": "SYNTHETIC-QA-RESERVATION",
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "confirmed",
+        "observed_at": "2026-11-18T10:07:28.200114+00:00"
+      }
+    ],
+    "approved_at": "2026-11-18T10:06:52.827436+00:00",
+    "cancel_requested_at": null
+  },
+  "events": {
+    "items": [
+      {
+        "revision": 4,
+        "at": "2026-11-18T10:07:29.414385+00:00",
+        "kind": "supplier_confirmed",
+        "public_note": "SYNTHETIC QA supplier status recorded.",
+        "component_id": "0911eb0d73404342bb577e9eaf933cd7"
+      },
+      {
+        "revision": 3,
+        "at": "2026-11-18T10:07:27.886632+00:00",
+        "kind": "supplier_confirmed",
+        "public_note": "SYNTHETIC QA supplier status recorded.",
+        "component_id": "ee9081d636b844878d018ad2b3099154"
+      },
+      {
+        "revision": 2,
+        "at": "2026-11-18T10:07:26.143844+00:00",
+        "kind": "supplier_contacted",
+        "public_note": "SYNTHETIC QA supplier status recorded.",
+        "component_id": "ee9081d636b844878d018ad2b3099154"
+      },
+      {
+        "revision": 1,
+        "at": "2026-11-18T10:06:58.562138+00:00",
+        "kind": "request_received",
+        "public_note": "Manual request received. No supplier reservation or payment is confirmed.",
+        "component_id": null
+      }
+    ],
+    "older_events_available": false
+  },
+  "cancelled": {
+    "id": "90065166f833ae39f3dc54c70c5c7b18",
+    "state": "cancelled",
+    "status_label": "Request cancelled",
+    "revision": 7,
+    "trip": {
+      "destination": "Hunza",
+      "stay_id": null,
+      "start_date": "2026-11-21",
+      "transport_id": null,
+      "end_date": "2026-11-23",
+      "budget": 1000,
+      "people": 3
+    },
+    "tier": "economy",
+    "approved_total_minor": 38000,
+    "currency": "PKR",
+    "created_at": "2026-11-18T10:06:58.558695+00:00",
+    "updated_at": "2026-11-18T10:07:37.175761+00:00",
+    "payment_state": "not_collected",
+    "all_supplier_confirmations_recorded": false,
+    "quote_valid": false,
+    "missing": [
+      "A quote expired, changed or was revoked. Compare current quotes and approve a fresh review."
+    ],
+    "request": {
+      "adults_only_confirmed": true,
+      "origin": "Islamabad",
+      "trip": {
+        "destination": "Hunza",
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "transport_id": null,
+        "end_date": "2026-11-23",
+        "budget": 1000,
+        "people": 3
+      },
+      "visitor_category": "domestic",
+      "rooms": 2
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": true,
+          "covers_meals": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "end_date": "2026-11-23",
+          "category": "stay",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "ee9081d636b844878d018ad2b3099154",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": null,
+          "room_type": "Test room",
+          "quote_fingerprint": "8a613f1a6622ecafd9b7a740de19432dc4438ae248f5a55c22fc38b9be3087fc",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": true,
+          "covers_activities": true,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": true,
+          "covers_meals": false,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "",
+          "rooms": null,
+          "end_date": "2026-11-23",
+          "category": "transport",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "0911eb0d73404342bb577e9eaf933cd7",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "room_type": "",
+          "quote_fingerprint": "f017a304deaeac55facc808b7f07571822fb55f88ae70fd05402f51f38822769",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": false,
+          "covers_activities": false,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "review_id": "d58d73981396a8b18141a68017b56340",
+    "review_hash": "43d7b5fd3064a0659c0f66886a220cabb4764b786467756262721aaf4e74daf4",
+    "components": [
+      {
+        "component_id": "ee9081d636b844878d018ad2b3099154",
+        "category": "stay",
+        "supplier_reference": "SYNTHETIC-QA-RESERVATION",
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "cancelled",
+        "observed_at": "2026-11-18T10:07:34.522672+00:00"
+      },
+      {
+        "component_id": "0911eb0d73404342bb577e9eaf933cd7",
+        "category": "transport",
+        "supplier_reference": "SYNTHETIC-QA-RESERVATION",
+        "supplier": "SYNTHETIC TEST ONLY",
+        "status": "cancelled",
+        "observed_at": "2026-11-18T10:07:36.122381+00:00"
+      }
+    ],
+    "approved_at": "2026-11-18T10:06:52.827436+00:00",
+    "cancel_requested_at": "2026-11-18T10:07:33.744105+00:00"
+  },
+  "missing_terms": {
+    "id": "10326ba61cad71779e4f02e188f5c0aa",
+    "revision": 1,
+    "state": "needs_information",
+    "review_hash": "36a8442b65baeafca32573addb7dacdce7f8ef2837529d70f8d239064b23942e",
+    "policy_version": 1,
+    "request": {
+      "rooms": 2,
+      "visitor_category": "domestic",
+      "trip": {
+        "transport_id": null,
+        "stay_id": null,
+        "start_date": "2026-11-21",
+        "end_date": "2026-11-23",
+        "destination": "Hunza",
+        "budget": 1000,
+        "people": 3
+      },
+      "origin": "Islamabad",
+      "adults_only_confirmed": true
+    },
+    "plan": {
+      "total_minor": 38000,
+      "missing": [],
+      "tier": "economy",
+      "status": "available",
+      "remaining_minor": 62000,
+      "within_budget": true,
+      "components": [
+        {
+          "listing_id": "hunza-reviewed-eagles-standard",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": false,
+          "covers_meals": true,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "SYNTHETIC package explicitly includes all meals, transfers and activities for every adult and trip date.",
+          "rooms": 2,
+          "end_date": "2026-11-23",
+          "category": "stay",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "c29978d822574b899069c8bcf541709c",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": null,
+          "room_type": "Test room",
+          "quote_fingerprint": "9efcf923ba55a17f590ff460fa2c95ae707c06a7b880817d3b5aea6caa09a3f5",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": true,
+          "covers_activities": true,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 10500,
+          "origin": "",
+          "people": 3
+        },
+        {
+          "listing_id": "hunza-reviewed-jinwheels-economy",
+          "supplier_terms": "SYNTHETIC exact approved group, services and dates.",
+          "booking_terms_confirmed": false,
+          "covers_meals": false,
+          "payment_terms": "SYNTHETIC no advance payment required for QA only.",
+          "revision": 1,
+          "inclusions": "",
+          "rooms": null,
+          "end_date": "2026-11-23",
+          "category": "transport",
+          "supplier": "SYNTHETIC TEST ONLY",
+          "quote_id": "903566e7051c41c6b3b2d1b092d461f2",
+          "pricing": {
+            "total_minor": 10500,
+            "mandatory_charges_complete": true,
+            "charges_statement": "SYNTHETIC TEST ONLY; compulsory charges confirmed.",
+            "mandatory_charges": [
+              {
+                "name": "Included tax",
+                "amount_minor": 1000,
+                "treatment": "included"
+              },
+              {
+                "name": "Additional fee",
+                "amount_minor": 500,
+                "treatment": "additional"
+              }
+            ],
+            "display_amount_minor": 10000
+          },
+          "return_pricing": {
+            "total_minor": 17000,
+            "mandatory_charges_complete": true,
+            "charges_statement": "Independent synthetic return fare; no additional charges.",
+            "mandatory_charges": [],
+            "display_amount_minor": 17000
+          },
+          "room_type": "",
+          "quote_fingerprint": "28f6a1e3ad5c32b3ecc164a374dadd2fcd26272dd02fd831053b60708699e53e",
+          "supplier_valid_until": "2026-11-18T11:06:38.798409+00:00",
+          "cancellation_terms": "SYNTHETIC free cancellation before departure for QA.",
+          "exclusions": "",
+          "start_date": "2026-11-21",
+          "effective_until": "2026-11-18T11:06:38.798409+00:00",
+          "currency": "PKR",
+          "covers_local_transfers": false,
+          "covers_activities": false,
+          "source_url": "https://example.test/quote",
+          "amount_minor": 27500,
+          "origin": "Islamabad",
+          "people": 3
+        }
+      ],
+      "effective_until": "2026-11-18T11:06:38.798409+00:00"
+    },
+    "notices": [
+      "Approval covers only the exact group, dates, services, amount and supplier terms listed here.",
+      "Submitting a manual request does not reserve a room or seat. Supplier acceptance is still required.",
+      "Roamify does not collect payment in this flow. Supplier payment conditions remain applicable.",
+      "Changes to price, services or supplier terms require a new quote review and approval.",
+      "Opening hours, access and itinerary timing remain provisional unless explicitly confirmed by the supplier."
+    ],
+    "created_at": "2026-11-18T10:07:43.512641+00:00",
+    "approved_at": null,
+    "request_id": null,
+    "quote_valid": true,
+    "missing": [
+      "SYNTHETIC TEST ONLY: exact booking, payment and cancellation terms need supplier confirmation.",
+      "SYNTHETIC TEST ONLY: exact booking, payment and cancellation terms need supplier confirmation."
+    ],
+    "can_approve": false,
+    "can_submit": false,
+    "payment_state": "not_collected"
+  }
+}
