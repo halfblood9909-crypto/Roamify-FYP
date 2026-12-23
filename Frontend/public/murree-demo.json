@@ -1,0 +1,388 @@
+{
+  "label": "Fictional PKR rates only. Forecasts are fetched separately from Open-Meteo. No supplier offers or reservations.",
+  "destination": "Murree",
+  "origin": "Islamabad",
+  "nights": 3,
+  "defaultPeople": 2,
+  "defaultBudget": 120000,
+  "roomCapacity": 2,
+  "tiers": [
+    {
+      "name": "Economy",
+      "hotel": "Queenstown Murree · Standard",
+      "photo": "queenstown-standard",
+      "nightly": 4500,
+      "transport": "Murree · Return shared coach",
+      "capacity": 1,
+      "returnRate": 1400,
+      "localPerGroup": 2500,
+      "mealsPerPersonDay": 950
+    },
+    {
+      "name": "Standard",
+      "hotel": "Shangrila Murree · Deluxe",
+      "photo": "shangrila-deluxe",
+      "nightly": 9000,
+      "transport": "RentKA · Private hatchback",
+      "capacity": 3,
+      "returnRate": 8500,
+      "localPerGroup": 4500,
+      "mealsPerPersonDay": 1650
+    },
+    {
+      "name": "Premium",
+      "hotel": "Pearl-Continental Hotel Bhurban",
+      "photo": "pc-bhurban",
+      "nightly": 20000,
+      "transport": "Rent a Car Islamabad · Chauffeured sedan",
+      "capacity": 3,
+      "returnRate": 14500,
+      "localPerGroup": 7500,
+      "mealsPerPersonDay": 3000
+    }
+  ],
+  "days": [
+    {
+      "route": "Islamabad to Murree",
+      "indoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Murree welcome dinner",
+          1800
+        ]
+      ],
+      "outdoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Murree welcome dinner",
+          1800
+        ]
+      ]
+    },
+    {
+      "route": "Murree town",
+      "indoor": [
+        [
+          "Murree Archives gallery visit",
+          400
+        ],
+        [
+          "Guided Murree hill station history session",
+          1400
+        ],
+        [
+          "Private Murree Archives gallery visit",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Murree hill station history session",
+          400
+        ],
+        [
+          "Guided Murree Archives gallery visit",
+          1400
+        ],
+        [
+          "Private Murree hill station history session",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Mall Road heritage walk",
+          400
+        ],
+        [
+          "Guided Kashmir Point photo walk",
+          1400
+        ],
+        [
+          "Private Mall Road heritage walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Kashmir Point photo walk",
+          400
+        ],
+        [
+          "Guided Mall Road heritage walk",
+          1400
+        ],
+        [
+          "Private Kashmir Point photo walk",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Murree hills",
+      "indoor": [
+        [
+          "Murree bakery tasting",
+          400
+        ],
+        [
+          "Guided Hill station tea workshop",
+          1400
+        ],
+        [
+          "Private Murree bakery tasting",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Hill station tea workshop",
+          400
+        ],
+        [
+          "Guided Murree bakery tasting",
+          1400
+        ],
+        [
+          "Private Hill station tea workshop",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Patriata forest walk",
+          400
+        ],
+        [
+          "Guided Bhurban pine trail photography",
+          1400
+        ],
+        [
+          "Private Patriata forest walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Bhurban pine trail photography",
+          400
+        ],
+        [
+          "Guided Patriata forest walk",
+          1400
+        ],
+        [
+          "Private Bhurban pine trail photography",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Murree to Islamabad",
+      "indoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ],
+      "outdoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ]
+    }
+  ],
+  "shortArrival": {
+    "route": "Islamabad to Murree · After arrival if time permits",
+    "indoor": [
+      [
+        "Murree pastry tasting",
+        200
+      ],
+      [
+        "Guided Pine craft demonstration",
+        800
+      ],
+      [
+        "Private Murree pastry tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Pine craft demonstration",
+        200
+      ],
+      [
+        "Guided Murree pastry tasting",
+        800
+      ],
+      [
+        "Private Pine craft demonstration",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Murree neighbourhood stroll near the hotel",
+        200
+      ],
+      [
+        "Guided Murree sunset photo walk near the hotel",
+        800
+      ],
+      [
+        "Private Murree neighbourhood stroll near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Murree sunset photo walk near the hotel",
+        200
+      ],
+      [
+        "Guided Murree neighbourhood stroll near the hotel",
+        800
+      ],
+      [
+        "Private Murree sunset photo walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "shortDeparture": {
+    "route": "Murree to Islamabad · Before departure if time permits",
+    "indoor": [
+      [
+        "Murree breakfast tasting",
+        200
+      ],
+      [
+        "Guided Murree pastry and tea pairing",
+        800
+      ],
+      [
+        "Private Murree breakfast tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Murree pastry and tea pairing",
+        200
+      ],
+      [
+        "Guided Murree breakfast tasting",
+        800
+      ],
+      [
+        "Private Murree pastry and tea pairing",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Murree sunrise photo stop near the hotel",
+        200
+      ],
+      [
+        "Guided Murree morning walk near the hotel",
+        800
+      ],
+      [
+        "Private Murree sunrise photo stop near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Murree morning walk near the hotel",
+        200
+      ],
+      [
+        "Guided Murree sunrise photo stop near the hotel",
+        800
+      ],
+      [
+        "Private Murree morning walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "schedules": {
+    "1": [
+      "shortArrival",
+      "shortDeparture"
+    ],
+    "2": [
+      0,
+      1,
+      "shortDeparture"
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "examples": [
+    {
+      "name": "Solo",
+      "people": 1,
+      "budget": 55000
+    },
+    {
+      "name": "Couple",
+      "people": 2,
+      "budget": 120000
+    },
+    {
+      "name": "Family",
+      "people": 4,
+      "budget": 240000
+    },
+    {
+      "name": "Group",
+      "people": 7,
+      "budget": 550000
+    }
+  ],
+  "views": [
+    "patriata",
+    "kashmir-point",
+    "mall-road"
+  ]
+}

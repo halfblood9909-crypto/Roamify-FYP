@@ -2,6 +2,7 @@
 from contextlib import asynccontextmanager
 from uuid import uuid4
 import logging
+import os
 from fastapi import FastAPI, Request, Query
 from typing import Annotated
 from fastapi.exceptions import RequestValidationError, ResponseValidationError
@@ -63,6 +64,9 @@ from Backend.api.real_plans import router as real_plans_router
 app.include_router(real_plans_router)
 from Backend.api.agent_plan import router as agent_plan_router
 app.include_router(agent_plan_router)
+if os.getenv('ROAMIFY_LOCAL_PRESENTATION') == '1':
+    from Backend.api.hunza_demo import router as demo_router
+    app.include_router(demo_router)
 from Backend.api.manual_bookings import router as manual_booking_router
 app.include_router(manual_booking_router)
 

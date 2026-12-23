@@ -1,0 +1,383 @@
+{
+  "label": "Fictional PKR rates only. Forecasts are fetched separately from Open-Meteo. No supplier offers or reservations.",
+  "destination": "Hunza",
+  "origin": "Islamabad",
+  "nights": 3,
+  "defaultPeople": 2,
+  "defaultBudget": 120000,
+  "roomCapacity": 2,
+  "tiers": [
+    {
+      "name": "Economy",
+      "hotel": "Eagle’s Nest · Garden Block",
+      "photo": "eagles-standard",
+      "nightly": 6000,
+      "transport": "NATCO · Return coach",
+      "capacity": 1,
+      "returnRate": 10000,
+      "localPerGroup": 8000,
+      "mealsPerPersonDay": 1250
+    },
+    {
+      "name": "Standard",
+      "hotel": "Horizon Hunza Resort · Twin",
+      "photo": "horizon-twin",
+      "nightly": 12000,
+      "transport": "JinWheels · Private hatchback",
+      "capacity": 3,
+      "returnRate": 42000,
+      "localPerGroup": 10000,
+      "mealsPerPersonDay": 2000
+    },
+    {
+      "name": "Premium",
+      "hotel": "Hunza Serena Hotel",
+      "photo": "serena",
+      "nightly": 25000,
+      "transport": "JinWheels · Chauffeured sedan",
+      "capacity": 3,
+      "returnRate": 70000,
+      "localPerGroup": 16000,
+      "mealsPerPersonDay": 3500
+    }
+  ],
+  "days": [
+    {
+      "route": "Islamabad to Hunza",
+      "indoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Hotel tea and trip briefing",
+          500
+        ],
+        [
+          "Private welcome dinner with Hunza dishes",
+          1800
+        ]
+      ],
+      "outdoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Hotel tea and trip briefing",
+          500
+        ],
+        [
+          "Private welcome dinner with Hunza dishes",
+          1800
+        ]
+      ]
+    },
+    {
+      "route": "Karimabad & Altit",
+      "indoor": [
+        [
+          "Baltit Fort · Interior exhibits",
+          900
+        ],
+        [
+          "Altit Fort · Guided interior tour",
+          1800
+        ],
+        [
+          "Baltit Fort · Private heritage tour",
+          3000
+        ]
+      ],
+      "outdoor": [
+        [
+          "Karimabad bazaar heritage walk",
+          300
+        ],
+        [
+          "Altit Fort gardens and village walk",
+          1500
+        ],
+        [
+          "Duikar viewpoint and guided village photography",
+          3200
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Karimabad local textile demonstration",
+          650
+        ],
+        [
+          "Baltit Fort guided interior tour",
+          1600
+        ],
+        [
+          "Private Hunza embroidery workshop",
+          2600
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Altit village heritage walk",
+          400
+        ],
+        [
+          "Duikar viewpoint photo walk",
+          1300
+        ],
+        [
+          "Altit gardens and private heritage walk",
+          2900
+        ]
+      ]
+    },
+    {
+      "route": "Hunza Valley",
+      "indoor": [
+        [
+          "Hunza walnut cake and tea tasting",
+          700
+        ],
+        [
+          "Traditional chapshuro cooking class",
+          1800
+        ],
+        [
+          "Private Hunza cooking and apricot tasting workshop",
+          4000
+        ]
+      ],
+      "outdoor": [
+        [
+          "Attabad Lake shore walk",
+          400
+        ],
+        [
+          "Attabad Lake guided photo walk",
+          1400
+        ],
+        [
+          "Passu Cones and Attabad Lake private excursion",
+          4500
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Hunza apricot tasting",
+          600
+        ],
+        [
+          "Hunza handicrafts workshop",
+          1400
+        ],
+        [
+          "Private walnut cake baking class",
+          3500
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Gulmit village walk",
+          500
+        ],
+        [
+          "Passu Cones photo stop and guided walk",
+          1800
+        ],
+        [
+          "Private Attabad lakeside photography session",
+          3900
+        ]
+      ]
+    },
+    {
+      "route": "Hunza to Islamabad",
+      "indoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ],
+      "outdoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ]
+    }
+  ],
+  "shortArrival": {
+    "route": "Islamabad to Hunza · After arrival if time permits",
+    "indoor": [
+      [
+        "Hunza walnut cake tasting",
+        400
+      ],
+      [
+        "Apricot tea and local pastries",
+        800
+      ],
+      [
+        "Private Hunza tasting menu",
+        2200
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Local apricot tasting",
+        300
+      ],
+      [
+        "Hunza walnut cake and tea",
+        700
+      ],
+      [
+        "Private chapshuro tasting",
+        1900
+      ]
+    ],
+    "outdoor": [
+      [
+        "Short valley-view walk near the hotel",
+        0
+      ],
+      [
+        "Guided local photo walk",
+        900
+      ],
+      [
+        "Private valley portrait session near the hotel",
+        2500
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Garden stroll after check-in",
+        0
+      ],
+      [
+        "Guided garden walk",
+        650
+      ],
+      [
+        "Private sunset photography near the hotel",
+        2300
+      ]
+    ]
+  },
+  "shortDeparture": {
+    "route": "Hunza to Islamabad · Before departure if time permits",
+    "indoor": [
+      [
+        "Local bread tasting",
+        250
+      ],
+      [
+        "Traditional Hunza breakfast tasting",
+        700
+      ],
+      [
+        "Private local breakfast workshop",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Hunza dried fruit tasting",
+        200
+      ],
+      [
+        "Apricot jam tasting",
+        500
+      ],
+      [
+        "Private Hunza tea tasting",
+        1500
+      ]
+    ],
+    "outdoor": [
+      [
+        "Valley sunrise near the hotel",
+        0
+      ],
+      [
+        "Guided sunrise walk near the hotel",
+        800
+      ],
+      [
+        "Private sunrise photography near the hotel",
+        2100
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Mountain photo stop at checkout",
+        0
+      ],
+      [
+        "Short garden photo walk",
+        600
+      ],
+      [
+        "Private guided morning walk",
+        1800
+      ]
+    ]
+  },
+  "schedules": {
+    "1": [
+      "shortArrival",
+      "shortDeparture"
+    ],
+    "2": [
+      0,
+      1,
+      "shortDeparture"
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "examples": [
+    {
+      "name": "Solo",
+      "people": 1,
+      "budget": 55000
+    },
+    {
+      "name": "Couple",
+      "people": 2,
+      "budget": 120000
+    },
+    {
+      "name": "Family",
+      "people": 4,
+      "budget": 240000
+    },
+    {
+      "name": "Group",
+      "people": 7,
+      "budget": 550000
+    }
+  ]
+}

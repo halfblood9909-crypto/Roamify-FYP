@@ -1,0 +1,388 @@
+{
+  "label": "Fictional PKR rates only. Forecasts are fetched separately from Open-Meteo. No supplier offers or reservations.",
+  "destination": "Lahore",
+  "origin": "Islamabad",
+  "nights": 3,
+  "defaultPeople": 2,
+  "defaultBudget": 120000,
+  "roomCapacity": 2,
+  "tiers": [
+    {
+      "name": "Economy",
+      "hotel": "Hotel One The Mall Lahore",
+      "photo": "hotel-one-mall",
+      "nightly": 6500,
+      "transport": "Faisal Movers · Return coach",
+      "capacity": 1,
+      "returnRate": 4800,
+      "localPerGroup": 4000,
+      "mealsPerPersonDay": 1200
+    },
+    {
+      "name": "Standard",
+      "hotel": "The Nishat Johar Town · Deluxe Twin",
+      "photo": "nishat-twin",
+      "nightly": 14500,
+      "transport": "RentKA · Private hatchback",
+      "capacity": 3,
+      "returnRate": 23500,
+      "localPerGroup": 7000,
+      "mealsPerPersonDay": 2200
+    },
+    {
+      "name": "Premium",
+      "hotel": "Pearl-Continental Hotel Lahore",
+      "photo": "pc",
+      "nightly": 26500,
+      "transport": "Rent a Car Islamabad · Chauffeured sedan",
+      "capacity": 3,
+      "returnRate": 39000,
+      "localPerGroup": 11000,
+      "mealsPerPersonDay": 3800
+    }
+  ],
+  "days": [
+    {
+      "route": "Islamabad to Lahore",
+      "indoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Lahore welcome dinner",
+          1800
+        ]
+      ],
+      "outdoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Lahore welcome dinner",
+          1800
+        ]
+      ]
+    },
+    {
+      "route": "Walled City of Lahore",
+      "indoor": [
+        [
+          "Shahi Hammam interior visit",
+          400
+        ],
+        [
+          "Guided Lahori miniature painting workshop",
+          1400
+        ],
+        [
+          "Private Shahi Hammam interior visit",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Lahori miniature painting workshop",
+          400
+        ],
+        [
+          "Guided Shahi Hammam interior visit",
+          1400
+        ],
+        [
+          "Private Lahori miniature painting workshop",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Lahore Fort heritage walk",
+          400
+        ],
+        [
+          "Guided Badshahi Mosque courtyard visit",
+          1400
+        ],
+        [
+          "Private Lahore Fort heritage walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Badshahi Mosque courtyard visit",
+          400
+        ],
+        [
+          "Guided Lahore Fort heritage walk",
+          1400
+        ],
+        [
+          "Private Badshahi Mosque courtyard visit",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Lahore gardens and culture",
+      "indoor": [
+        [
+          "Lahore Museum visit",
+          400
+        ],
+        [
+          "Guided Lahori cooking class",
+          1400
+        ],
+        [
+          "Private Lahore Museum visit",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Lahori cooking class",
+          400
+        ],
+        [
+          "Guided Lahore Museum visit",
+          1400
+        ],
+        [
+          "Private Lahori cooking class",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Shalimar Gardens photo walk",
+          400
+        ],
+        [
+          "Guided Wazir Khan Mosque heritage walk",
+          1400
+        ],
+        [
+          "Private Shalimar Gardens photo walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Wazir Khan Mosque heritage walk",
+          400
+        ],
+        [
+          "Guided Shalimar Gardens photo walk",
+          1400
+        ],
+        [
+          "Private Wazir Khan Mosque heritage walk",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Lahore to Islamabad",
+      "indoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ],
+      "outdoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ]
+    }
+  ],
+  "shortArrival": {
+    "route": "Islamabad to Lahore · After arrival if time permits",
+    "indoor": [
+      [
+        "Lahori kulcha tasting",
+        200
+      ],
+      [
+        "Guided Lahori block printing demonstration",
+        800
+      ],
+      [
+        "Private Lahori kulcha tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Lahori block printing demonstration",
+        200
+      ],
+      [
+        "Guided Lahori kulcha tasting",
+        800
+      ],
+      [
+        "Private Lahori block printing demonstration",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Lahore neighbourhood stroll near the hotel",
+        200
+      ],
+      [
+        "Guided Lahore sunset photo walk near the hotel",
+        800
+      ],
+      [
+        "Private Lahore neighbourhood stroll near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Lahore sunset photo walk near the hotel",
+        200
+      ],
+      [
+        "Guided Lahore neighbourhood stroll near the hotel",
+        800
+      ],
+      [
+        "Private Lahore sunset photo walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "shortDeparture": {
+    "route": "Lahore to Islamabad · Before departure if time permits",
+    "indoor": [
+      [
+        "Lahore breakfast tasting",
+        200
+      ],
+      [
+        "Guided Lahori kulcha and tea pairing",
+        800
+      ],
+      [
+        "Private Lahore breakfast tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Lahori kulcha and tea pairing",
+        200
+      ],
+      [
+        "Guided Lahore breakfast tasting",
+        800
+      ],
+      [
+        "Private Lahori kulcha and tea pairing",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Lahore sunrise photo stop near the hotel",
+        200
+      ],
+      [
+        "Guided Lahore morning walk near the hotel",
+        800
+      ],
+      [
+        "Private Lahore sunrise photo stop near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Lahore morning walk near the hotel",
+        200
+      ],
+      [
+        "Guided Lahore sunrise photo stop near the hotel",
+        800
+      ],
+      [
+        "Private Lahore morning walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "schedules": {
+    "1": [
+      "shortArrival",
+      "shortDeparture"
+    ],
+    "2": [
+      0,
+      1,
+      "shortDeparture"
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "examples": [
+    {
+      "name": "Solo",
+      "people": 1,
+      "budget": 55000
+    },
+    {
+      "name": "Couple",
+      "people": 2,
+      "budget": 120000
+    },
+    {
+      "name": "Family",
+      "people": 4,
+      "budget": 240000
+    },
+    {
+      "name": "Group",
+      "people": 7,
+      "budget": 550000
+    }
+  ],
+  "views": [
+    "fort",
+    "badshahi",
+    "shalimar"
+  ]
+}

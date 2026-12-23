@@ -1,8 +1,17 @@
 'use client';
-export default function SocialSignIn({auth,mode,busy,onSignIn}){
- const providers=auth.socialProviders||{},register=mode==='register';
- return <div className="social-signin"><div className="social-signin-buttons">{['google','apple'].map(provider=><button key={provider} type="button" className={`social-button ${provider}`} disabled={busy||!providers[provider]} onClick={()=>onSignIn(provider)}>
-  {provider==='google'?<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="#4285F4" d="M21.6 12.23c0-.71-.06-1.39-.18-2.05H12v3.88h5.38a4.6 4.6 0 0 1-2 3.01v2.5h3.24c1.9-1.75 2.98-4.33 2.98-7.34Z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.62-2.43l-3.24-2.5c-.9.6-2.04.97-3.38.97-2.6 0-4.81-1.76-5.6-4.12H3.05v2.58A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.92a6 6 0 0 1 0-3.84V7.5H3.05a10 10 0 0 0 0 9l3.35-2.58Z"/><path fill="#EA4335" d="M12 5.96c1.47 0 2.79.51 3.83 1.51l2.87-2.87A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.95 5.5l3.35 2.58C7.19 7.72 9.4 5.96 12 5.96Z"/></svg>:<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.54c.03 3.04 2.67 4.05 2.7 4.06-.02.07-.42 1.44-1.39 2.85-.84 1.22-1.71 2.44-3.09 2.47-1.36.03-1.8-.8-3.36-.8-1.55 0-2.04.77-3.33.83-1.33.05-2.34-1.32-3.18-2.54-1.72-2.49-3.04-7.04-1.27-10.11.88-1.53 2.46-2.5 4.17-2.53 1.3-.02 2.53.88 3.32.88.8 0 2.29-1.08 3.85-.92.65.03 2.48.26 3.65 1.97-.1.06-2.18 1.27-2.07 3.84ZM14.5 5.08c.7-.84 1.17-2.01 1.04-3.18-1.01.04-2.23.67-2.96 1.51-.65.74-1.22 1.93-1.07 3.07 1.13.09 2.28-.57 2.99-1.4Z"/></svg>}
-  <span>{register?'Sign up':'Sign in'} with {provider==='google'?'Google':'Apple'}</span>
- </button>)}</div>{providers.demo?<p className="small social-notice">Local demo: these options open simulated Google/Apple sign-in. Real provider accounts are not connected.</p>:(!providers.google||!providers.apple)&&<p className="small social-notice">Unavailable sign-in options need setup. Email and password are still available.</p>}<div className="auth-divider"><span>or continue with email</span></div></div>;
+
+export default function SocialSignIn({auth, mode, busy, onSignIn}) {
+ const providers = auth.socialProviders;
+ if (!providers?.google) return null;
+
+ return <div className="social-signin">
+  <div className="social-signin-buttons">
+   <button type="button" className="social-button google" disabled={busy} onClick={()=>onSignIn('google')}>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path fill="#4285F4" d="M21.6 12.23c0-.71-.06-1.39-.18-2.05H12v3.88h5.38a4.6 4.6 0 0 1-2 3.01v2.5h3.24c1.9-1.75 2.98-4.33 2.98-7.34Z"/><path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.62-2.43l-3.24-2.5c-.9.6-2.04.97-3.38.97-2.6 0-4.81-1.76-5.6-4.12H3.05v2.58A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.92a6 6 0 0 1 0-3.84V7.5H3.05a10 10 0 0 0 0 9l3.35-2.58Z"/><path fill="#EA4335" d="M12 5.96c1.47 0 2.79.51 3.83 1.51l2.87-2.87A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.95 5.5l3.35 2.58C7.19 7.72 9.4 5.96 12 5.96Z"/></svg>
+    <span>{mode==='register' ? 'Sign up' : 'Sign in'} with Google</span>
+   </button>
+  </div>
+  {providers.demo && <p className="small social-notice">This local demo uses simulated Google sign-in.</p>}
+  <div className="auth-divider"><span>or continue with email</span></div>
+ </div>;
 }

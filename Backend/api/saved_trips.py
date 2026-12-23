@@ -42,7 +42,6 @@ def auth_config():
 def social_providers(local):
     import os
     return {'google':local or os.getenv('FIREBASE_GOOGLE_ENABLED','false').strip().lower()=='true',
-            'apple':local or os.getenv('FIREBASE_APPLE_ENABLED','false').strip().lower()=='true',
             'demo':local}
 
 

@@ -1,0 +1,388 @@
+{
+  "label": "Fictional PKR rates only. Forecasts are fetched separately from Open-Meteo. No supplier offers or reservations.",
+  "destination": "Skardu",
+  "origin": "Islamabad",
+  "nights": 3,
+  "defaultPeople": 2,
+  "defaultBudget": 120000,
+  "roomCapacity": 2,
+  "tiers": [
+    {
+      "name": "Economy",
+      "hotel": "Hotel FiveStar Skardu · Standard Twin",
+      "photo": "fivestar-twin",
+      "nightly": 5500,
+      "transport": "NATCO · Return coach",
+      "capacity": 1,
+      "returnRate": 11000,
+      "localPerGroup": 8500,
+      "mealsPerPersonDay": 1200
+    },
+    {
+      "name": "Standard",
+      "hotel": "Qayam Skardu · Deluxe",
+      "photo": "qayam-deluxe",
+      "nightly": 13500,
+      "transport": "JinWheels · Private hatchback",
+      "capacity": 3,
+      "returnRate": 48000,
+      "localPerGroup": 12000,
+      "mealsPerPersonDay": 2100
+    },
+    {
+      "name": "Premium",
+      "hotel": "PC Legacy Skardu",
+      "photo": "pc-legacy",
+      "nightly": 28000,
+      "transport": "JinWheels · Chauffeured sedan",
+      "capacity": 3,
+      "returnRate": 78000,
+      "localPerGroup": 17000,
+      "mealsPerPersonDay": 3600
+    }
+  ],
+  "days": [
+    {
+      "route": "Islamabad to Skardu",
+      "indoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Skardu welcome dinner",
+          1800
+        ]
+      ],
+      "outdoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Skardu welcome dinner",
+          1800
+        ]
+      ]
+    },
+    {
+      "route": "Skardu town",
+      "indoor": [
+        [
+          "Balti woodcarving demonstration",
+          400
+        ],
+        [
+          "Guided Balti heritage workshop",
+          1400
+        ],
+        [
+          "Private Balti woodcarving demonstration",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Balti heritage workshop",
+          400
+        ],
+        [
+          "Guided Balti woodcarving demonstration",
+          1400
+        ],
+        [
+          "Private Balti heritage workshop",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Manthal Buddha Rock visit",
+          400
+        ],
+        [
+          "Guided Kharpocho Fort heritage walk",
+          1400
+        ],
+        [
+          "Private Manthal Buddha Rock visit",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Kharpocho Fort heritage walk",
+          400
+        ],
+        [
+          "Guided Manthal Buddha Rock visit",
+          1400
+        ],
+        [
+          "Private Kharpocho Fort heritage walk",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Skardu lakes and desert",
+      "indoor": [
+        [
+          "Balti apricot tasting",
+          400
+        ],
+        [
+          "Guided Balti cooking class",
+          1400
+        ],
+        [
+          "Private Balti apricot tasting",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Balti cooking class",
+          400
+        ],
+        [
+          "Guided Balti apricot tasting",
+          1400
+        ],
+        [
+          "Private Balti cooking class",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Kachura Lakes photo walk",
+          400
+        ],
+        [
+          "Guided Katpana cold desert excursion",
+          1400
+        ],
+        [
+          "Private Kachura Lakes photo walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Katpana cold desert excursion",
+          400
+        ],
+        [
+          "Guided Kachura Lakes photo walk",
+          1400
+        ],
+        [
+          "Private Katpana cold desert excursion",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Skardu to Islamabad",
+      "indoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ],
+      "outdoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ]
+    }
+  ],
+  "shortArrival": {
+    "route": "Islamabad to Skardu · After arrival if time permits",
+    "indoor": [
+      [
+        "Balti apricot tasting",
+        200
+      ],
+      [
+        "Guided Balti woodcarving demonstration",
+        800
+      ],
+      [
+        "Private Balti apricot tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Balti woodcarving demonstration",
+        200
+      ],
+      [
+        "Guided Balti apricot tasting",
+        800
+      ],
+      [
+        "Private Balti woodcarving demonstration",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Skardu neighbourhood stroll near the hotel",
+        200
+      ],
+      [
+        "Guided Skardu sunset photo walk near the hotel",
+        800
+      ],
+      [
+        "Private Skardu neighbourhood stroll near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Skardu sunset photo walk near the hotel",
+        200
+      ],
+      [
+        "Guided Skardu neighbourhood stroll near the hotel",
+        800
+      ],
+      [
+        "Private Skardu sunset photo walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "shortDeparture": {
+    "route": "Skardu to Islamabad · Before departure if time permits",
+    "indoor": [
+      [
+        "Skardu breakfast tasting",
+        200
+      ],
+      [
+        "Guided Balti apricot and tea pairing",
+        800
+      ],
+      [
+        "Private Skardu breakfast tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Balti apricot and tea pairing",
+        200
+      ],
+      [
+        "Guided Skardu breakfast tasting",
+        800
+      ],
+      [
+        "Private Balti apricot and tea pairing",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Skardu sunrise photo stop near the hotel",
+        200
+      ],
+      [
+        "Guided Skardu morning walk near the hotel",
+        800
+      ],
+      [
+        "Private Skardu sunrise photo stop near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Skardu morning walk near the hotel",
+        200
+      ],
+      [
+        "Guided Skardu sunrise photo stop near the hotel",
+        800
+      ],
+      [
+        "Private Skardu morning walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "schedules": {
+    "1": [
+      "shortArrival",
+      "shortDeparture"
+    ],
+    "2": [
+      0,
+      1,
+      "shortDeparture"
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "examples": [
+    {
+      "name": "Solo",
+      "people": 1,
+      "budget": 55000
+    },
+    {
+      "name": "Couple",
+      "people": 2,
+      "budget": 120000
+    },
+    {
+      "name": "Family",
+      "people": 4,
+      "budget": 240000
+    },
+    {
+      "name": "Group",
+      "people": 7,
+      "budget": 550000
+    }
+  ],
+  "views": [
+    "kachura",
+    "katpana",
+    "satpara"
+  ]
+}

@@ -170,7 +170,7 @@ def start(open_browser=True):
             with (RUNTIME/f'{name}.out.log').open('w', encoding='utf-8') as output, \
                  (RUNTIME/f'{name}.err.log').open('w', encoding='utf-8') as errors:
                 child = subprocess.Popen(service['command'], cwd=service['cwd'], stdin=subprocess.DEVNULL,
-                                         stdout=output, stderr=errors, env=service.get('env') or (client_environment() if name=='frontend' else None),creationflags=subprocess.CREATE_NO_WINDOW)
+                                         stdout=output, stderr=errors, env=service.get('env') or (client_environment() if name=='frontend' else dict(os.environ, ROAMIFY_LOCAL_PRESENTATION='1') if name=='backend' else None),creationflags=subprocess.CREATE_NO_WINDOW)
             process = psutil.Process(child.pid)
             entry = {'name':name, 'pid':child.pid, 'created_at':process.create_time(), 'workspace':str(ROOT)}
             if name=='emulators': entry['argv']=service['command'][1:]

@@ -12,7 +12,7 @@ export function AgentItinerary({result,historical=false}){
  return <div className="agent-result"><h3>{destination} · your provisional itinerary</h3>{historical&&<p className="real-error">Saved historical itinerary. Run the agents again for current weather and quotes.</p>}<p>{result.itinerary.notice}</p><p>Suggested hotel reference: {names[result.itinerary.hotel_reference_id]?.name||'Not selected'}<br/>Suggested route reference: {names[result.itinerary.transport_reference_id]?.name||'Not selected'}</p><p>These references are suggestions. Any priced tier below lists its own actual supplier components.</p>
   <ol className="agent-days">{result.itinerary.days.map(d=><li key={d.date}><strong>{d.date}</strong><h4>{d.activity_name||'Activity needs confirmation'}</h4><p>{d.pace} pace · opening hours, travel time, access and availability need confirmation.</p>{d.source_url&&<a href={d.source_url} target="_blank" rel="noreferrer">Activity source ↗</a>}</li>)}</ol>
   <p>Weather: {result.forecast?.message||result.forecast?.status}. Source: {result.forecast?.source||'unavailable'} · fetched {result.forecast?.fetched_at||'unknown'}. A forecast does not confirm site access or road safety.</p>
-  <details><summary>See actual AI agent tools</summary>{result.agents.map((a,i)=><article key={i}><h4>{a.role} · {a.model_calls} Gemini turns</h4><ul>{a.tool_calls.map((t,j)=><li key={j}>{t.tool} · {t.status}</li>)}</ul></article>)}</details>
+  <details><summary>See actual AI agent tools</summary>{result.agents.map((a,i)=><article key={i}><h4>{a.role} · {a.model_calls} model calls</h4><ul>{a.tool_calls.map((t,j)=><li key={j}>{t.tool} · {t.status}</li>)}</ul></article>)}</details>
   <p>{result.notice}</p>
  </div>;
 }
@@ -28,7 +28,7 @@ function remember(uid,id,dismissed=false){try{localStorage.setItem(storageKey(ui
 export default function TravelAgentPlanner({trip,opened,onSelected,onRestore}){
  const auth=useAuth(),uid=auth.user&&!auth.user.isAnonymous?auth.user.uid:null;
  if(!uid&&!destinations.includes(trip.destination))return null;
- return <section className="real-trip-form hunza-agents travel-agents"><p className="eyebrow">GEMINI + VERIFIED TOOLS · {trip.destination?.toUpperCase()||'YOUR TRIP'}</p><h2>Let the agents plan your journey.</h2><p>Supervisor → accommodation → transport → weather → activities → itinerary → validated costing. Source-backed suggestions, with prices only from complete published quotes.</p>{uid?<OwnerWorkspace key={uid} auth={auth} uid={uid} trip={trip} opened={opened} onSelected={onSelected} onRestore={onRestore}/>:<Link href="/login">Sign in to run and save an AI itinerary ↗</Link>}</section>;
+ return <section className="real-trip-form hunza-agents travel-agents"><p className="eyebrow">ROAMIFY COMPASS · {trip.destination?.toUpperCase()||'YOUR TRIP'}</p><h2>Plan your trip with Compass</h2><p>Supervisor → accommodation → transport → weather → activities → itinerary → validated costing. Source-backed suggestions, with prices only from complete published quotes.</p>{uid?<OwnerWorkspace key={uid} auth={auth} uid={uid} trip={trip} opened={opened} onSelected={onSelected} onRestore={onRestore}/>:<Link href="/login">Sign in to run and save an AI itinerary ↗</Link>}</section>;
 }
 
 function OwnerWorkspace({auth,uid,trip,opened,onSelected,onRestore}){

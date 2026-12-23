@@ -1,7 +1,7 @@
 import { initializeApp, getApps } from 'firebase/app';
 import { getAuth, connectAuthEmulator, setPersistence, browserSessionPersistence, browserLocalPersistence,
   onIdTokenChanged, signInAnonymously, signInWithEmailAndPassword, createUserWithEmailAndPassword,
-  linkWithCredential, EmailAuthProvider, signOut, GoogleAuthProvider, OAuthProvider, signInWithPopup, linkWithPopup,
+  linkWithCredential, EmailAuthProvider, signOut, GoogleAuthProvider, signInWithPopup, linkWithPopup,
   sendEmailVerification, sendPasswordResetEmail, reload, checkActionCode, applyActionCode,
   verifyPasswordResetCode, confirmPasswordReset } from 'firebase/auth';
 
@@ -58,10 +58,10 @@ export async function connectAccounts(config) {
       await result.user.getIdToken(true);
     },
     social:async(name,mode)=>{
-      if(!['google','apple'].includes(name)||!config.social_providers?.[name])throw {code:'auth/operation-not-allowed'};
-      const provider=name==='google'?new GoogleAuthProvider():new OAuthProvider('apple.com');
-      if(name==='google')provider.setCustomParameters({prompt:'select_account'});
-      else provider.addScope('email');
+      if(name!=='google'||!config.social_providers?.[name])throw {code:'auth/operation-not-allowed'};
+      const provider=new GoogleAuthProvider();
+      provider.setCustomParameters({prompt:'select_account'});
+
       const user=auth.currentUser;
       // Registration can upgrade the current anonymous UID. Existing-account
       // conflicts require an explicit sign-in; never merge accounts by email.

@@ -1,0 +1,388 @@
+{
+  "label": "Fictional PKR rates only. Forecasts are fetched separately from Open-Meteo. No supplier offers or reservations.",
+  "destination": "Swat",
+  "origin": "Islamabad",
+  "nights": 3,
+  "defaultPeople": 2,
+  "defaultBudget": 120000,
+  "roomCapacity": 2,
+  "tiers": [
+    {
+      "name": "Economy",
+      "hotel": "Swat Hotel · Deluxe",
+      "photo": "swat-hotel-deluxe",
+      "nightly": 5000,
+      "transport": "Daewoo · Return coach",
+      "capacity": 1,
+      "returnRate": 3900,
+      "localPerGroup": 4500,
+      "mealsPerPersonDay": 1100
+    },
+    {
+      "name": "Standard",
+      "hotel": "Hotel One Swat",
+      "photo": "hotel-one",
+      "nightly": 10000,
+      "transport": "JinWheels · Private hatchback",
+      "capacity": 3,
+      "returnRate": 21000,
+      "localPerGroup": 6500,
+      "mealsPerPersonDay": 1800
+    },
+    {
+      "name": "Premium",
+      "hotel": "Pearl-Continental Hotel Malam Jabba",
+      "photo": "pc-malam-jabba",
+      "nightly": 23500,
+      "transport": "JinWheels · Chauffeured sedan",
+      "capacity": 3,
+      "returnRate": 34000,
+      "localPerGroup": 10500,
+      "mealsPerPersonDay": 3200
+    }
+  ],
+  "days": [
+    {
+      "route": "Islamabad to Swat",
+      "indoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Swat welcome dinner",
+          1800
+        ]
+      ],
+      "outdoor": [
+        [
+          "Check in and rest",
+          0
+        ],
+        [
+          "Welcome tea and briefing",
+          500
+        ],
+        [
+          "Swat welcome dinner",
+          1800
+        ]
+      ]
+    },
+    {
+      "route": "Saidu Sharif and Mingora",
+      "indoor": [
+        [
+          "Swat Museum visit",
+          400
+        ],
+        [
+          "Guided Gandhara art workshop",
+          1400
+        ],
+        [
+          "Private Swat Museum visit",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Gandhara art workshop",
+          400
+        ],
+        [
+          "Guided Swat Museum visit",
+          1400
+        ],
+        [
+          "Private Gandhara art workshop",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Butkara-I heritage walk",
+          400
+        ],
+        [
+          "Guided Shingardar Stupa photo stop",
+          1400
+        ],
+        [
+          "Private Butkara-I heritage walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Shingardar Stupa photo stop",
+          400
+        ],
+        [
+          "Guided Butkara-I heritage walk",
+          1400
+        ],
+        [
+          "Private Shingardar Stupa photo stop",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Swat Valley",
+      "indoor": [
+        [
+          "Swati embroidery demonstration",
+          400
+        ],
+        [
+          "Guided Swati cuisine workshop",
+          1400
+        ],
+        [
+          "Private Swati embroidery demonstration",
+          3100
+        ]
+      ],
+      "indoorAlternatives": [
+        [
+          "Swati cuisine workshop",
+          400
+        ],
+        [
+          "Guided Swati embroidery demonstration",
+          1400
+        ],
+        [
+          "Private Swati cuisine workshop",
+          3100
+        ]
+      ],
+      "outdoor": [
+        [
+          "Malam Jabba viewpoint walk",
+          400
+        ],
+        [
+          "Guided Amlukdara Stupa visit",
+          1400
+        ],
+        [
+          "Private Malam Jabba viewpoint walk",
+          3100
+        ]
+      ],
+      "outdoorAlternatives": [
+        [
+          "Amlukdara Stupa visit",
+          400
+        ],
+        [
+          "Guided Malam Jabba viewpoint walk",
+          1400
+        ],
+        [
+          "Private Amlukdara Stupa visit",
+          3100
+        ]
+      ]
+    },
+    {
+      "route": "Swat to Islamabad",
+      "indoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ],
+      "outdoor": [
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ],
+        [
+          "Breakfast and checkout",
+          0
+        ]
+      ]
+    }
+  ],
+  "shortArrival": {
+    "route": "Islamabad to Swat · After arrival if time permits",
+    "indoor": [
+      [
+        "Swati honey tasting",
+        200
+      ],
+      [
+        "Guided Swati embroidery demonstration",
+        800
+      ],
+      [
+        "Private Swati honey tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Swati embroidery demonstration",
+        200
+      ],
+      [
+        "Guided Swati honey tasting",
+        800
+      ],
+      [
+        "Private Swati embroidery demonstration",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Swat neighbourhood stroll near the hotel",
+        200
+      ],
+      [
+        "Guided Swat sunset photo walk near the hotel",
+        800
+      ],
+      [
+        "Private Swat neighbourhood stroll near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Swat sunset photo walk near the hotel",
+        200
+      ],
+      [
+        "Guided Swat neighbourhood stroll near the hotel",
+        800
+      ],
+      [
+        "Private Swat sunset photo walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "shortDeparture": {
+    "route": "Swat to Islamabad · Before departure if time permits",
+    "indoor": [
+      [
+        "Swat breakfast tasting",
+        200
+      ],
+      [
+        "Guided Swati honey and tea pairing",
+        800
+      ],
+      [
+        "Private Swat breakfast tasting",
+        1700
+      ]
+    ],
+    "indoorAlternatives": [
+      [
+        "Swati honey and tea pairing",
+        200
+      ],
+      [
+        "Guided Swat breakfast tasting",
+        800
+      ],
+      [
+        "Private Swati honey and tea pairing",
+        1700
+      ]
+    ],
+    "outdoor": [
+      [
+        "Swat sunrise photo stop near the hotel",
+        200
+      ],
+      [
+        "Guided Swat morning walk near the hotel",
+        800
+      ],
+      [
+        "Private Swat sunrise photo stop near the hotel",
+        1700
+      ]
+    ],
+    "outdoorAlternatives": [
+      [
+        "Swat morning walk near the hotel",
+        200
+      ],
+      [
+        "Guided Swat sunrise photo stop near the hotel",
+        800
+      ],
+      [
+        "Private Swat morning walk near the hotel",
+        1700
+      ]
+    ]
+  },
+  "schedules": {
+    "1": [
+      "shortArrival",
+      "shortDeparture"
+    ],
+    "2": [
+      0,
+      1,
+      "shortDeparture"
+    ],
+    "3": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "examples": [
+    {
+      "name": "Solo",
+      "people": 1,
+      "budget": 55000
+    },
+    {
+      "name": "Couple",
+      "people": 2,
+      "budget": 120000
+    },
+    {
+      "name": "Family",
+      "people": 4,
+      "budget": 240000
+    },
+    {
+      "name": "Group",
+      "people": 7,
+      "budget": 550000
+    }
+  ],
+  "views": [
+    "chairlift",
+    "butkara",
+    "shingardar"
+  ]
+}

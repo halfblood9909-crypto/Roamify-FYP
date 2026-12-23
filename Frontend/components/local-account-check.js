@@ -35,7 +35,7 @@ export default function LocalAccountCheck({prepare,navigate,showWeather}){
     const me=await api('/api/v2/auth/me');check(me.uid===uid&&!me.anonymous,'Backend did not accept this Google identity.');results.backend_identity=true;log('Google session accepted by backend.');
     const date=n=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()+n*86400000));
     const trip={destination:'Hunza',start_date:date(3),end_date:date(5),people:3,budget:125000};
-    const ai=await api('/api/real/brief',{message:`${trip.start_date} se ${trip.end_date} tak Hunza, 3 persons, total group budget 125000 PKR.`});check(ai.brief?.destination==='Hunza'&&ai.total===null,'Live AI did not return the expected unpriced requirements.');results.gemini=true;log('Live Gemini response passed.');
+    const ai=await api('/api/real/brief',{message:`${trip.start_date} se ${trip.end_date} tak Hunza, 3 persons, total group budget 125000 PKR.`});check(ai.brief?.destination==='Hunza'&&ai.total===null,'Live AI did not return the expected unpriced requirements.');results.gemini=true;log('Live AI response passed.');
     prepare(trip);navigate('/planner');
     const suffix=Date.now().toString(36),title='Browser check · Hunza '+suffix;
     const saved=await api('/api/real/saved-trips',{title,trip},crypto.randomUUID());check(saved.total===null,'An unconfirmed price was returned.');results.saved=true;log('Trip saved in your real Firebase account.');

@@ -1,5 +1,11 @@
 # Roamify
 
+## December 2026 update
+
+The repository includes the latest local frontend refresh, destination-specific demo data, weather scenes, account-flow improvements and the separate Hunza presentation/demo route at `/demo`. See [Hunza demo guide](Docs/Hunza-Gemini-Demo.md). The demo uses illustrative rates and does not confirm supplier availability or process payments.
+
+Public-source release: environment files, build caches, private presentation/report exports and supplier-owned photos without confirmed redistribution rights are intentionally not committed. Photo source and attribution metadata remain available in [the photo inventory guide](Docs/source-matched-photos.md); some listing images require separately authorized local assets. The offline presentation export is also local-only.
+
 ## Current status: real-only mode (16 November 2026)
 
 The default application now blocks fictional planning totals, emulated accounts, simulated payments and test receipt downloads. Live Gemini requirement extraction, live weather and reviewed supplier source listings remain available. Real Firebase email signup/signin is connected; Google OAuth opens the real provider and awaits user account completion. See [cloud authentication verification](Docs/cloud-auth-setup.md). Supplier booking APIs and merchant payments remain disconnected. Complete production priced plans require actual published supplier quotes; unknown costs remain unknown. Users can [save and reopen trip requirements in real Firestore](Docs/real-saved-trips.md); these carry no confirmed supplier total. Start with `Start-Roamify.cmd`, then open http://localhost:3001/.

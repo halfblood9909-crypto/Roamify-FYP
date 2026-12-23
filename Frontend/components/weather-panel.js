@@ -1,3 +1,4 @@
+import DailyWeather from './daily-weather';
 import { formatDay } from '../lib/trip.mjs';
 
 export default function WeatherPanel({ plan }) {
@@ -7,11 +8,7 @@ export default function WeatherPanel({ plan }) {
     <p>{forecast?.message || plan.weather}</p>
     {forecast && <>
       <p className="small">Representative location: {forecast.location}. Conditions can differ across valleys, elevations and roads.</p>
-      {forecast.days.length > 0 && <ul className="forecast-days">{forecast.days.map(day => <li key={day.date}>
-        <strong>{formatDay(day.date)}</strong><span>{day.condition}</span>
-        <span>{day.low_c}–{day.high_c} °C</span>
-        <span>{day.precipitation_probability === null ? 'Rain probability unavailable' : `${day.precipitation_probability}% precipitation chance`}</span>
-      </li>)}</ul>}
+      <DailyWeather days={forecast.days}/>
       {forecast.missing_dates.length > 0 && <details><summary>Dates without a forecast ({forecast.missing_dates.length})</summary><p>{forecast.missing_dates.map(formatDay).join(' · ')}</p></details>}
       <p className="small"><a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Weather data by Open-Meteo</a>{forecast.fetched_at ? ` · Fetched ${new Date(forecast.fetched_at).toLocaleString('en-PK', { timeZone: 'Asia/Karachi' })} (Pakistan time)` : ' · No forecast retrieved'}</p>
     </>}

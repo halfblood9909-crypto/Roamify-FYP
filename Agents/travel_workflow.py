@@ -212,7 +212,7 @@ class TravelWorkflow:
         self.progress(first,'refreshing')
         graph.update_state(config,updates,as_node=roles[index-1] if index else '__start__')
 
-    def run(self,*,checkpointer=None,thread_id=None):
+    def planning_graph(self):
         graph=StateGraph(State)
         graph.add_node('supervisor',self.supervisor)
         graph.add_node('accommodation',lambda s:self.shortlist('accommodation','stay',s))
@@ -221,6 +221,10 @@ class TravelWorkflow:
         graph.add_edge(START,'supervisor')
         graph.add_conditional_edges('supervisor',lambda s:'accommodation' if s['supervisor']['proceed'] else END)
         for a,b in [('accommodation','transport'),('transport','weather'),('weather','activities'),('activities','itinerary'),('itinerary','budget')]:graph.add_edge(a,b)
+        return graph
+
+    def run(self,*,checkpointer=None,thread_id=None):
+        graph=self.planning_graph()
         def after_budget(s):
             complete=[p for p in s['costing']['plans'] if p['status']=='available']
             if s['budget']['request_alternative'] and complete and all(not p['within_budget'] for p in complete) and s.get('round',0)<1:

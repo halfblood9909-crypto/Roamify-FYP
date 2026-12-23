@@ -10,7 +10,9 @@ try{
  await p.goto(base+'/planner');await p.getByRole('heading',{name:'Real journeys. Clear decisions.'}).waitFor();
  const date=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Karachi'}).format(new Date(Date.now()+d*86400000));
  await p.getByLabel(/^Destination/).selectOption('Hunza');await p.getByLabel('Departure',{exact:true}).fill(date(3));await p.getByLabel('Return',{exact:true}).fill(date(5));await p.getByLabel('Travellers',{exact:true}).fill('3');await p.getByLabel('Whole-group budget · PKR',{exact:true}).fill('100000');
- const quoteResponse=p.waitForResponse(r=>r.url().endsWith('/api/real/plan')&&r.request().method()==='POST');await p.getByRole('button',{name:'Check real quote readiness',exact:true}).click();const quote=await(await quoteResponse).json();assert.equal(quote.total,null);assert.deepEqual(quote.plans,[]);await p.getByRole('heading',{name:'Complete quote scope required',exact:true}).waitFor();
+ assert.equal(await p.getByRole('button',{name:'Check real quote readiness',exact:true}).count(),0);
+ const quoteResponse=await p.request.post(base+'/api/real/plan',{data:{destination:'Hunza',start_date:date(3),end_date:date(5),people:3,budget:100000}});
+ assert(quoteResponse.ok());const quote=await quoteResponse.json();assert.equal(quote.total,null);assert.deepEqual(quote.plans,[]);
  await p.locator('.real-main').screenshot({path:'Docs/design/real-product/planner.png'});evidence.noInventedPlansOrTotal=true;
  await p.getByLabel('Describe your trip',{exact:true}).fill(`${date(3)} se 2 nights Hunza, 3 log, total budget 100000 PKR`);const aiResponse=p.waitForResponse(r=>r.url().endsWith('/api/real/brief')&&r.request().method()==='POST');await p.getByRole('button',{name:'Understand my trip',exact:true}).click();const ai=await aiResponse;assert(ai.ok());const brief=await ai.json();assert.equal(brief.brief.destination,'Hunza');assert.equal(brief.total,null);evidence.liveAiBrief=true;
  await p.goto(base+'/weather');await p.getByLabel(/^Destination/).selectOption('Hunza');await p.getByLabel('Departure',{exact:true}).fill(date(3));await p.getByLabel('Return',{exact:true}).fill(date(5));const weatherResponse=p.waitForResponse(r=>r.url().includes('/api/weather?'));await p.getByRole('button',{name:'Get live weather',exact:true}).click();const weather=await(await weatherResponse).json();assert(['available','partial'].includes(weather.status));evidence.weather=weather.status;
@@ -18,7 +20,7 @@ try{
   await p.goto(base+path);await p.locator('.real-main').waitFor();assert(!/Fictional demo inventory|Sample estimate|Demo payment|Local demo accounts/.test(await p.locator('body').innerText()));
   if(path==='/accommodation'){await p.locator('.real-source-card').first().waitFor();assert((await p.locator('.real-source-card').count())>0);await p.locator('.real-main').screenshot({path:'Docs/design/real-product/hotels.png'});}
   if(path==='/payments')assert(await p.getByRole('button',{name:'Payment unavailable',exact:true}).isDisabled());
-  if(path==='/login'){assert(await p.getByRole('button',{name:'Sign in with Google',exact:true}).isEnabled());assert(await p.getByRole('button',{name:'Sign in with Apple',exact:true}).isDisabled());}
+  if(path==='/login'){assert(await p.getByRole('button',{name:'Sign in with Google',exact:true}).isEnabled());assert.equal(await p.getByRole('button',{name:/Apple/i}).count(),0);}
   await p.setViewportSize({width:390,height:844});assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));evidence.pages.push(path);await p.setViewportSize({width:1440,height:1000});
  }
  const blocked=await p.request.post(base+'/api/v2/demo-receipts',{data:{}});assert.equal(blocked.status(),503);evidence.simulatedPaymentBlocked=true;

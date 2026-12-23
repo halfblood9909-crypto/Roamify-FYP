@@ -19,6 +19,10 @@ await loadBindings();
 const base = fileURLToPath(new URL('..', import.meta.url));
 mkdirSync(`${base}/.test-build/components`, { recursive: true });
 cpSync(`${base}/lib`, `${base}/.test-build/lib`, { recursive: true });
+// Node-only DOM tests do not need CSS rendering; stub local CSS module imports.
+for (const name of readdirSync(`${base}/components`).filter(name => name.endsWith('.module.css'))) {
+  writeFileSync(`${base}/.test-build/components/${name}`, 'module.exports = new Proxy({}, { get: (_, key) => key === "__esModule" ? false : String(key) });');
+}
 for (const name of readdirSync(`${base}/components`).filter(name => name.endsWith('.js'))) {
   const result = await transform(readFileSync(`${base}/components/${name}`, 'utf8'), {
     filename: name, jsc: { parser: { syntax: 'ecmascript', jsx: true }, target: 'es2022', transform: { react: { runtime: 'automatic' } } }, module: { type: 'commonjs' },
@@ -543,13 +547,13 @@ test('planner waits for account preview hydration before accepting new input',as
  await unmount();window.sessionStorage.clear();
 });
 
-test('signup offers Google/Apple separately from email and reports cancelled social sign-in',async()=>{
+test('signup offers Google separately from email and reports cancelled social sign-in',async()=>{
  window.sessionStorage.clear();await mount();const {LoginPage}=require(`${base}/.test-build/components/account-pages.js`),calls=[];
  const auth={status:'ready',enabled:true,mode:'local',user:{uid:'guest',isAnonymous:true},socialProviders:{google:true,apple:true,demo:true},social:async(provider,mode)=>{calls.push({provider,mode});throw new Error('Sign-in was cancelled. You can try again.');}};
  await act(async()=>root.render(React.createElement(AuthContext.Provider,{value:auth},React.createElement(LoginPage))));
  assert(button('Sign in with Google'));await act(async()=>button('Create account').click());
- assert(button('Sign up with Google'));assert(button('Sign up with Apple'));assert(container.textContent.includes('simulated Google/Apple'));
- await act(async()=>button('Sign up with Apple').click());assert.deepEqual(calls,[{provider:'apple',mode:'register'}]);
+ assert(button('Sign up with Google'));assert(!button('Sign up with Apple'));assert(container.textContent.includes('simulated Google'));
+ await act(async()=>button('Sign up with Google').click());assert.deepEqual(calls,[{provider:'google',mode:'register'}]);
  assert(container.querySelector('[role=alert]').textContent.includes('cancelled'));assert(!container.textContent.includes('You’re signed in.'));
  assert(container.querySelector('#account-email'));await unmount();window.sessionStorage.clear();
 });
